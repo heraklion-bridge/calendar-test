@@ -1,3391 +1,5017 @@
 {
-  "format": "omh-calendar-private",
+  "format": "omh-calendar-public",
   "version": 1,
-  "records": [
+  "cutoff": "2027-12-31",
+  "events": [
     {
-      "id": "r1",
-      "kind": "regular",
-      "title": "Ζεύγη 1-9",
-      "start": "2026-11-16",
-      "end": "2027-12-27",
-      "time": "20:00",
-      "simultaneous": true,
-      "overrides": {},
-      "independent": [
-        "2026-12-28"
-      ],
-      "excluded": [],
-      "notes": ""
-    },
-    {
-      "id": "r2",
-      "kind": "regular",
-      "title": "Ζεύγη Όπεν",
-      "start": "2026-11-11",
-      "end": "2027-12-29",
-      "time": "20:00",
-      "simultaneous": true,
-      "overrides": {},
-      "independent": [
-        "2026-12-30",
-        "2026-12-13",
-        "2026-12-23"
-      ],
-      "excluded": [],
-      "notes": ""
-    },
-    {
-      "id": "r3",
-      "kind": "regular",
-      "title": "Ζεύγη 1-6",
-      "start": "2026-11-12",
-      "end": "2027-12-30",
-      "time": "19:30",
-      "simultaneous": false,
-      "overrides": {},
-      "independent": [],
-      "excluded": [
-        "2027-01-21",
-        "2027-02-18",
-        "2027-07-29"
-      ],
-      "notes": ""
-    },
-    {
-      "id": "r4",
-      "kind": "regular",
-      "title": "Ζεύγη Όπεν",
-      "start": "2026-10-25",
-      "end": "2027-12-26",
-      "time": "19:30",
-      "simultaneous": false,
-      "overrides": {},
-      "independent": [
-        "2026-11-29",
-        "2027-02-14",
-        "2027-03-21",
-        "2027-10-03",
-        "2027-11-21"
-      ],
-      "excluded": [
-        "2027-01-03",
-        "2026-11-01",
-        "2026-11-15",
-        "2027-02-07",
-        "2027-01-31",
-        "2026-12-27",
-        "2027-02-28",
-        "2026-12-20",
-        "2027-04-18",
-        "2027-05-09",
-        "2027-08-01",
-        "2027-08-29",
-        "2027-06-27",
-        "2027-10-17",
-        "2027-08-22",
-        "2027-09-05",
-        "2027-09-12",
-        "2027-10-10",
-        "2027-09-26",
-        "2027-09-19",
-        "2027-11-07"
-      ],
-      "notes": ""
-    },
-    {
-      "id": "l1",
-      "kind": "lesson",
-      "title": "Αρχάριοι 1",
-      "start": "2026-10-13",
-      "count": 27,
-      "cycles": 3,
-      "perCycle": 9,
-      "startingNumber": 1,
-      "time": "19:45",
-      "excluded": [
-        "2027-01-05",
-        "2026-12-29"
-      ],
-      "overrides": {},
-      "notes": "",
-      "pending": false
-    },
-    {
-      "id": "l2",
-      "kind": "lesson",
-      "title": "Προχωρημένοι",
-      "start": "2026-11-09",
-      "count": 12,
-      "cycles": 1,
-      "perCycle": 12,
-      "startingNumber": 1,
-      "time": "19:00",
-      "excluded": [
-        "2027-02-01",
-        "2027-01-04",
-        "2026-12-28"
-      ],
-      "overrides": {},
-      "notes": ""
-    },
-    {
-      "id": "rmwtsxoihycf37c",
-      "kind": "holiday",
+      "id": "event-1",
+      "date": "2026-01-01",
+      "time": "",
       "title": "Πρωτοχρονιά",
-      "start": "2027-01-01",
-      "blocks": [
-        "regular",
-        "lesson"
-      ]
+      "category": "holiday"
     },
     {
-      "id": "rmwtsxqxtrjd956",
-      "kind": "holiday",
+      "id": "event-2",
+      "date": "2026-01-06",
+      "time": "",
       "title": "Θεοφάνεια",
-      "start": "2027-01-06",
-      "blocks": [
-        "regular",
-        "lesson"
-      ]
+      "category": "holiday"
     },
     {
-      "id": "rmwtsxt0id6pwku",
-      "kind": "holiday",
+      "id": "event-3",
+      "date": "2026-02-23",
+      "time": "",
       "title": "Καθαρά Δευτέρα",
-      "start": "2027-03-15",
-      "blocks": [
-        "regular",
-        "lesson"
-      ]
+      "category": "holiday"
     },
     {
-      "id": "rmwtsxviprgo9i9",
-      "kind": "holiday",
+      "id": "event-4",
+      "date": "2026-03-25",
+      "time": "",
       "title": "25η Μαρτίου",
-      "start": "2027-03-25",
-      "blocks": [
-        "regular",
-        "lesson"
-      ]
+      "category": "holiday"
     },
     {
-      "id": "rmwtsxxkhkaksf8",
-      "kind": "holiday",
+      "id": "event-5",
+      "date": "2026-04-10",
+      "time": "",
       "title": "Μεγάλη Παρασκευή",
-      "start": "2027-04-30",
-      "blocks": [
-        "regular",
-        "lesson"
-      ]
+      "category": "holiday"
     },
     {
-      "id": "rmwtsxzd5i6bcwe",
-      "kind": "holiday",
-      "title": "Πρωτομαγιά",
-      "start": "2027-05-01",
-      "blocks": [
-        "regular",
-        "lesson"
-      ]
-    },
-    {
-      "id": "rmwtsy11lcpz2va",
-      "kind": "holiday",
+      "id": "event-6",
+      "date": "2026-04-12",
+      "time": "",
       "title": "Κυριακή του Πάσχα",
-      "start": "2027-05-02",
-      "blocks": [
-        "regular",
-        "lesson"
-      ]
+      "category": "holiday"
     },
     {
-      "id": "rmwtsy3ex2feq3n",
-      "kind": "holiday",
+      "id": "event-7",
+      "date": "2026-04-13",
+      "time": "",
       "title": "Δευτέρα του Πάσχα",
-      "start": "2027-05-03",
-      "blocks": [
-        "regular",
-        "lesson"
-      ]
+      "category": "holiday"
     },
     {
-      "id": "rmwtsy7g9waqdvo",
-      "kind": "holiday",
+      "id": "event-8",
+      "date": "2026-05-01",
+      "time": "",
+      "title": "Πρωτομαγιά",
+      "category": "holiday"
+    },
+    {
+      "id": "event-9",
+      "date": "2026-06-01",
+      "time": "",
       "title": "Αγίου Πνεύματος",
-      "start": "2027-06-21",
-      "blocks": [
-        "regular",
-        "lesson"
-      ]
+      "category": "holiday"
     },
     {
-      "id": "rmwtsyaaieqgwax",
-      "kind": "holiday",
+      "id": "event-10",
+      "date": "2026-08-15",
+      "time": "",
       "title": "Κοίμηση της Θεοτόκου",
-      "start": "2027-08-15",
-      "blocks": [
-        "regular",
-        "lesson"
-      ]
+      "category": "holiday"
     },
     {
-      "id": "rmwtsyepewvadbu",
-      "kind": "holiday",
-      "title": "28η Οκτωβρίου",
-      "start": "2027-10-28",
-      "blocks": [
-        "regular",
-        "lesson"
-      ]
-    },
-    {
-      "id": "rmwtsyjzmz98hpg",
-      "kind": "holiday",
-      "title": "Χριστούγεννα",
-      "start": "2027-12-25",
-      "blocks": [
-        "regular",
-        "lesson"
-      ]
-    },
-    {
-      "id": "rmwtsyn1eoqwtg9",
-      "kind": "holiday",
-      "title": "Σύναξη της Θεοτόκου",
-      "start": "2027-12-26",
-      "blocks": [
-        "regular",
-        "lesson"
-      ]
-    },
-    {
-      "kind": "special",
-      "title": "Μαραθώνιος",
-      "template": "Προσαρμοσμένο",
-      "grade": "4η",
-      "dates": [
-        "2027-01-03",
-        "2027-01-03",
-        "2027-01-03"
-      ],
-      "times": [
-        "10:30",
-        "15:30",
-        "18:00"
-      ],
-      "notes": "",
-      "replaces": [
-        {
-          "id": "r4",
-          "date": "2027-01-03"
-        }
-      ],
-      "id": "rmwum6up3ml91nz"
-    },
-    {
-      "kind": "external",
-      "title": "ΠΠ ΜΙΚΤΩΝ ΟΜΑΔΩΝ",
-      "start": "2027-01-15",
-      "end": "2027-01-17",
-      "notes": "",
-      "id": "rmwum9jebyvi1ny",
-      "pending": false
-    },
-    {
-      "kind": "external",
-      "title": "ΠΠ ΖΕΥΓΩΝ Προκριματικά",
-      "start": "2027-01-29",
-      "end": "2027-01-31",
-      "notes": "",
-      "id": "rmwumbknqwch9dk",
-      "pending": false
-    },
-    {
-      "kind": "external",
-      "title": "ΠΠ ΖΕΥΓΩΝ ΤΕΛΙΚΟΣ",
-      "start": "2027-02-12",
-      "end": "2027-02-14",
-      "notes": "",
-      "id": "rmwumcq2e43br0r"
-    },
-    {
-      "kind": "external",
-      "title": "ΠΠ ΖΕΥΓΩΝ ΚΑΤΗΓΟΡΙΩΝ Τελικός",
-      "start": "2026-12-11",
-      "end": "2026-12-13",
-      "notes": "",
-      "id": "rmwumg9mj7n36uq",
-      "pending": false
-    },
-    {
-      "kind": "external",
-      "title": "ΠΠ ΟΜΑΔΩΝ Προκριματικά",
-      "start": "2027-02-26",
-      "end": "2027-02-28",
-      "notes": "",
-      "id": "rmwuuq2r563mx83"
-    },
-    {
-      "kind": "external",
-      "title": "ΠΠ ΟΜΑΔΩΝ ΤΕΛΙΚΟΣ",
-      "start": "2027-03-19",
-      "end": "2027-03-21",
-      "notes": "",
-      "id": "rmwuuslyzf2fhxi"
-    },
-    {
-      "kind": "external",
-      "title": "ΦΕΣΤΙΒΑΛ ΚΑΛΑΜΑΤΑΣ",
-      "start": "2027-03-25",
-      "end": "2027-03-28",
-      "notes": "",
-      "id": "rmwuuu3l9dma6x8"
-    },
-    {
-      "kind": "external",
-      "title": "ΠΠ ΖΕΥΓΩΝ Swiss",
-      "start": "2027-04-09",
-      "end": "2027-04-11",
-      "notes": "",
-      "id": "rmwuuws6obwqjeg"
-    },
-    {
-      "kind": "special",
-      "title": "ΕΟΡΤΑΣΤΙΚΗ",
-      "template": "Μεμονωμένη ημερίδα",
-      "grade": "4η",
-      "dates": [
-        "2026-12-27"
-      ],
-      "times": [
-        "19:00"
-      ],
-      "notes": "ΟΠΕΝ stratified",
-      "replaces": [
-        {
-          "id": "r4",
-          "date": "2026-12-27"
-        }
-      ],
-      "id": "rmwv1ab7v3egfqc",
-      "pending": false
-    },
-    {
-      "kind": "special",
-      "title": "ΠΠΖΚ προκριματικά",
-      "template": "Προκριματικά",
-      "grade": "Χωρίς βαθμίδα",
-      "dates": [
-        "2026-11-13",
-        "2026-11-14",
-        "2026-11-15"
-      ],
-      "times": [
-        "20:30",
-        "18:30",
-        "10:30"
-      ],
-      "notes": "ΟΠΕΝ & 1-11",
-      "replaces": [
-        {
-          "id": "r4",
-          "date": "2026-11-15"
-        }
-      ],
-      "id": "rmwv1j4fplj6lwd"
-    },
-    {
-      "id": "rmwv1li1k34lbch",
-      "kind": "holiday",
-      "title": "ΑΡΓΙΑ",
-      "start": "2026-12-24",
-      "blocks": [
-        "regular",
-        "lesson"
-      ]
-    },
-    {
-      "id": "rmwv1m2tlpdiiq7",
-      "kind": "holiday",
-      "title": "ΑΡΓΙΑ",
-      "start": "2026-12-31",
-      "blocks": [
-        "regular",
-        "lesson"
-      ]
-    },
-    {
-      "kind": "lesson",
-      "title": "Αρχάριοι 2",
-      "start": "2026-10-14",
-      "count": 27,
-      "cycles": 3,
-      "perCycle": 9,
-      "startingNumber": 1,
-      "time": "17:30",
-      "notes": "",
-      "id": "rmwv34m30gyyodp",
-      "excluded": [
-        "2026-12-30",
-        "2026-12-23"
-      ],
-      "overrides": {}
-    },
-    {
-      "kind": "lesson",
+      "id": "event-11",
+      "date": "2026-09-15",
+      "time": "17:20",
       "title": "Β ΕΤΟΣ 1",
-      "start": "2026-09-15",
-      "count": 30,
-      "cycles": 3,
-      "perCycle": 10,
-      "startingNumber": 1,
-      "time": "17:20",
-      "notes": "",
-      "id": "rmwv3dienv4bass",
-      "excluded": [
-        "2026-09-22",
-        "2026-12-29",
-        "2027-01-05"
-      ],
-      "overrides": {}
+      "category": "lesson",
+      "number": 1,
+      "cycle": 1,
+      "cycleNumber": 1
     },
     {
-      "kind": "lesson",
+      "id": "event-12",
+      "date": "2026-09-29",
+      "time": "17:20",
+      "title": "Β ΕΤΟΣ 1",
+      "category": "lesson",
+      "number": 2,
+      "cycle": 1,
+      "cycleNumber": 2
+    },
+    {
+      "id": "event-13",
+      "date": "2026-10-01",
+      "time": "17:20",
       "title": "Β ΕΤΟΣ 2",
-      "start": "2026-10-01",
-      "count": 29,
-      "cycles": 3,
-      "perCycle": 9,
-      "startingNumber": 1,
+      "category": "lesson",
+      "number": 1,
+      "cycle": 1,
+      "cycleNumber": 1
+    },
+    {
+      "id": "event-14",
+      "date": "2026-10-06",
       "time": "17:20",
-      "notes": "",
-      "id": "rmwv3q0avvz49x6",
-      "excluded": [
-        "2026-12-17"
-      ],
-      "overrides": {},
-      "cycleSizes": [
-        9,
-        10,
-        10
-      ],
-      "pending": false
+      "title": "Β ΕΤΟΣ 1",
+      "category": "lesson",
+      "number": 3,
+      "cycle": 1,
+      "cycleNumber": 3
     },
     {
-      "kind": "special",
-      "title": "ΠΠΖ Προκριμ. ΟΜΗ 1-6 & 1-9 (2ήμερο ή 3ήμερο))",
-      "template": "Προκριματικά",
-      "grade": "Χωρίς βαθμίδα",
-      "dates": [
-        "2027-01-21",
-        "2027-01-22",
-        "2027-01-24"
-      ],
-      "times": [
-        "19:30",
-        "20:30",
-        "10:30"
-      ],
-      "notes": "Αν ο αγώνας δεν είναι ενιαίος, τότε θα διεξαχθούν δύο ημερίδες, Παρασκευή και Κυριακή",
-      "replaces": [
-        {
-          "id": "r3",
-          "date": "2027-01-21"
-        }
-      ],
-      "id": "rmwv3xoxtn3etqr",
-      "pending": false
+      "id": "event-15",
+      "date": "2026-10-08",
+      "time": "17:20",
+      "title": "Β ΕΤΟΣ 2",
+      "category": "lesson",
+      "number": 2,
+      "cycle": 1,
+      "cycleNumber": 2
     },
     {
-      "kind": "special",
-      "title": "ΠΠΖ Προκριμ. ΟΜΗ 1-11 & 1-16",
-      "template": "Προκριματικά",
-      "grade": "Χωρίς βαθμίδα",
-      "dates": [
-        "2027-01-29",
-        "2027-01-30",
-        "2027-01-31"
-      ],
-      "times": [
-        "20:30",
-        "18:30",
-        "10:30"
-      ],
-      "notes": "",
-      "replaces": [
-        {
-          "id": "r4",
-          "date": "2027-01-31"
-        }
-      ],
-      "id": "rmwv3zvdnffat1c",
-      "pending": false
+      "id": "event-16",
+      "date": "2026-10-13",
+      "time": "17:20",
+      "title": "Β ΕΤΟΣ 1",
+      "category": "lesson",
+      "number": 4,
+      "cycle": 1,
+      "cycleNumber": 4
     },
     {
-      "kind": "special",
-      "title": "2η Μαθητική Ταυτόχρονο",
-      "template": "Μεμονωμένη ημερίδα",
-      "grade": "Χωρίς βαθμίδα",
-      "dates": [
-        "2027-01-23"
-      ],
-      "times": [
-        "18:30"
-      ],
-      "notes": "",
-      "replaces": [],
-      "id": "rmwv4b3g9ihtuv9"
+      "id": "event-17",
+      "date": "2026-10-13",
+      "time": "19:45",
+      "title": "Αρχάριοι 1",
+      "category": "lesson",
+      "number": 1,
+      "cycle": 1,
+      "cycleNumber": 1
     },
     {
-      "kind": "special",
-      "title": "3η Μαθητική Ταυτόχρονο",
-      "template": "Μεμονωμένη ημερίδα",
-      "grade": "Χωρίς βαθμίδα",
-      "dates": [
-        "2027-02-20"
-      ],
-      "times": [
-        "18:30"
-      ],
-      "notes": "",
-      "replaces": [],
-      "id": "rmwv4e8fhf5h3cc"
+      "id": "event-18",
+      "date": "2026-10-14",
+      "time": "17:30",
+      "title": "Αρχάριοι 2",
+      "category": "lesson",
+      "number": 1,
+      "cycle": 1,
+      "cycleNumber": 1
     },
     {
-      "kind": "special",
-      "title": "ΠΠΟ Προκριμ. ΟΜΗ 1-6 & 1-9 (2ήμερο ή 3ήμερο)",
-      "template": "Προκριματικά",
-      "grade": "Χωρίς βαθμίδα",
-      "dates": [
-        "2027-02-18",
-        "2027-02-19",
-        "2027-02-21"
-      ],
-      "times": [
-        "19:30",
-        "20:30",
-        "10:30"
-      ],
-      "notes": "",
-      "replaces": [
-        {
-          "id": "r3",
-          "date": "2027-02-18"
-        }
-      ],
-      "id": "rmwv4gkhr25ou46",
-      "pending": false
+      "id": "event-19",
+      "date": "2026-10-15",
+      "time": "17:20",
+      "title": "Β ΕΤΟΣ 2",
+      "category": "lesson",
+      "number": 3,
+      "cycle": 1,
+      "cycleNumber": 3
     },
     {
-      "kind": "special",
-      "title": "ΠΠΟ Προκριμ. ΟΜΗ 1-11 & 1-16",
-      "template": "Προκριματικά",
-      "grade": "Χωρίς βαθμίδα",
-      "dates": [
-        "2027-02-26",
-        "2027-02-27",
-        "2027-02-28"
-      ],
-      "times": [
-        "20:30",
-        "18:30",
-        "10:30"
-      ],
-      "notes": "",
-      "replaces": [],
-      "id": "rmwv4ifhlgznhxg",
-      "pending": false
+      "id": "event-20",
+      "date": "2026-10-20",
+      "time": "17:20",
+      "title": "Β ΕΤΟΣ 1",
+      "category": "lesson",
+      "number": 5,
+      "cycle": 1,
+      "cycleNumber": 5
     },
     {
-      "kind": "special",
-      "title": "4η Μαθητική Ταυτόχρονο",
-      "template": "Μεμονωμένη ημερίδα",
-      "grade": "Χωρίς βαθμίδα",
-      "dates": [
-        "2027-03-27"
-      ],
-      "times": [
-        "18:30"
-      ],
-      "notes": "",
-      "replaces": [],
-      "id": "rmwv4nkx05b7ec6"
+      "id": "event-21",
+      "date": "2026-10-20",
+      "time": "19:45",
+      "title": "Αρχάριοι 1",
+      "category": "lesson",
+      "number": 2,
+      "cycle": 1,
+      "cycleNumber": 2
     },
     {
-      "kind": "special",
-      "title": "5η Μαθητική Ταυτόχρονο",
-      "template": "Μεμονωμένη ημερίδα",
-      "grade": "Χωρίς βαθμίδα",
-      "dates": [
-        "2027-04-17"
-      ],
-      "times": [
-        "18:30"
-      ],
-      "notes": "",
-      "replaces": [],
-      "id": "rmwv4o8xlxr00j6"
+      "id": "event-22",
+      "date": "2026-10-21",
+      "time": "17:30",
+      "title": "Αρχάριοι 2",
+      "category": "lesson",
+      "number": 2,
+      "cycle": 1,
+      "cycleNumber": 2
     },
     {
-      "kind": "external",
-      "title": "ΠΠ Νέων/Παίδων/Βετεράνων",
-      "start": "2027-04-23",
-      "end": "2027-04-25",
-      "notes": "",
-      "id": "rmwv4rpkkjtqucf"
+      "id": "event-23",
+      "date": "2026-10-22",
+      "time": "17:20",
+      "title": "Β ΕΤΟΣ 2",
+      "category": "lesson",
+      "number": 4,
+      "cycle": 1,
+      "cycleNumber": 4
     },
     {
-      "id": "rmwv4yq9ik31z09",
-      "kind": "holiday",
-      "title": "ΔΙΑΚΟΠΕΣ ΠΑΣΧΑ",
-      "start": "2027-04-29",
-      "blocks": [
-        "regular",
-        "lesson"
-      ]
+      "id": "event-24",
+      "date": "2026-10-25",
+      "time": "19:30",
+      "title": "Ζεύγη Όπεν",
+      "category": "reg",
+      "number": 1,
+      "group": 1,
+      "groupTotal": 5,
+      "independent": false,
+      "simultaneous": false
     },
     {
-      "id": "rmwv4yq9i6pek8d",
-      "kind": "holiday",
-      "title": "ΔΙΑΚΟΠΕΣ ΠΑΣΧΑ",
-      "start": "2027-05-04",
-      "blocks": [
-        "regular",
-        "lesson"
-      ]
+      "id": "event-25",
+      "date": "2026-10-27",
+      "time": "17:20",
+      "title": "Β ΕΤΟΣ 1",
+      "category": "lesson",
+      "number": 6,
+      "cycle": 1,
+      "cycleNumber": 6
     },
     {
-      "id": "rmwv50nhk50brch",
-      "kind": "holiday",
-      "title": "ΘΕΡΙΝΕΣ ΔΙΑΚΟΠΕΣ",
-      "start": "2027-08-12",
-      "blocks": [
-        "regular",
-        "lesson"
-      ]
+      "id": "event-26",
+      "date": "2026-10-27",
+      "time": "19:45",
+      "title": "Αρχάριοι 1",
+      "category": "lesson",
+      "number": 3,
+      "cycle": 1,
+      "cycleNumber": 3
     },
     {
-      "id": "rmwv50nhknpbbuj",
-      "kind": "holiday",
-      "title": "ΘΕΡΙΝΕΣ ΔΙΑΚΟΠΕΣ",
-      "start": "2027-08-13",
-      "blocks": [
-        "regular",
-        "lesson"
-      ]
+      "id": "event-27",
+      "date": "2026-10-28",
+      "time": "17:30",
+      "title": "Αρχάριοι 2",
+      "category": "lesson",
+      "number": 3,
+      "cycle": 1,
+      "cycleNumber": 3
     },
     {
-      "id": "rmwv50nhka2mxu1",
-      "kind": "holiday",
-      "title": "ΘΕΡΙΝΕΣ ΔΙΑΚΟΠΕΣ",
-      "start": "2027-08-14",
-      "blocks": [
-        "regular",
-        "lesson"
-      ]
+      "id": "event-28",
+      "date": "2026-10-28",
+      "time": "",
+      "title": "28η Οκτωβρίου",
+      "category": "holiday"
     },
     {
-      "id": "rmwv50nhk0g6khy",
-      "kind": "holiday",
-      "title": "ΘΕΡΙΝΕΣ ΔΙΑΚΟΠΕΣ",
-      "start": "2027-08-16",
-      "blocks": [
-        "regular",
-        "lesson"
-      ]
+      "id": "event-29",
+      "date": "2026-10-29",
+      "time": "17:20",
+      "title": "Β ΕΤΟΣ 2",
+      "category": "lesson",
+      "number": 5,
+      "cycle": 1,
+      "cycleNumber": 5
     },
     {
-      "id": "rmwv50nhk0n5er0",
-      "kind": "holiday",
-      "title": "ΘΕΡΙΝΕΣ ΔΙΑΚΟΠΕΣ",
-      "start": "2027-08-17",
-      "blocks": [
-        "regular",
-        "lesson"
-      ]
+      "id": "event-30",
+      "date": "2026-11-03",
+      "time": "17:20",
+      "title": "Β ΕΤΟΣ 1",
+      "category": "lesson",
+      "number": 7,
+      "cycle": 1,
+      "cycleNumber": 7
     },
     {
-      "id": "rmwv523w2ueks5m",
-      "kind": "holiday",
-      "title": "ΑΠΟΚΡΙΕΣ ΔΙΑΚΟΠΕΣ",
-      "start": "2027-03-13",
-      "blocks": [
-        "regular",
-        "lesson"
-      ]
+      "id": "event-31",
+      "date": "2026-11-03",
+      "time": "19:45",
+      "title": "Αρχάριοι 1",
+      "category": "lesson",
+      "number": 4,
+      "cycle": 1,
+      "cycleNumber": 4
     },
     {
-      "id": "rmwv523w258ujkb",
-      "kind": "holiday",
-      "title": "ΑΠΟΚΡΙΕΣ ΔΙΑΚΟΠΕΣ",
-      "start": "2027-03-14",
-      "blocks": [
-        "regular",
-        "lesson"
-      ]
+      "id": "event-32",
+      "date": "2026-11-04",
+      "time": "17:30",
+      "title": "Αρχάριοι 2",
+      "category": "lesson",
+      "number": 4,
+      "cycle": 1,
+      "cycleNumber": 4
     },
     {
-      "kind": "external",
-      "title": "ΠΠ ΓΥΝΑΙΚΩΝ/ΑΝΔΡΩΝ",
-      "start": "2027-09-17",
-      "end": "2027-09-19",
-      "notes": "",
-      "id": "rmwv55f1qece3ag",
-      "pending": false
+      "id": "event-33",
+      "date": "2026-11-05",
+      "time": "17:20",
+      "title": "Β ΕΤΟΣ 2",
+      "category": "lesson",
+      "number": 6,
+      "cycle": 1,
+      "cycleNumber": 6
     },
     {
-      "kind": "external",
-      "title": "ΠΠ ΜΙΚΤΩΝ ΖΕΥΓΩΝ",
-      "start": "2027-10-01",
-      "end": "2027-10-03",
-      "notes": "",
-      "id": "rmwv5672nektxi3",
-      "pending": false
+      "id": "event-34",
+      "date": "2026-11-08",
+      "time": "19:30",
+      "title": "Ζεύγη Όπεν",
+      "category": "reg",
+      "number": 2,
+      "group": 1,
+      "groupTotal": 5,
+      "independent": false,
+      "simultaneous": false
     },
     {
-      "kind": "external",
-      "title": "ΔΙΑΣΥΛΛΟΓΙΚΟ ΠΡΩΤΑΘΛΗΜΑ",
-      "start": "2027-10-15",
-      "end": "2027-10-17",
-      "notes": "",
-      "id": "rmwv57876ct97qi"
+      "id": "event-35",
+      "date": "2026-11-09",
+      "time": "19:00",
+      "title": "Προχωρημένοι",
+      "category": "lesson",
+      "number": 1,
+      "cycle": 1,
+      "cycleNumber": 1
     },
     {
-      "kind": "special",
-      "title": "ΠΕΡΙΦΕΡΕΙΑΚΟ ΚΡΗΤΗΣ ΖΕΥΓΗ",
-      "template": "Προσαρμοσμένο",
-      "grade": "Χωρίς βαθμίδα",
-      "dates": [
-        "2027-07-30",
-        "2027-07-31",
-        "2027-08-01"
-      ],
-      "times": [
-        "20:30",
-        "18:30",
-        "10:30"
-      ],
-      "notes": "",
-      "replaces": [
-        {
-          "id": "r4",
-          "date": "2027-08-01"
-        }
-      ],
-      "id": "rmwv59juq8npoub"
+      "id": "event-36",
+      "date": "2026-11-10",
+      "time": "17:20",
+      "title": "Β ΕΤΟΣ 1",
+      "category": "lesson",
+      "number": 8,
+      "cycle": 1,
+      "cycleNumber": 8
     },
     {
-      "kind": "special",
-      "title": "ΠΕΡΙΦΕΡΕΙΑΚΟ ΚΡΗΤΗΣ ΟΜΑΔΕΣ",
-      "template": "Προσαρμοσμένο",
-      "grade": "Χωρίς βαθμίδα",
-      "dates": [
-        "2027-07-29",
-        "2027-07-31"
-      ],
-      "times": [
-        "19:30",
-        "10:30"
-      ],
-      "notes": "",
-      "replaces": [
-        {
-          "id": "r3",
-          "date": "2027-07-29"
-        }
-      ],
-      "id": "rmwv5dlrhce3msa",
-      "pending": false
+      "id": "event-37",
+      "date": "2026-11-10",
+      "time": "19:45",
+      "title": "Αρχάριοι 1",
+      "category": "lesson",
+      "number": 5,
+      "cycle": 1,
+      "cycleNumber": 5
     },
     {
-      "kind": "external",
+      "id": "event-38",
+      "date": "2026-11-11",
+      "time": "17:30",
+      "title": "Αρχάριοι 2",
+      "category": "lesson",
+      "number": 5,
+      "cycle": 1,
+      "cycleNumber": 5
+    },
+    {
+      "id": "event-39",
+      "date": "2026-11-11",
+      "time": "20:00",
+      "title": "Ζεύγη Όπεν",
+      "category": "reg",
+      "number": 1,
+      "group": 1,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-40",
+      "date": "2026-11-12",
+      "time": "17:20",
+      "title": "Β ΕΤΟΣ 2",
+      "category": "lesson",
+      "number": 7,
+      "cycle": 1,
+      "cycleNumber": 7
+    },
+    {
+      "id": "event-41",
+      "date": "2026-11-12",
+      "time": "19:30",
+      "title": "Ζεύγη 1-6",
+      "category": "reg",
+      "number": 1,
+      "group": 1,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": false
+    },
+    {
+      "id": "event-42",
+      "date": "2026-11-13",
+      "time": "20:30",
+      "title": "ΠΠΖΚ προκριματικά",
+      "category": "special",
+      "number": 1,
+      "total": 3
+    },
+    {
+      "id": "event-43",
+      "date": "2026-11-14",
+      "time": "18:30",
+      "title": "ΠΠΖΚ προκριματικά",
+      "category": "special",
+      "number": 2,
+      "total": 3
+    },
+    {
+      "id": "event-44",
+      "date": "2026-11-15",
+      "time": "10:30",
+      "title": "ΠΠΖΚ προκριματικά",
+      "category": "special",
+      "number": 3,
+      "total": 3
+    },
+    {
+      "id": "event-45",
+      "date": "2026-11-16",
+      "time": "19:00",
+      "title": "Προχωρημένοι",
+      "category": "lesson",
+      "number": 2,
+      "cycle": 1,
+      "cycleNumber": 2
+    },
+    {
+      "id": "event-46",
+      "date": "2026-11-16",
+      "time": "20:00",
+      "title": "Ζεύγη 1-9",
+      "category": "reg",
+      "number": 1,
+      "group": 1,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-47",
+      "date": "2026-11-17",
+      "time": "17:20",
+      "title": "Β ΕΤΟΣ 1",
+      "category": "lesson",
+      "number": 9,
+      "cycle": 1,
+      "cycleNumber": 9
+    },
+    {
+      "id": "event-48",
+      "date": "2026-11-17",
+      "time": "19:45",
+      "title": "Αρχάριοι 1",
+      "category": "lesson",
+      "number": 6,
+      "cycle": 1,
+      "cycleNumber": 6
+    },
+    {
+      "id": "event-49",
+      "date": "2026-11-18",
+      "time": "17:30",
+      "title": "Αρχάριοι 2",
+      "category": "lesson",
+      "number": 6,
+      "cycle": 1,
+      "cycleNumber": 6
+    },
+    {
+      "id": "event-50",
+      "date": "2026-11-18",
+      "time": "20:00",
+      "title": "Ζεύγη Όπεν",
+      "category": "reg",
+      "number": 2,
+      "group": 1,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-51",
+      "date": "2026-11-19",
+      "time": "17:20",
+      "title": "Β ΕΤΟΣ 2",
+      "category": "lesson",
+      "number": 8,
+      "cycle": 1,
+      "cycleNumber": 8
+    },
+    {
+      "id": "event-52",
+      "date": "2026-11-19",
+      "time": "19:30",
+      "title": "Ζεύγη 1-6",
+      "category": "reg",
+      "number": 2,
+      "group": 1,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": false
+    },
+    {
+      "id": "event-53",
+      "date": "2026-11-22",
+      "time": "19:30",
+      "title": "Ζεύγη Όπεν",
+      "category": "reg",
+      "number": 3,
+      "group": 1,
+      "groupTotal": 5,
+      "independent": false,
+      "simultaneous": false
+    },
+    {
+      "id": "event-54",
+      "date": "2026-11-23",
+      "time": "19:00",
+      "title": "Προχωρημένοι",
+      "category": "lesson",
+      "number": 3,
+      "cycle": 1,
+      "cycleNumber": 3
+    },
+    {
+      "id": "event-55",
+      "date": "2026-11-23",
+      "time": "20:00",
+      "title": "Ζεύγη 1-9",
+      "category": "reg",
+      "number": 2,
+      "group": 1,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-56",
+      "date": "2026-11-24",
+      "time": "17:20",
+      "title": "Β ΕΤΟΣ 1",
+      "category": "lesson",
+      "number": 10,
+      "cycle": 1,
+      "cycleNumber": 10
+    },
+    {
+      "id": "event-57",
+      "date": "2026-11-24",
+      "time": "19:45",
+      "title": "Αρχάριοι 1",
+      "category": "lesson",
+      "number": 7,
+      "cycle": 1,
+      "cycleNumber": 7
+    },
+    {
+      "id": "event-58",
+      "date": "2026-11-25",
+      "time": "17:30",
+      "title": "Αρχάριοι 2",
+      "category": "lesson",
+      "number": 7,
+      "cycle": 1,
+      "cycleNumber": 7
+    },
+    {
+      "id": "event-59",
+      "date": "2026-11-25",
+      "time": "20:00",
+      "title": "Ζεύγη Όπεν",
+      "category": "reg",
+      "number": 3,
+      "group": 1,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-60",
+      "date": "2026-11-26",
+      "time": "17:20",
+      "title": "Β ΕΤΟΣ 2",
+      "category": "lesson",
+      "number": 9,
+      "cycle": 1,
+      "cycleNumber": 9
+    },
+    {
+      "id": "event-61",
+      "date": "2026-11-26",
+      "time": "19:30",
+      "title": "Ζεύγη 1-6",
+      "category": "reg",
+      "number": 3,
+      "group": 1,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": false
+    },
+    {
+      "id": "event-62",
+      "date": "2026-11-27",
+      "time": "",
       "title": "ΚΥΠΕΛΛΟ ΕΛΛΑΔΑΣ",
-      "start": "2027-11-19",
-      "end": "2027-11-21",
-      "notes": "",
-      "id": "rmwv5fdp53f2buz"
+      "category": "external"
     },
     {
-      "kind": "external",
+      "id": "event-63",
+      "date": "2026-11-28",
+      "time": "",
+      "title": "ΚΥΠΕΛΛΟ ΕΛΛΑΔΑΣ",
+      "category": "external"
+    },
+    {
+      "id": "event-64",
+      "date": "2026-11-29",
+      "time": "19:30",
+      "title": "Ζεύγη Όπεν",
+      "category": "reg",
+      "independent": true,
+      "simultaneous": false
+    },
+    {
+      "id": "event-65",
+      "date": "2026-11-29",
+      "time": "",
+      "title": "ΚΥΠΕΛΛΟ ΕΛΛΑΔΑΣ",
+      "category": "external"
+    },
+    {
+      "id": "event-66",
+      "date": "2026-11-30",
+      "time": "19:00",
+      "title": "Προχωρημένοι",
+      "category": "lesson",
+      "number": 4,
+      "cycle": 1,
+      "cycleNumber": 4
+    },
+    {
+      "id": "event-67",
+      "date": "2026-11-30",
+      "time": "20:00",
+      "title": "Ζεύγη 1-9",
+      "category": "reg",
+      "number": 3,
+      "group": 1,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-68",
+      "date": "2026-12-01",
+      "time": "17:20",
+      "title": "Β ΕΤΟΣ 1",
+      "category": "lesson",
+      "number": 11,
+      "cycle": 2,
+      "cycleNumber": 1
+    },
+    {
+      "id": "event-69",
+      "date": "2026-12-01",
+      "time": "19:45",
+      "title": "Αρχάριοι 1",
+      "category": "lesson",
+      "number": 8,
+      "cycle": 1,
+      "cycleNumber": 8
+    },
+    {
+      "id": "event-70",
+      "date": "2026-12-02",
+      "time": "17:30",
+      "title": "Αρχάριοι 2",
+      "category": "lesson",
+      "number": 8,
+      "cycle": 1,
+      "cycleNumber": 8
+    },
+    {
+      "id": "event-71",
+      "date": "2026-12-02",
+      "time": "20:00",
+      "title": "Ζεύγη Όπεν",
+      "category": "reg",
+      "number": 4,
+      "group": 1,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-72",
+      "date": "2026-12-03",
+      "time": "17:20",
+      "title": "Β ΕΤΟΣ 2",
+      "category": "lesson",
+      "number": 10,
+      "cycle": 2,
+      "cycleNumber": 1
+    },
+    {
+      "id": "event-73",
+      "date": "2026-12-03",
+      "time": "19:30",
+      "title": "Ζεύγη 1-6",
+      "category": "reg",
+      "number": 4,
+      "group": 1,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": false
+    },
+    {
+      "id": "event-74",
+      "date": "2026-12-06",
+      "time": "19:30",
+      "title": "Ζεύγη Όπεν",
+      "category": "reg",
+      "number": 4,
+      "group": 1,
+      "groupTotal": 5,
+      "independent": false,
+      "simultaneous": false
+    },
+    {
+      "id": "event-75",
+      "date": "2026-12-07",
+      "time": "19:00",
+      "title": "Προχωρημένοι",
+      "category": "lesson",
+      "number": 5,
+      "cycle": 1,
+      "cycleNumber": 5
+    },
+    {
+      "id": "event-76",
+      "date": "2026-12-07",
+      "time": "20:00",
+      "title": "Ζεύγη 1-9",
+      "category": "reg",
+      "number": 4,
+      "group": 1,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-77",
+      "date": "2026-12-08",
+      "time": "17:20",
+      "title": "Β ΕΤΟΣ 1",
+      "category": "lesson",
+      "number": 12,
+      "cycle": 2,
+      "cycleNumber": 2
+    },
+    {
+      "id": "event-78",
+      "date": "2026-12-08",
+      "time": "19:45",
+      "title": "Αρχάριοι 1",
+      "category": "lesson",
+      "number": 9,
+      "cycle": 1,
+      "cycleNumber": 9
+    },
+    {
+      "id": "event-79",
+      "date": "2026-12-09",
+      "time": "17:30",
+      "title": "Αρχάριοι 2",
+      "category": "lesson",
+      "number": 9,
+      "cycle": 1,
+      "cycleNumber": 9
+    },
+    {
+      "id": "event-80",
+      "date": "2026-12-09",
+      "time": "20:00",
+      "title": "Ζεύγη Όπεν",
+      "category": "reg",
+      "number": 5,
+      "group": 1,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-81",
+      "date": "2026-12-10",
+      "time": "17:20",
+      "title": "Β ΕΤΟΣ 2",
+      "category": "lesson",
+      "number": 11,
+      "cycle": 2,
+      "cycleNumber": 2
+    },
+    {
+      "id": "event-82",
+      "date": "2026-12-10",
+      "time": "19:30",
+      "title": "Ζεύγη 1-6",
+      "category": "reg",
+      "number": 5,
+      "group": 1,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": false
+    },
+    {
+      "id": "event-83",
+      "date": "2026-12-11",
+      "time": "",
+      "title": "ΠΠ ΖΕΥΓΩΝ ΚΑΤΗΓΟΡΙΩΝ Τελικός",
+      "category": "external"
+    },
+    {
+      "id": "event-84",
+      "date": "2026-12-12",
+      "time": "",
+      "title": "ΠΠ ΖΕΥΓΩΝ ΚΑΤΗΓΟΡΙΩΝ Τελικός",
+      "category": "external"
+    },
+    {
+      "id": "event-85",
+      "date": "2026-12-13",
+      "time": "19:30",
+      "title": "Ζεύγη Όπεν",
+      "category": "reg",
+      "number": 5,
+      "group": 1,
+      "groupTotal": 5,
+      "independent": false,
+      "simultaneous": false
+    },
+    {
+      "id": "event-86",
+      "date": "2026-12-13",
+      "time": "",
+      "title": "ΠΠ ΖΕΥΓΩΝ ΚΑΤΗΓΟΡΙΩΝ Τελικός",
+      "category": "external"
+    },
+    {
+      "id": "event-87",
+      "date": "2026-12-14",
+      "time": "19:00",
+      "title": "Προχωρημένοι",
+      "category": "lesson",
+      "number": 6,
+      "cycle": 1,
+      "cycleNumber": 6
+    },
+    {
+      "id": "event-88",
+      "date": "2026-12-14",
+      "time": "20:00",
+      "title": "Ζεύγη 1-9",
+      "category": "reg",
+      "number": 5,
+      "group": 1,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-89",
+      "date": "2026-12-15",
+      "time": "17:20",
+      "title": "Β ΕΤΟΣ 1",
+      "category": "lesson",
+      "number": 13,
+      "cycle": 2,
+      "cycleNumber": 3
+    },
+    {
+      "id": "event-90",
+      "date": "2026-12-15",
+      "time": "19:45",
+      "title": "Αρχάριοι 1",
+      "category": "lesson",
+      "number": 10,
+      "cycle": 2,
+      "cycleNumber": 1
+    },
+    {
+      "id": "event-91",
+      "date": "2026-12-16",
+      "time": "17:30",
+      "title": "Αρχάριοι 2",
+      "category": "lesson",
+      "number": 10,
+      "cycle": 2,
+      "cycleNumber": 1
+    },
+    {
+      "id": "event-92",
+      "date": "2026-12-16",
+      "time": "20:00",
+      "title": "Ζεύγη Όπεν",
+      "category": "reg",
+      "number": 6,
+      "group": 1,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-93",
+      "date": "2026-12-17",
+      "time": "19:30",
+      "title": "Ζεύγη 1-6",
+      "category": "reg",
+      "number": 6,
+      "group": 1,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": false
+    },
+    {
+      "id": "event-94",
+      "date": "2026-12-17",
+      "time": "",
       "title": "ΠΕΡΙΦΕΡΕΙΑΚΟ ΒΟΡ. ΕΛΛΑΔΑΣ ΘΕΣ/ΝΙΚΗ",
-      "start": "2026-12-17",
-      "end": "2026-12-20",
-      "notes": "",
-      "id": "rmwws1fxwlzh60a",
-      "pending": false
+      "category": "external"
     },
     {
-      "kind": "external",
-      "title": "ΚΥΠΕΛΛΟ ΕΛΛΑΔΑΣ",
-      "start": "2026-11-27",
-      "end": "2026-11-29",
-      "notes": "",
-      "id": "rmx0h62cj6a911d",
-      "pending": false
+      "id": "event-95",
+      "date": "2026-12-18",
+      "time": "",
+      "title": "ΠΕΡΙΦΕΡΕΙΑΚΟ ΒΟΡ. ΕΛΛΑΔΑΣ ΘΕΣ/ΝΙΚΗ",
+      "category": "external"
     },
     {
-      "kind": "special",
+      "id": "event-96",
+      "date": "2026-12-19",
+      "time": "",
+      "title": "ΠΕΡΙΦΕΡΕΙΑΚΟ ΒΟΡ. ΕΛΛΑΔΑΣ ΘΕΣ/ΝΙΚΗ",
+      "category": "external"
+    },
+    {
+      "id": "event-97",
+      "date": "2026-12-20",
+      "time": "18:00",
       "title": "1η Μαθητική Ταυτόχρονο",
-      "template": "Μεμονωμένη ημερίδα",
-      "grade": "Χωρίς βαθμίδα",
-      "dates": [
-        "2026-12-20"
-      ],
-      "times": [
-        "18:00"
-      ],
-      "notes": "",
-      "replaces": [],
-      "id": "rmx0ja6yo8wm6e3",
-      "pending": false
+      "category": "special",
+      "number": 1,
+      "total": 1
     },
     {
-      "kind": "external",
-      "title": "ΠΕΡΙΦΕΡΕΙΑΚΟ ΠΕΛ/ΣΟΥ (ΠΑΤΡΑ)",
-      "start": "2027-09-03",
-      "end": "2027-09-05",
-      "notes": "",
-      "id": "rmx1zlicqtgefuk",
-      "pending": false
+      "id": "event-98",
+      "date": "2026-12-20",
+      "time": "",
+      "title": "ΠΕΡΙΦΕΡΕΙΑΚΟ ΒΟΡ. ΕΛΛΑΔΑΣ ΘΕΣ/ΝΙΚΗ",
+      "category": "external"
     },
     {
-      "kind": "external",
-      "title": "ΠΕΡΙΦΕΡΕΙΑΚΟ ΑΝ.ΜΑΚ. & ΘΡΑΚΗΣ (ΔΡΑΜΑ)",
-      "start": "2027-04-02",
-      "end": "2027-04-04",
-      "notes": "",
-      "id": "rmx1zmr5fazy6ie",
-      "pending": false
+      "id": "event-99",
+      "date": "2026-12-21",
+      "time": "19:00",
+      "title": "Προχωρημένοι",
+      "category": "lesson",
+      "number": 7,
+      "cycle": 1,
+      "cycleNumber": 7
     },
     {
-      "kind": "external",
-      "title": "ΠΕΡΙΦΕΡΕΙΑΚΟ ΚΕΝΤ. ΕΛΛΑΔΑΣ (ΚΑΤΕΡΙΝΗ)",
-      "start": "2027-05-14",
-      "end": "2027-05-16",
-      "notes": "",
-      "id": "rmx1zpkd37gnhsx",
-      "pending": false
+      "id": "event-100",
+      "date": "2026-12-21",
+      "time": "20:00",
+      "title": "Ζεύγη 1-9",
+      "category": "reg",
+      "number": 6,
+      "group": 1,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": true
     },
     {
-      "kind": "external",
-      "title": "ΠΕΡΙΦΕΡΕΙΑΚΟ ΚΕΝΤ. & ΔΥΤ. ΜΑΚ/ΝΙΑΣ (ΘΕΣ/ΝΙΚΗ)",
-      "start": "2027-05-28",
-      "end": "2027-05-30",
-      "notes": "",
-      "id": "rmx1zqq1bls3fr1",
-      "pending": false
+      "id": "event-101",
+      "date": "2026-12-22",
+      "time": "17:20",
+      "title": "Β ΕΤΟΣ 1",
+      "category": "lesson",
+      "number": 14,
+      "cycle": 2,
+      "cycleNumber": 4
     },
     {
-      "kind": "external",
-      "title": "ΠΕΡΙΦΕΡΕΙΑΚΟ ΑΤΤΙΚΗΣ",
-      "start": "2027-07-09",
-      "end": "2027-07-11",
-      "notes": "",
-      "id": "rmx1zrcqxv8kl0g",
-      "pending": false
+      "id": "event-102",
+      "date": "2026-12-22",
+      "time": "19:45",
+      "title": "Αρχάριοι 1",
+      "category": "lesson",
+      "number": 11,
+      "cycle": 2,
+      "cycleNumber": 2
     },
     {
-      "kind": "external",
-      "title": "ΦΕΣΤΙΒΑΛ ΑΟΤ (ΒΥΖΑΝΤΙΝΟ)",
-      "start": "2027-05-21",
-      "end": "2027-05-23",
-      "notes": "",
-      "id": "rmx1zvx3qeyaiyb",
-      "pending": false
+      "id": "event-103",
+      "date": "2026-12-23",
+      "time": "20:00",
+      "title": "Ζεύγη Όπεν",
+      "category": "reg",
+      "independent": true,
+      "simultaneous": true
     },
     {
-      "kind": "special",
+      "id": "event-104",
+      "date": "2026-12-24",
+      "time": "",
+      "title": "ΑΡΓΙΑ",
+      "category": "holiday"
+    },
+    {
+      "id": "event-105",
+      "date": "2026-12-25",
+      "time": "",
+      "title": "Χριστούγεννα",
+      "category": "holiday"
+    },
+    {
+      "id": "event-106",
+      "date": "2026-12-26",
+      "time": "",
+      "title": "Σύναξη της Θεοτόκου",
+      "category": "holiday"
+    },
+    {
+      "id": "event-107",
+      "date": "2026-12-27",
+      "time": "19:00",
+      "title": "ΕΟΡΤΑΣΤΙΚΗ",
+      "category": "special",
+      "number": 1,
+      "total": 1,
+      "grade": "4η"
+    },
+    {
+      "id": "event-108",
+      "date": "2026-12-28",
+      "time": "20:00",
+      "title": "Ζεύγη 1-9",
+      "category": "reg",
+      "independent": true,
+      "simultaneous": true
+    },
+    {
+      "id": "event-109",
+      "date": "2026-12-30",
+      "time": "20:00",
+      "title": "Ζεύγη Όπεν",
+      "category": "reg",
+      "independent": true,
+      "simultaneous": true
+    },
+    {
+      "id": "event-110",
+      "date": "2026-12-31",
+      "time": "",
+      "title": "ΑΡΓΙΑ",
+      "category": "holiday"
+    },
+    {
+      "id": "event-111",
+      "date": "2027-01-01",
+      "time": "",
+      "title": "Πρωτοχρονιά",
+      "category": "holiday"
+    },
+    {
+      "id": "event-112",
+      "date": "2027-01-03",
+      "time": "10:30",
+      "title": "Μαραθώνιος",
+      "category": "special",
+      "number": 1,
+      "total": 3,
+      "grade": "4η"
+    },
+    {
+      "id": "event-113",
+      "date": "2027-01-03",
+      "time": "15:30",
+      "title": "Μαραθώνιος",
+      "category": "special",
+      "number": 2,
+      "total": 3,
+      "grade": "4η"
+    },
+    {
+      "id": "event-114",
+      "date": "2027-01-03",
+      "time": "18:00",
+      "title": "Μαραθώνιος",
+      "category": "special",
+      "number": 3,
+      "total": 3,
+      "grade": "4η"
+    },
+    {
+      "id": "event-115",
+      "date": "2027-01-04",
+      "time": "20:00",
+      "title": "Ζεύγη 1-9",
+      "category": "reg",
+      "number": 1,
+      "group": 1,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-116",
+      "date": "2027-01-06",
+      "time": "",
+      "title": "Θεοφάνεια",
+      "category": "holiday"
+    },
+    {
+      "id": "event-117",
+      "date": "2027-01-07",
+      "time": "17:20",
+      "title": "Β ΕΤΟΣ 2",
+      "category": "lesson",
+      "number": 12,
+      "cycle": 2,
+      "cycleNumber": 3
+    },
+    {
+      "id": "event-118",
+      "date": "2027-01-07",
+      "time": "19:30",
+      "title": "Ζεύγη 1-6",
+      "category": "reg",
+      "number": 1,
+      "group": 1,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": false
+    },
+    {
+      "id": "event-119",
+      "date": "2027-01-10",
+      "time": "19:30",
+      "title": "Ζεύγη Όπεν",
+      "category": "reg",
+      "number": 1,
+      "group": 1,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": false
+    },
+    {
+      "id": "event-120",
+      "date": "2027-01-11",
+      "time": "19:00",
+      "title": "Προχωρημένοι",
+      "category": "lesson",
+      "number": 8,
+      "cycle": 1,
+      "cycleNumber": 8
+    },
+    {
+      "id": "event-121",
+      "date": "2027-01-11",
+      "time": "20:00",
+      "title": "Ζεύγη 1-9",
+      "category": "reg",
+      "number": 2,
+      "group": 1,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-122",
+      "date": "2027-01-12",
+      "time": "17:20",
+      "title": "Β ΕΤΟΣ 1",
+      "category": "lesson",
+      "number": 15,
+      "cycle": 2,
+      "cycleNumber": 5
+    },
+    {
+      "id": "event-123",
+      "date": "2027-01-12",
+      "time": "19:45",
+      "title": "Αρχάριοι 1",
+      "category": "lesson",
+      "number": 12,
+      "cycle": 2,
+      "cycleNumber": 3
+    },
+    {
+      "id": "event-124",
+      "date": "2027-01-13",
+      "time": "17:30",
+      "title": "Αρχάριοι 2",
+      "category": "lesson",
+      "number": 11,
+      "cycle": 2,
+      "cycleNumber": 2
+    },
+    {
+      "id": "event-125",
+      "date": "2027-01-13",
+      "time": "20:00",
+      "title": "Ζεύγη Όπεν",
+      "category": "reg",
+      "number": 1,
+      "group": 1,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-126",
+      "date": "2027-01-14",
+      "time": "17:20",
+      "title": "Β ΕΤΟΣ 2",
+      "category": "lesson",
+      "number": 13,
+      "cycle": 2,
+      "cycleNumber": 4
+    },
+    {
+      "id": "event-127",
+      "date": "2027-01-14",
+      "time": "19:30",
+      "title": "Ζεύγη 1-6",
+      "category": "reg",
+      "number": 2,
+      "group": 1,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": false
+    },
+    {
+      "id": "event-128",
+      "date": "2027-01-15",
+      "time": "",
+      "title": "ΠΠ ΜΙΚΤΩΝ ΟΜΑΔΩΝ",
+      "category": "external"
+    },
+    {
+      "id": "event-129",
+      "date": "2027-01-16",
+      "time": "",
+      "title": "ΠΠ ΜΙΚΤΩΝ ΟΜΑΔΩΝ",
+      "category": "external"
+    },
+    {
+      "id": "event-130",
+      "date": "2027-01-17",
+      "time": "19:30",
+      "title": "Ζεύγη Όπεν",
+      "category": "reg",
+      "number": 2,
+      "group": 1,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": false
+    },
+    {
+      "id": "event-131",
+      "date": "2027-01-17",
+      "time": "",
+      "title": "ΠΠ ΜΙΚΤΩΝ ΟΜΑΔΩΝ",
+      "category": "external"
+    },
+    {
+      "id": "event-132",
+      "date": "2027-01-18",
+      "time": "19:00",
+      "title": "Προχωρημένοι",
+      "category": "lesson",
+      "number": 9,
+      "cycle": 1,
+      "cycleNumber": 9
+    },
+    {
+      "id": "event-133",
+      "date": "2027-01-18",
+      "time": "20:00",
+      "title": "Ζεύγη 1-9",
+      "category": "reg",
+      "number": 3,
+      "group": 1,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-134",
+      "date": "2027-01-19",
+      "time": "17:20",
+      "title": "Β ΕΤΟΣ 1",
+      "category": "lesson",
+      "number": 16,
+      "cycle": 2,
+      "cycleNumber": 6
+    },
+    {
+      "id": "event-135",
+      "date": "2027-01-19",
+      "time": "19:45",
+      "title": "Αρχάριοι 1",
+      "category": "lesson",
+      "number": 13,
+      "cycle": 2,
+      "cycleNumber": 4
+    },
+    {
+      "id": "event-136",
+      "date": "2027-01-20",
+      "time": "17:30",
+      "title": "Αρχάριοι 2",
+      "category": "lesson",
+      "number": 12,
+      "cycle": 2,
+      "cycleNumber": 3
+    },
+    {
+      "id": "event-137",
+      "date": "2027-01-20",
+      "time": "20:00",
+      "title": "Ζεύγη Όπεν",
+      "category": "reg",
+      "number": 2,
+      "group": 1,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-138",
+      "date": "2027-01-21",
+      "time": "17:20",
+      "title": "Β ΕΤΟΣ 2",
+      "category": "lesson",
+      "number": 14,
+      "cycle": 2,
+      "cycleNumber": 5
+    },
+    {
+      "id": "event-139",
+      "date": "2027-01-21",
+      "time": "19:30",
+      "title": "ΠΠΖ Προκριμ. ΟΜΗ 1-6 & 1-9 (2ήμερο ή 3ήμερο))",
+      "category": "special",
+      "number": 1,
+      "total": 3
+    },
+    {
+      "id": "event-140",
+      "date": "2027-01-22",
+      "time": "20:30",
+      "title": "ΠΠΖ Προκριμ. ΟΜΗ 1-6 & 1-9 (2ήμερο ή 3ήμερο))",
+      "category": "special",
+      "number": 2,
+      "total": 3
+    },
+    {
+      "id": "event-141",
+      "date": "2027-01-23",
+      "time": "18:30",
+      "title": "2η Μαθητική Ταυτόχρονο",
+      "category": "special",
+      "number": 1,
+      "total": 1
+    },
+    {
+      "id": "event-142",
+      "date": "2027-01-24",
+      "time": "10:30",
+      "title": "ΠΠΖ Προκριμ. ΟΜΗ 1-6 & 1-9 (2ήμερο ή 3ήμερο))",
+      "category": "special",
+      "number": 3,
+      "total": 3
+    },
+    {
+      "id": "event-143",
+      "date": "2027-01-24",
+      "time": "19:30",
+      "title": "Ζεύγη Όπεν",
+      "category": "reg",
+      "number": 3,
+      "group": 1,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": false
+    },
+    {
+      "id": "event-144",
+      "date": "2027-01-25",
+      "time": "19:00",
+      "title": "Προχωρημένοι",
+      "category": "lesson",
+      "number": 10,
+      "cycle": 1,
+      "cycleNumber": 10
+    },
+    {
+      "id": "event-145",
+      "date": "2027-01-25",
+      "time": "20:00",
+      "title": "Ζεύγη 1-9",
+      "category": "reg",
+      "number": 4,
+      "group": 1,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-146",
+      "date": "2027-01-26",
+      "time": "17:20",
+      "title": "Β ΕΤΟΣ 1",
+      "category": "lesson",
+      "number": 17,
+      "cycle": 2,
+      "cycleNumber": 7
+    },
+    {
+      "id": "event-147",
+      "date": "2027-01-26",
+      "time": "19:45",
+      "title": "Αρχάριοι 1",
+      "category": "lesson",
+      "number": 14,
+      "cycle": 2,
+      "cycleNumber": 5
+    },
+    {
+      "id": "event-148",
+      "date": "2027-01-27",
+      "time": "17:30",
+      "title": "Αρχάριοι 2",
+      "category": "lesson",
+      "number": 13,
+      "cycle": 2,
+      "cycleNumber": 4
+    },
+    {
+      "id": "event-149",
+      "date": "2027-01-27",
+      "time": "20:00",
+      "title": "Ζεύγη Όπεν",
+      "category": "reg",
+      "number": 3,
+      "group": 1,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-150",
+      "date": "2027-01-28",
+      "time": "17:20",
+      "title": "Β ΕΤΟΣ 2",
+      "category": "lesson",
+      "number": 15,
+      "cycle": 2,
+      "cycleNumber": 6
+    },
+    {
+      "id": "event-151",
+      "date": "2027-01-28",
+      "time": "19:30",
+      "title": "Ζεύγη 1-6",
+      "category": "reg",
+      "number": 3,
+      "group": 1,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": false
+    },
+    {
+      "id": "event-152",
+      "date": "2027-01-29",
+      "time": "20:30",
+      "title": "ΠΠΖ Προκριμ. ΟΜΗ 1-11 & 1-16",
+      "category": "special",
+      "number": 1,
+      "total": 3
+    },
+    {
+      "id": "event-153",
+      "date": "2027-01-29",
+      "time": "",
+      "title": "ΠΠ ΖΕΥΓΩΝ Προκριματικά",
+      "category": "external"
+    },
+    {
+      "id": "event-154",
+      "date": "2027-01-30",
+      "time": "18:30",
+      "title": "ΠΠΖ Προκριμ. ΟΜΗ 1-11 & 1-16",
+      "category": "special",
+      "number": 2,
+      "total": 3
+    },
+    {
+      "id": "event-155",
+      "date": "2027-01-30",
+      "time": "",
+      "title": "ΠΠ ΖΕΥΓΩΝ Προκριματικά",
+      "category": "external"
+    },
+    {
+      "id": "event-156",
+      "date": "2027-01-31",
+      "time": "10:30",
+      "title": "ΠΠΖ Προκριμ. ΟΜΗ 1-11 & 1-16",
+      "category": "special",
+      "number": 3,
+      "total": 3
+    },
+    {
+      "id": "event-157",
+      "date": "2027-01-31",
+      "time": "",
+      "title": "ΠΠ ΖΕΥΓΩΝ Προκριματικά",
+      "category": "external"
+    },
+    {
+      "id": "event-158",
+      "date": "2027-02-01",
+      "time": "20:00",
+      "title": "Ζεύγη 1-9",
+      "category": "reg",
+      "number": 5,
+      "group": 1,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-159",
+      "date": "2027-02-02",
+      "time": "17:20",
+      "title": "Β ΕΤΟΣ 1",
+      "category": "lesson",
+      "number": 18,
+      "cycle": 2,
+      "cycleNumber": 8
+    },
+    {
+      "id": "event-160",
+      "date": "2027-02-02",
+      "time": "19:45",
+      "title": "Αρχάριοι 1",
+      "category": "lesson",
+      "number": 15,
+      "cycle": 2,
+      "cycleNumber": 6
+    },
+    {
+      "id": "event-161",
+      "date": "2027-02-03",
+      "time": "17:30",
+      "title": "Αρχάριοι 2",
+      "category": "lesson",
+      "number": 14,
+      "cycle": 2,
+      "cycleNumber": 5
+    },
+    {
+      "id": "event-162",
+      "date": "2027-02-03",
+      "time": "20:00",
+      "title": "Ζεύγη Όπεν",
+      "category": "reg",
+      "number": 4,
+      "group": 1,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-163",
+      "date": "2027-02-04",
+      "time": "17:20",
+      "title": "Β ΕΤΟΣ 2",
+      "category": "lesson",
+      "number": 16,
+      "cycle": 2,
+      "cycleNumber": 7
+    },
+    {
+      "id": "event-164",
+      "date": "2027-02-04",
+      "time": "19:30",
+      "title": "Ζεύγη 1-6",
+      "category": "reg",
+      "number": 4,
+      "group": 1,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": false
+    },
+    {
+      "id": "event-165",
+      "date": "2027-02-07",
+      "time": "10:30",
       "title": "ΚΟΠΗ ΠΙΤΑΣ ΟΑΜΧν/ΟΜΗ/ΡΟΜ",
-      "template": "Μεμονωμένη ημερίδα",
-      "grade": "4η",
-      "dates": [
-        "2027-02-07"
-      ],
-      "times": [
-        "10:30"
-      ],
-      "notes": "",
-      "replaces": [],
-      "id": "rmx207265kjvedj",
-      "pending": false
+      "category": "special",
+      "number": 1,
+      "total": 1,
+      "grade": "4η"
     },
     {
-      "kind": "special",
+      "id": "event-166",
+      "date": "2027-02-08",
+      "time": "19:00",
+      "title": "Προχωρημένοι",
+      "category": "lesson",
+      "number": 11,
+      "cycle": 1,
+      "cycleNumber": 11
+    },
+    {
+      "id": "event-167",
+      "date": "2027-02-08",
+      "time": "20:00",
+      "title": "Ζεύγη 1-9",
+      "category": "reg",
+      "number": 6,
+      "group": 1,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-168",
+      "date": "2027-02-09",
+      "time": "17:20",
+      "title": "Β ΕΤΟΣ 1",
+      "category": "lesson",
+      "number": 19,
+      "cycle": 2,
+      "cycleNumber": 9
+    },
+    {
+      "id": "event-169",
+      "date": "2027-02-09",
+      "time": "19:45",
+      "title": "Αρχάριοι 1",
+      "category": "lesson",
+      "number": 16,
+      "cycle": 2,
+      "cycleNumber": 7
+    },
+    {
+      "id": "event-170",
+      "date": "2027-02-10",
+      "time": "17:30",
+      "title": "Αρχάριοι 2",
+      "category": "lesson",
+      "number": 15,
+      "cycle": 2,
+      "cycleNumber": 6
+    },
+    {
+      "id": "event-171",
+      "date": "2027-02-10",
+      "time": "20:00",
+      "title": "Ζεύγη Όπεν",
+      "category": "reg",
+      "number": 5,
+      "group": 1,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-172",
+      "date": "2027-02-11",
+      "time": "17:20",
+      "title": "Β ΕΤΟΣ 2",
+      "category": "lesson",
+      "number": 17,
+      "cycle": 2,
+      "cycleNumber": 8
+    },
+    {
+      "id": "event-173",
+      "date": "2027-02-11",
+      "time": "19:30",
+      "title": "Ζεύγη 1-6",
+      "category": "reg",
+      "number": 5,
+      "group": 1,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": false
+    },
+    {
+      "id": "event-174",
+      "date": "2027-02-12",
+      "time": "",
+      "title": "ΠΠ ΖΕΥΓΩΝ ΤΕΛΙΚΟΣ",
+      "category": "external"
+    },
+    {
+      "id": "event-175",
+      "date": "2027-02-13",
+      "time": "",
+      "title": "ΠΠ ΖΕΥΓΩΝ ΤΕΛΙΚΟΣ",
+      "category": "external"
+    },
+    {
+      "id": "event-176",
+      "date": "2027-02-14",
+      "time": "19:30",
+      "title": "Ζεύγη Όπεν",
+      "category": "reg",
+      "independent": true,
+      "simultaneous": false
+    },
+    {
+      "id": "event-177",
+      "date": "2027-02-14",
+      "time": "",
+      "title": "ΠΠ ΖΕΥΓΩΝ ΤΕΛΙΚΟΣ",
+      "category": "external"
+    },
+    {
+      "id": "event-178",
+      "date": "2027-02-15",
+      "time": "19:00",
+      "title": "Προχωρημένοι",
+      "category": "lesson",
+      "number": 12,
+      "cycle": 1,
+      "cycleNumber": 12
+    },
+    {
+      "id": "event-179",
+      "date": "2027-02-15",
+      "time": "20:00",
+      "title": "Ζεύγη 1-9",
+      "category": "reg",
+      "number": 1,
+      "group": 2,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-180",
+      "date": "2027-02-16",
+      "time": "17:20",
+      "title": "Β ΕΤΟΣ 1",
+      "category": "lesson",
+      "number": 20,
+      "cycle": 2,
+      "cycleNumber": 10
+    },
+    {
+      "id": "event-181",
+      "date": "2027-02-16",
+      "time": "19:45",
+      "title": "Αρχάριοι 1",
+      "category": "lesson",
+      "number": 17,
+      "cycle": 2,
+      "cycleNumber": 8
+    },
+    {
+      "id": "event-182",
+      "date": "2027-02-17",
+      "time": "17:30",
+      "title": "Αρχάριοι 2",
+      "category": "lesson",
+      "number": 16,
+      "cycle": 2,
+      "cycleNumber": 7
+    },
+    {
+      "id": "event-183",
+      "date": "2027-02-17",
+      "time": "20:00",
+      "title": "Ζεύγη Όπεν",
+      "category": "reg",
+      "number": 6,
+      "group": 1,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-184",
+      "date": "2027-02-18",
+      "time": "17:20",
+      "title": "Β ΕΤΟΣ 2",
+      "category": "lesson",
+      "number": 18,
+      "cycle": 2,
+      "cycleNumber": 9
+    },
+    {
+      "id": "event-185",
+      "date": "2027-02-18",
+      "time": "19:30",
+      "title": "ΠΠΟ Προκριμ. ΟΜΗ 1-6 & 1-9 (2ήμερο ή 3ήμερο)",
+      "category": "special",
+      "number": 1,
+      "total": 3
+    },
+    {
+      "id": "event-186",
+      "date": "2027-02-19",
+      "time": "20:30",
+      "title": "ΠΠΟ Προκριμ. ΟΜΗ 1-6 & 1-9 (2ήμερο ή 3ήμερο)",
+      "category": "special",
+      "number": 2,
+      "total": 3
+    },
+    {
+      "id": "event-187",
+      "date": "2027-02-20",
+      "time": "18:30",
+      "title": "3η Μαθητική Ταυτόχρονο",
+      "category": "special",
+      "number": 1,
+      "total": 1
+    },
+    {
+      "id": "event-188",
+      "date": "2027-02-21",
+      "time": "10:30",
+      "title": "ΠΠΟ Προκριμ. ΟΜΗ 1-6 & 1-9 (2ήμερο ή 3ήμερο)",
+      "category": "special",
+      "number": 3,
+      "total": 3
+    },
+    {
+      "id": "event-189",
+      "date": "2027-02-21",
+      "time": "19:30",
+      "title": "Ζεύγη Όπεν",
+      "category": "reg",
+      "number": 4,
+      "group": 1,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": false
+    },
+    {
+      "id": "event-190",
+      "date": "2027-02-22",
+      "time": "20:00",
+      "title": "Ζεύγη 1-9",
+      "category": "reg",
+      "number": 2,
+      "group": 2,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-191",
+      "date": "2027-02-23",
+      "time": "17:20",
+      "title": "Β ΕΤΟΣ 1",
+      "category": "lesson",
+      "number": 21,
+      "cycle": 3,
+      "cycleNumber": 1
+    },
+    {
+      "id": "event-192",
+      "date": "2027-02-23",
+      "time": "19:45",
+      "title": "Αρχάριοι 1",
+      "category": "lesson",
+      "number": 18,
+      "cycle": 2,
+      "cycleNumber": 9
+    },
+    {
+      "id": "event-193",
+      "date": "2027-02-24",
+      "time": "17:30",
+      "title": "Αρχάριοι 2",
+      "category": "lesson",
+      "number": 17,
+      "cycle": 2,
+      "cycleNumber": 8
+    },
+    {
+      "id": "event-194",
+      "date": "2027-02-24",
+      "time": "20:00",
+      "title": "Ζεύγη Όπεν",
+      "category": "reg",
+      "number": 1,
+      "group": 2,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-195",
+      "date": "2027-02-25",
+      "time": "17:20",
+      "title": "Β ΕΤΟΣ 2",
+      "category": "lesson",
+      "number": 19,
+      "cycle": 2,
+      "cycleNumber": 10
+    },
+    {
+      "id": "event-196",
+      "date": "2027-02-25",
+      "time": "19:30",
+      "title": "Ζεύγη 1-6",
+      "category": "reg",
+      "number": 6,
+      "group": 1,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": false
+    },
+    {
+      "id": "event-197",
+      "date": "2027-02-26",
+      "time": "20:30",
+      "title": "ΠΠΟ Προκριμ. ΟΜΗ 1-11 & 1-16",
+      "category": "special",
+      "number": 1,
+      "total": 3
+    },
+    {
+      "id": "event-198",
+      "date": "2027-02-26",
+      "time": "",
+      "title": "ΠΠ ΟΜΑΔΩΝ Προκριματικά",
+      "category": "external"
+    },
+    {
+      "id": "event-199",
+      "date": "2027-02-27",
+      "time": "18:30",
+      "title": "ΠΠΟ Προκριμ. ΟΜΗ 1-11 & 1-16",
+      "category": "special",
+      "number": 2,
+      "total": 3
+    },
+    {
+      "id": "event-200",
+      "date": "2027-02-27",
+      "time": "",
+      "title": "ΠΠ ΟΜΑΔΩΝ Προκριματικά",
+      "category": "external"
+    },
+    {
+      "id": "event-201",
+      "date": "2027-02-28",
+      "time": "10:30",
+      "title": "ΠΠΟ Προκριμ. ΟΜΗ 1-11 & 1-16",
+      "category": "special",
+      "number": 3,
+      "total": 3
+    },
+    {
+      "id": "event-202",
+      "date": "2027-02-28",
+      "time": "",
+      "title": "ΠΠ ΟΜΑΔΩΝ Προκριματικά",
+      "category": "external"
+    },
+    {
+      "id": "event-203",
+      "date": "2027-03-01",
+      "time": "20:00",
+      "title": "Ζεύγη 1-9",
+      "category": "reg",
+      "number": 3,
+      "group": 2,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-204",
+      "date": "2027-03-02",
+      "time": "17:20",
+      "title": "Β ΕΤΟΣ 1",
+      "category": "lesson",
+      "number": 22,
+      "cycle": 3,
+      "cycleNumber": 2
+    },
+    {
+      "id": "event-205",
+      "date": "2027-03-02",
+      "time": "19:45",
+      "title": "Αρχάριοι 1",
+      "category": "lesson",
+      "number": 19,
+      "cycle": 3,
+      "cycleNumber": 1
+    },
+    {
+      "id": "event-206",
+      "date": "2027-03-03",
+      "time": "17:30",
+      "title": "Αρχάριοι 2",
+      "category": "lesson",
+      "number": 18,
+      "cycle": 2,
+      "cycleNumber": 9
+    },
+    {
+      "id": "event-207",
+      "date": "2027-03-03",
+      "time": "20:00",
+      "title": "Ζεύγη Όπεν",
+      "category": "reg",
+      "number": 2,
+      "group": 2,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-208",
+      "date": "2027-03-04",
+      "time": "17:20",
+      "title": "Β ΕΤΟΣ 2",
+      "category": "lesson",
+      "number": 20,
+      "cycle": 3,
+      "cycleNumber": 1
+    },
+    {
+      "id": "event-209",
+      "date": "2027-03-04",
+      "time": "19:30",
+      "title": "Ζεύγη 1-6",
+      "category": "reg",
+      "number": 1,
+      "group": 2,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": false
+    },
+    {
+      "id": "event-210",
+      "date": "2027-03-07",
+      "time": "19:30",
+      "title": "Ζεύγη Όπεν",
+      "category": "reg",
+      "number": 5,
+      "group": 1,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": false
+    },
+    {
+      "id": "event-211",
+      "date": "2027-03-08",
+      "time": "20:00",
+      "title": "Ζεύγη 1-9",
+      "category": "reg",
+      "number": 4,
+      "group": 2,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-212",
+      "date": "2027-03-09",
+      "time": "17:20",
+      "title": "Β ΕΤΟΣ 1",
+      "category": "lesson",
+      "number": 23,
+      "cycle": 3,
+      "cycleNumber": 3
+    },
+    {
+      "id": "event-213",
+      "date": "2027-03-09",
+      "time": "19:45",
+      "title": "Αρχάριοι 1",
+      "category": "lesson",
+      "number": 20,
+      "cycle": 3,
+      "cycleNumber": 2
+    },
+    {
+      "id": "event-214",
+      "date": "2027-03-10",
+      "time": "17:30",
+      "title": "Αρχάριοι 2",
+      "category": "lesson",
+      "number": 19,
+      "cycle": 3,
+      "cycleNumber": 1
+    },
+    {
+      "id": "event-215",
+      "date": "2027-03-10",
+      "time": "20:00",
+      "title": "Ζεύγη Όπεν",
+      "category": "reg",
+      "number": 3,
+      "group": 2,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-216",
+      "date": "2027-03-11",
+      "time": "17:20",
+      "title": "Β ΕΤΟΣ 2",
+      "category": "lesson",
+      "number": 21,
+      "cycle": 3,
+      "cycleNumber": 2
+    },
+    {
+      "id": "event-217",
+      "date": "2027-03-11",
+      "time": "19:30",
+      "title": "Ζεύγη 1-6",
+      "category": "reg",
+      "number": 2,
+      "group": 2,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": false
+    },
+    {
+      "id": "event-218",
+      "date": "2027-03-12",
+      "time": "20:30",
       "title": "CRAZY BRIDGE",
-      "template": "Μεμονωμένη ημερίδα",
-      "grade": "Χωρίς βαθμίδα",
-      "dates": [
-        "2027-03-12"
-      ],
-      "times": [
-        "20:30"
-      ],
-      "notes": "",
-      "replaces": [],
-      "id": "rmx208x0f8exkjm",
-      "pending": false
+      "category": "special",
+      "number": 1,
+      "total": 1
     },
     {
-      "kind": "special",
+      "id": "event-219",
+      "date": "2027-03-13",
+      "time": "",
+      "title": "ΑΠΟΚΡΙΕΣ ΔΙΑΚΟΠΕΣ",
+      "category": "holiday"
+    },
+    {
+      "id": "event-220",
+      "date": "2027-03-14",
+      "time": "",
+      "title": "ΑΠΟΚΡΙΕΣ ΔΙΑΚΟΠΕΣ",
+      "category": "holiday"
+    },
+    {
+      "id": "event-221",
+      "date": "2027-03-15",
+      "time": "",
+      "title": "Καθαρά Δευτέρα",
+      "category": "holiday"
+    },
+    {
+      "id": "event-222",
+      "date": "2027-03-16",
+      "time": "17:20",
+      "title": "Β ΕΤΟΣ 1",
+      "category": "lesson",
+      "number": 24,
+      "cycle": 3,
+      "cycleNumber": 4
+    },
+    {
+      "id": "event-223",
+      "date": "2027-03-16",
+      "time": "19:45",
+      "title": "Αρχάριοι 1",
+      "category": "lesson",
+      "number": 21,
+      "cycle": 3,
+      "cycleNumber": 3
+    },
+    {
+      "id": "event-224",
+      "date": "2027-03-17",
+      "time": "17:30",
+      "title": "Αρχάριοι 2",
+      "category": "lesson",
+      "number": 20,
+      "cycle": 3,
+      "cycleNumber": 2
+    },
+    {
+      "id": "event-225",
+      "date": "2027-03-17",
+      "time": "20:00",
+      "title": "Ζεύγη Όπεν",
+      "category": "reg",
+      "number": 4,
+      "group": 2,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-226",
+      "date": "2027-03-18",
+      "time": "17:20",
+      "title": "Β ΕΤΟΣ 2",
+      "category": "lesson",
+      "number": 22,
+      "cycle": 3,
+      "cycleNumber": 3
+    },
+    {
+      "id": "event-227",
+      "date": "2027-03-18",
+      "time": "19:30",
+      "title": "Ζεύγη 1-6",
+      "category": "reg",
+      "number": 3,
+      "group": 2,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": false
+    },
+    {
+      "id": "event-228",
+      "date": "2027-03-19",
+      "time": "",
+      "title": "ΠΠ ΟΜΑΔΩΝ ΤΕΛΙΚΟΣ",
+      "category": "external"
+    },
+    {
+      "id": "event-229",
+      "date": "2027-03-20",
+      "time": "",
+      "title": "ΠΠ ΟΜΑΔΩΝ ΤΕΛΙΚΟΣ",
+      "category": "external"
+    },
+    {
+      "id": "event-230",
+      "date": "2027-03-21",
+      "time": "19:30",
+      "title": "Ζεύγη Όπεν",
+      "category": "reg",
+      "independent": true,
+      "simultaneous": false
+    },
+    {
+      "id": "event-231",
+      "date": "2027-03-21",
+      "time": "",
+      "title": "ΠΠ ΟΜΑΔΩΝ ΤΕΛΙΚΟΣ",
+      "category": "external"
+    },
+    {
+      "id": "event-232",
+      "date": "2027-03-22",
+      "time": "20:00",
+      "title": "Ζεύγη 1-9",
+      "category": "reg",
+      "number": 5,
+      "group": 2,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-233",
+      "date": "2027-03-23",
+      "time": "17:20",
+      "title": "Β ΕΤΟΣ 1",
+      "category": "lesson",
+      "number": 25,
+      "cycle": 3,
+      "cycleNumber": 5
+    },
+    {
+      "id": "event-234",
+      "date": "2027-03-23",
+      "time": "19:45",
+      "title": "Αρχάριοι 1",
+      "category": "lesson",
+      "number": 22,
+      "cycle": 3,
+      "cycleNumber": 4
+    },
+    {
+      "id": "event-235",
+      "date": "2027-03-24",
+      "time": "17:30",
+      "title": "Αρχάριοι 2",
+      "category": "lesson",
+      "number": 21,
+      "cycle": 3,
+      "cycleNumber": 3
+    },
+    {
+      "id": "event-236",
+      "date": "2027-03-24",
+      "time": "20:00",
+      "title": "Ζεύγη Όπεν",
+      "category": "reg",
+      "number": 5,
+      "group": 2,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-237",
+      "date": "2027-03-25",
+      "time": "",
+      "title": "25η Μαρτίου",
+      "category": "holiday"
+    },
+    {
+      "id": "event-238",
+      "date": "2027-03-25",
+      "time": "",
+      "title": "ΦΕΣΤΙΒΑΛ ΚΑΛΑΜΑΤΑΣ",
+      "category": "external"
+    },
+    {
+      "id": "event-239",
+      "date": "2027-03-26",
+      "time": "",
+      "title": "ΦΕΣΤΙΒΑΛ ΚΑΛΑΜΑΤΑΣ",
+      "category": "external"
+    },
+    {
+      "id": "event-240",
+      "date": "2027-03-27",
+      "time": "18:30",
+      "title": "4η Μαθητική Ταυτόχρονο",
+      "category": "special",
+      "number": 1,
+      "total": 1
+    },
+    {
+      "id": "event-241",
+      "date": "2027-03-27",
+      "time": "",
+      "title": "ΦΕΣΤΙΒΑΛ ΚΑΛΑΜΑΤΑΣ",
+      "category": "external"
+    },
+    {
+      "id": "event-242",
+      "date": "2027-03-28",
+      "time": "19:30",
+      "title": "Ζεύγη Όπεν",
+      "category": "reg",
+      "number": 6,
+      "group": 1,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": false
+    },
+    {
+      "id": "event-243",
+      "date": "2027-03-28",
+      "time": "",
+      "title": "ΦΕΣΤΙΒΑΛ ΚΑΛΑΜΑΤΑΣ",
+      "category": "external"
+    },
+    {
+      "id": "event-244",
+      "date": "2027-03-29",
+      "time": "20:00",
+      "title": "Ζεύγη 1-9",
+      "category": "reg",
+      "number": 6,
+      "group": 2,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-245",
+      "date": "2027-03-30",
+      "time": "17:20",
+      "title": "Β ΕΤΟΣ 1",
+      "category": "lesson",
+      "number": 26,
+      "cycle": 3,
+      "cycleNumber": 6
+    },
+    {
+      "id": "event-246",
+      "date": "2027-03-30",
+      "time": "19:45",
+      "title": "Αρχάριοι 1",
+      "category": "lesson",
+      "number": 23,
+      "cycle": 3,
+      "cycleNumber": 5
+    },
+    {
+      "id": "event-247",
+      "date": "2027-03-31",
+      "time": "17:30",
+      "title": "Αρχάριοι 2",
+      "category": "lesson",
+      "number": 22,
+      "cycle": 3,
+      "cycleNumber": 4
+    },
+    {
+      "id": "event-248",
+      "date": "2027-03-31",
+      "time": "20:00",
+      "title": "Ζεύγη Όπεν",
+      "category": "reg",
+      "number": 6,
+      "group": 2,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-249",
+      "date": "2027-04-01",
+      "time": "17:20",
+      "title": "Β ΕΤΟΣ 2",
+      "category": "lesson",
+      "number": 23,
+      "cycle": 3,
+      "cycleNumber": 4
+    },
+    {
+      "id": "event-250",
+      "date": "2027-04-01",
+      "time": "19:30",
+      "title": "Ζεύγη 1-6",
+      "category": "reg",
+      "number": 4,
+      "group": 2,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": false
+    },
+    {
+      "id": "event-251",
+      "date": "2027-04-02",
+      "time": "",
+      "title": "ΠΕΡΙΦΕΡΕΙΑΚΟ ΑΝ.ΜΑΚ. & ΘΡΑΚΗΣ (ΔΡΑΜΑ)",
+      "category": "external"
+    },
+    {
+      "id": "event-252",
+      "date": "2027-04-03",
+      "time": "",
+      "title": "ΠΕΡΙΦΕΡΕΙΑΚΟ ΑΝ.ΜΑΚ. & ΘΡΑΚΗΣ (ΔΡΑΜΑ)",
+      "category": "external"
+    },
+    {
+      "id": "event-253",
+      "date": "2027-04-04",
+      "time": "19:30",
+      "title": "Ζεύγη Όπεν",
+      "category": "reg",
+      "number": 1,
+      "group": 2,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": false
+    },
+    {
+      "id": "event-254",
+      "date": "2027-04-04",
+      "time": "",
+      "title": "ΠΕΡΙΦΕΡΕΙΑΚΟ ΑΝ.ΜΑΚ. & ΘΡΑΚΗΣ (ΔΡΑΜΑ)",
+      "category": "external"
+    },
+    {
+      "id": "event-255",
+      "date": "2027-04-05",
+      "time": "20:00",
+      "title": "Ζεύγη 1-9",
+      "category": "reg",
+      "number": 1,
+      "group": 3,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-256",
+      "date": "2027-04-06",
+      "time": "17:20",
+      "title": "Β ΕΤΟΣ 1",
+      "category": "lesson",
+      "number": 27,
+      "cycle": 3,
+      "cycleNumber": 7
+    },
+    {
+      "id": "event-257",
+      "date": "2027-04-06",
+      "time": "19:45",
+      "title": "Αρχάριοι 1",
+      "category": "lesson",
+      "number": 24,
+      "cycle": 3,
+      "cycleNumber": 6
+    },
+    {
+      "id": "event-258",
+      "date": "2027-04-07",
+      "time": "17:30",
+      "title": "Αρχάριοι 2",
+      "category": "lesson",
+      "number": 23,
+      "cycle": 3,
+      "cycleNumber": 5
+    },
+    {
+      "id": "event-259",
+      "date": "2027-04-07",
+      "time": "20:00",
+      "title": "Ζεύγη Όπεν",
+      "category": "reg",
+      "number": 1,
+      "group": 3,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-260",
+      "date": "2027-04-08",
+      "time": "17:20",
+      "title": "Β ΕΤΟΣ 2",
+      "category": "lesson",
+      "number": 24,
+      "cycle": 3,
+      "cycleNumber": 5
+    },
+    {
+      "id": "event-261",
+      "date": "2027-04-08",
+      "time": "19:30",
+      "title": "Ζεύγη 1-6",
+      "category": "reg",
+      "number": 5,
+      "group": 2,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": false
+    },
+    {
+      "id": "event-262",
+      "date": "2027-04-09",
+      "time": "",
+      "title": "ΠΠ ΖΕΥΓΩΝ Swiss",
+      "category": "external"
+    },
+    {
+      "id": "event-263",
+      "date": "2027-04-10",
+      "time": "",
+      "title": "ΠΠ ΖΕΥΓΩΝ Swiss",
+      "category": "external"
+    },
+    {
+      "id": "event-264",
+      "date": "2027-04-11",
+      "time": "19:30",
+      "title": "Ζεύγη Όπεν",
+      "category": "reg",
+      "number": 2,
+      "group": 2,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": false
+    },
+    {
+      "id": "event-265",
+      "date": "2027-04-11",
+      "time": "",
+      "title": "ΠΠ ΖΕΥΓΩΝ Swiss",
+      "category": "external"
+    },
+    {
+      "id": "event-266",
+      "date": "2027-04-12",
+      "time": "20:00",
+      "title": "Ζεύγη 1-9",
+      "category": "reg",
+      "number": 2,
+      "group": 3,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-267",
+      "date": "2027-04-13",
+      "time": "17:20",
+      "title": "Β ΕΤΟΣ 1",
+      "category": "lesson",
+      "number": 28,
+      "cycle": 3,
+      "cycleNumber": 8
+    },
+    {
+      "id": "event-268",
+      "date": "2027-04-13",
+      "time": "19:45",
+      "title": "Αρχάριοι 1",
+      "category": "lesson",
+      "number": 25,
+      "cycle": 3,
+      "cycleNumber": 7
+    },
+    {
+      "id": "event-269",
+      "date": "2027-04-14",
+      "time": "17:30",
+      "title": "Αρχάριοι 2",
+      "category": "lesson",
+      "number": 24,
+      "cycle": 3,
+      "cycleNumber": 6
+    },
+    {
+      "id": "event-270",
+      "date": "2027-04-14",
+      "time": "20:00",
+      "title": "Ζεύγη Όπεν",
+      "category": "reg",
+      "number": 2,
+      "group": 3,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-271",
+      "date": "2027-04-15",
+      "time": "17:20",
+      "title": "Β ΕΤΟΣ 2",
+      "category": "lesson",
+      "number": 25,
+      "cycle": 3,
+      "cycleNumber": 6
+    },
+    {
+      "id": "event-272",
+      "date": "2027-04-15",
+      "time": "19:30",
+      "title": "Ζεύγη 1-6",
+      "category": "reg",
+      "number": 6,
+      "group": 2,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": false
+    },
+    {
+      "id": "event-273",
+      "date": "2027-04-17",
+      "time": "10:30",
       "title": "ΔΙΑΣΥΛΛΟΓΙΚΟ ΚΡΗΤΗΣ ΟΜΑΔΩΝ",
-      "template": "Προσαρμοσμένο",
-      "grade": "Χωρίς βαθμίδα",
-      "dates": [
-        "2027-04-17",
-        "2027-04-17",
-        "2027-04-18"
-      ],
-      "times": [
-        "10:30",
-        "18:00",
-        "10:30"
-      ],
-      "notes": "",
-      "replaces": [
-        {
-          "id": "r4",
-          "date": "2027-04-18"
-        }
-      ],
-      "id": "rmx20gstkpj5iid",
-      "pending": false
+      "category": "special",
+      "number": 1,
+      "total": 3
     },
     {
-      "kind": "special",
+      "id": "event-274",
+      "date": "2027-04-17",
+      "time": "18:00",
+      "title": "ΔΙΑΣΥΛΛΟΓΙΚΟ ΚΡΗΤΗΣ ΟΜΑΔΩΝ",
+      "category": "special",
+      "number": 2,
+      "total": 3
+    },
+    {
+      "id": "event-275",
+      "date": "2027-04-17",
+      "time": "18:30",
+      "title": "5η Μαθητική Ταυτόχρονο",
+      "category": "special",
+      "number": 1,
+      "total": 1
+    },
+    {
+      "id": "event-276",
+      "date": "2027-04-18",
+      "time": "10:30",
+      "title": "ΔΙΑΣΥΛΛΟΓΙΚΟ ΚΡΗΤΗΣ ΟΜΑΔΩΝ",
+      "category": "special",
+      "number": 3,
+      "total": 3
+    },
+    {
+      "id": "event-277",
+      "date": "2027-04-19",
+      "time": "20:00",
+      "title": "Ζεύγη 1-9",
+      "category": "reg",
+      "number": 3,
+      "group": 3,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-278",
+      "date": "2027-04-20",
+      "time": "17:20",
+      "title": "Β ΕΤΟΣ 1",
+      "category": "lesson",
+      "number": 29,
+      "cycle": 3,
+      "cycleNumber": 9
+    },
+    {
+      "id": "event-279",
+      "date": "2027-04-20",
+      "time": "19:45",
+      "title": "Αρχάριοι 1",
+      "category": "lesson",
+      "number": 26,
+      "cycle": 3,
+      "cycleNumber": 8
+    },
+    {
+      "id": "event-280",
+      "date": "2027-04-21",
+      "time": "17:30",
+      "title": "Αρχάριοι 2",
+      "category": "lesson",
+      "number": 25,
+      "cycle": 3,
+      "cycleNumber": 7
+    },
+    {
+      "id": "event-281",
+      "date": "2027-04-21",
+      "time": "20:00",
+      "title": "Ζεύγη Όπεν",
+      "category": "reg",
+      "number": 3,
+      "group": 3,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-282",
+      "date": "2027-04-22",
+      "time": "17:20",
+      "title": "Β ΕΤΟΣ 2",
+      "category": "lesson",
+      "number": 26,
+      "cycle": 3,
+      "cycleNumber": 7
+    },
+    {
+      "id": "event-283",
+      "date": "2027-04-22",
+      "time": "19:30",
+      "title": "Ζεύγη 1-6",
+      "category": "reg",
+      "number": 1,
+      "group": 3,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": false
+    },
+    {
+      "id": "event-284",
+      "date": "2027-04-23",
+      "time": "",
+      "title": "ΠΠ Νέων/Παίδων/Βετεράνων",
+      "category": "external"
+    },
+    {
+      "id": "event-285",
+      "date": "2027-04-24",
+      "time": "",
+      "title": "ΠΠ Νέων/Παίδων/Βετεράνων",
+      "category": "external"
+    },
+    {
+      "id": "event-286",
+      "date": "2027-04-25",
+      "time": "19:30",
+      "title": "Ζεύγη Όπεν",
+      "category": "reg",
+      "number": 3,
+      "group": 2,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": false
+    },
+    {
+      "id": "event-287",
+      "date": "2027-04-25",
+      "time": "",
+      "title": "ΠΠ Νέων/Παίδων/Βετεράνων",
+      "category": "external"
+    },
+    {
+      "id": "event-288",
+      "date": "2027-04-26",
+      "time": "20:00",
+      "title": "Ζεύγη 1-9",
+      "category": "reg",
+      "number": 4,
+      "group": 3,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-289",
+      "date": "2027-04-27",
+      "time": "17:20",
+      "title": "Β ΕΤΟΣ 1",
+      "category": "lesson",
+      "number": 30,
+      "cycle": 3,
+      "cycleNumber": 10
+    },
+    {
+      "id": "event-290",
+      "date": "2027-04-27",
+      "time": "19:45",
+      "title": "Αρχάριοι 1",
+      "category": "lesson",
+      "number": 27,
+      "cycle": 3,
+      "cycleNumber": 9
+    },
+    {
+      "id": "event-291",
+      "date": "2027-04-28",
+      "time": "17:30",
+      "title": "Αρχάριοι 2",
+      "category": "lesson",
+      "number": 26,
+      "cycle": 3,
+      "cycleNumber": 8
+    },
+    {
+      "id": "event-292",
+      "date": "2027-04-28",
+      "time": "20:00",
+      "title": "Ζεύγη Όπεν",
+      "category": "reg",
+      "number": 4,
+      "group": 3,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-293",
+      "date": "2027-04-29",
+      "time": "",
+      "title": "ΔΙΑΚΟΠΕΣ ΠΑΣΧΑ",
+      "category": "holiday"
+    },
+    {
+      "id": "event-294",
+      "date": "2027-04-30",
+      "time": "",
+      "title": "Μεγάλη Παρασκευή",
+      "category": "holiday"
+    },
+    {
+      "id": "event-295",
+      "date": "2027-05-01",
+      "time": "",
+      "title": "Πρωτομαγιά",
+      "category": "holiday"
+    },
+    {
+      "id": "event-296",
+      "date": "2027-05-02",
+      "time": "",
+      "title": "Κυριακή του Πάσχα",
+      "category": "holiday"
+    },
+    {
+      "id": "event-297",
+      "date": "2027-05-03",
+      "time": "",
+      "title": "Δευτέρα του Πάσχα",
+      "category": "holiday"
+    },
+    {
+      "id": "event-298",
+      "date": "2027-05-04",
+      "time": "",
+      "title": "ΔΙΑΚΟΠΕΣ ΠΑΣΧΑ",
+      "category": "holiday"
+    },
+    {
+      "id": "event-299",
+      "date": "2027-05-05",
+      "time": "17:30",
+      "title": "Αρχάριοι 2",
+      "category": "lesson",
+      "number": 27,
+      "cycle": 3,
+      "cycleNumber": 9
+    },
+    {
+      "id": "event-300",
+      "date": "2027-05-05",
+      "time": "20:00",
+      "title": "Ζεύγη Όπεν",
+      "category": "reg",
+      "number": 5,
+      "group": 3,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-301",
+      "date": "2027-05-06",
+      "time": "17:20",
+      "title": "Β ΕΤΟΣ 2",
+      "category": "lesson",
+      "number": 27,
+      "cycle": 3,
+      "cycleNumber": 8
+    },
+    {
+      "id": "event-302",
+      "date": "2027-05-06",
+      "time": "19:30",
+      "title": "Ζεύγη 1-6",
+      "category": "reg",
+      "number": 2,
+      "group": 3,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": false
+    },
+    {
+      "id": "event-303",
+      "date": "2027-05-07",
+      "time": "20:30",
       "title": "ΓΚΡΑΝ ΠΡΙ ΖΕΥΓΩΝ",
-      "template": "Τριήμερο Ζευγών",
-      "grade": "4η",
-      "dates": [
-        "2027-05-07",
-        "2027-05-08",
-        "2027-05-09"
-      ],
-      "times": [
-        "20:30",
-        "18:30",
-        "10:30"
-      ],
-      "notes": "",
-      "replaces": [],
-      "id": "rmx20io37sj7zhe",
-      "pending": false
+      "category": "special",
+      "number": 1,
+      "total": 3,
+      "grade": "4η"
     },
     {
-      "kind": "special",
-      "title": "ΤΡΙΗΜΕΡΟ ΟΜΑΔΩΝ",
-      "template": "Τριήμερο Ζευγών",
-      "grade": "3η",
-      "dates": [
-        "2027-08-27",
-        "2027-08-28",
-        "2027-08-29"
-      ],
-      "times": [
-        "20:30",
-        "18:30",
-        "10:30"
-      ],
-      "notes": "",
-      "replaces": [
-        {
-          "id": "r4",
-          "date": "2027-08-29"
-        }
-      ],
-      "id": "rmx20lybje4zmig",
-      "pending": false
-    },
-    {
-      "kind": "special",
+      "id": "event-304",
+      "date": "2027-05-08",
+      "time": "18:30",
       "title": "ΓΚΡΑΝ ΠΡΙ ΖΕΥΓΩΝ",
-      "template": "Τριήμερο Ζευγών",
-      "grade": "4η",
-      "dates": [
-        "2027-06-25",
-        "2027-06-26",
-        "2027-06-27"
-      ],
-      "times": [
-        "20:30",
-        "18:30",
-        "10:30"
-      ],
-      "notes": "",
-      "replaces": [
-        {
-          "id": "r4",
-          "date": "2027-06-27"
-        }
-      ],
-      "id": "rmx20qdf0fo57zp",
-      "pending": false
+      "category": "special",
+      "number": 2,
+      "total": 3,
+      "grade": "4η"
     },
     {
-      "kind": "external",
-      "title": "ΠΠΖ ΚΑΤΗΓΟΡΙΩΝ (Προκριματικά)",
-      "start": "2027-11-05",
-      "end": "2027-11-07",
-      "notes": "",
-      "id": "rmx20svg72wk9g0",
-      "pending": false
+      "id": "event-305",
+      "date": "2027-05-09",
+      "time": "10:30",
+      "title": "ΓΚΡΑΝ ΠΡΙ ΖΕΥΓΩΝ",
+      "category": "special",
+      "number": 3,
+      "total": 3,
+      "grade": "4η"
     },
     {
-      "kind": "special",
-      "title": "ΗΜΙΜΑΡΑΘΩΝΙΟΣ ΟΜΑΔΩΝ (ΧΑΝΙΑ)",
-      "template": "Διήμερο Ομάδων",
-      "grade": "3η",
-      "dates": [
-        "2027-09-26",
-        "2027-09-26"
-      ],
-      "times": [
-        "10:30",
-        "17:00"
-      ],
-      "notes": "",
-      "replaces": [
-        {
-          "id": "r4",
-          "date": "2027-09-26"
-        }
-      ],
-      "id": "rmx24r475hsxijf",
-      "pending": false
+      "id": "event-306",
+      "date": "2027-05-10",
+      "time": "20:00",
+      "title": "Ζεύγη 1-9",
+      "category": "reg",
+      "number": 5,
+      "group": 3,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": true
     },
     {
-      "kind": "special",
-      "title": "ΔΙΗΜΕΡΟ ΟΜΑΔΩΝ",
-      "template": "Διήμερο Ομάδων",
-      "grade": "4η",
-      "dates": [
-        "2027-10-08",
-        "2027-10-10"
-      ],
-      "times": [
-        "20:30",
-        "19:30"
-      ],
-      "notes": "",
-      "replaces": [
-        {
-          "id": "r4",
-          "date": "2027-10-10"
-        }
-      ],
-      "id": "rmx24tu6be1aufr",
-      "pending": false
+      "id": "event-307",
+      "date": "2027-05-12",
+      "time": "20:00",
+      "title": "Ζεύγη Όπεν",
+      "category": "reg",
+      "number": 6,
+      "group": 3,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": true
     },
     {
-      "kind": "external",
-      "title": "ΠΠΖ ΚΑΤΗΓΟΡΙΩΝ ΤΕΛΙΚΟΣ",
-      "start": "2027-12-03",
-      "end": "2027-12-05",
-      "notes": "",
-      "id": "rmx2988jckb1itq",
-      "pending": false
+      "id": "event-308",
+      "date": "2027-05-13",
+      "time": "17:20",
+      "title": "Β ΕΤΟΣ 2",
+      "category": "lesson",
+      "number": 28,
+      "cycle": 3,
+      "cycleNumber": 9
     },
     {
-      "kind": "special",
+      "id": "event-309",
+      "date": "2027-05-13",
+      "time": "19:30",
+      "title": "Ζεύγη 1-6",
+      "category": "reg",
+      "number": 3,
+      "group": 3,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": false
+    },
+    {
+      "id": "event-310",
+      "date": "2027-05-14",
+      "time": "10:30",
       "title": "ΕΚΔΡΟΜΗ ΕΜΠΟΛΙ",
-      "template": "Προσαρμοσμένο",
-      "grade": "Χωρίς βαθμίδα",
-      "dates": [
-        "2027-05-14",
-        "2027-05-15",
-        "2027-05-16",
-        "2027-05-17"
-      ],
-      "times": [
-        "10:30",
-        "10:30",
-        "10:30",
-        "10:30"
-      ],
-      "notes": "",
-      "replaces": [],
-      "id": "rmx543pwo10sz4d",
-      "pending": true
+      "category": "special",
+      "number": 1,
+      "total": 4
     },
     {
-      "kind": "special",
-      "title": "4ήμερο ΟΜΑΔΩΝ ΟΠΕΝ & 1-6",
-      "template": "Προσαρμοσμένο",
-      "grade": "Χωρίς βαθμίδα",
-      "dates": [
-        "2027-08-22",
-        "2027-09-05",
-        "2027-09-12",
-        "2027-09-19"
-      ],
-      "times": [
-        "19:30",
-        "19:30",
-        "19:30",
-        "19:30"
-      ],
-      "notes": "",
-      "replaces": [
-        {
-          "id": "r4",
-          "date": "2027-08-22"
-        },
-        {
-          "id": "r4",
-          "date": "2027-09-05"
-        },
-        {
-          "id": "r4",
-          "date": "2027-09-12"
-        }
-      ],
-      "id": "rmx55qpw4kwlv17",
-      "pending": true
+      "id": "event-311",
+      "date": "2027-05-14",
+      "time": "",
+      "title": "ΠΕΡΙΦΕΡΕΙΑΚΟ ΚΕΝΤ. ΕΛΛΑΔΑΣ (ΚΑΤΕΡΙΝΗ)",
+      "category": "external"
     },
     {
-      "kind": "external",
+      "id": "event-312",
+      "date": "2027-05-15",
+      "time": "10:30",
+      "title": "ΕΚΔΡΟΜΗ ΕΜΠΟΛΙ",
+      "category": "special",
+      "number": 2,
+      "total": 4
+    },
+    {
+      "id": "event-313",
+      "date": "2027-05-15",
+      "time": "",
+      "title": "ΠΕΡΙΦΕΡΕΙΑΚΟ ΚΕΝΤ. ΕΛΛΑΔΑΣ (ΚΑΤΕΡΙΝΗ)",
+      "category": "external"
+    },
+    {
+      "id": "event-314",
+      "date": "2027-05-16",
+      "time": "10:30",
+      "title": "ΕΚΔΡΟΜΗ ΕΜΠΟΛΙ",
+      "category": "special",
+      "number": 3,
+      "total": 4
+    },
+    {
+      "id": "event-315",
+      "date": "2027-05-16",
+      "time": "19:30",
+      "title": "Ζεύγη Όπεν",
+      "category": "reg",
+      "number": 4,
+      "group": 2,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": false
+    },
+    {
+      "id": "event-316",
+      "date": "2027-05-16",
+      "time": "",
+      "title": "ΠΕΡΙΦΕΡΕΙΑΚΟ ΚΕΝΤ. ΕΛΛΑΔΑΣ (ΚΑΤΕΡΙΝΗ)",
+      "category": "external"
+    },
+    {
+      "id": "event-317",
+      "date": "2027-05-17",
+      "time": "10:30",
+      "title": "ΕΚΔΡΟΜΗ ΕΜΠΟΛΙ",
+      "category": "special",
+      "number": 4,
+      "total": 4
+    },
+    {
+      "id": "event-318",
+      "date": "2027-05-17",
+      "time": "20:00",
+      "title": "Ζεύγη 1-9",
+      "category": "reg",
+      "number": 6,
+      "group": 3,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-319",
+      "date": "2027-05-19",
+      "time": "20:00",
+      "title": "Ζεύγη Όπεν",
+      "category": "reg",
+      "number": 1,
+      "group": 4,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-320",
+      "date": "2027-05-20",
+      "time": "17:20",
+      "title": "Β ΕΤΟΣ 2",
+      "category": "lesson",
+      "number": 29,
+      "cycle": 3,
+      "cycleNumber": 10
+    },
+    {
+      "id": "event-321",
+      "date": "2027-05-20",
+      "time": "19:30",
+      "title": "Ζεύγη 1-6",
+      "category": "reg",
+      "number": 4,
+      "group": 3,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": false
+    },
+    {
+      "id": "event-322",
+      "date": "2027-05-21",
+      "time": "",
       "title": "ΠΠ ΜΑΘΗΤΩΝ",
-      "start": "2027-05-21",
-      "end": "2027-05-23",
-      "notes": "",
-      "id": "rmx9bxo9y6a8elx",
-      "pending": false
+      "category": "external"
     },
     {
-      "kind": "external",
-      "title": "ΦΕΣΤΙΒΑΛ ΟΑΜΠΕΙ",
-      "start": "2027-09-10",
-      "end": "2027-09-12",
-      "notes": "",
-      "id": "rmx9c1w6jz1a6i9",
-      "pending": false
+      "id": "event-323",
+      "date": "2027-05-21",
+      "time": "",
+      "title": "ΦΕΣΤΙΒΑΛ ΑΟΤ (ΒΥΖΑΝΤΙΝΟ)",
+      "category": "external"
     },
     {
-      "kind": "external",
+      "id": "event-324",
+      "date": "2027-05-22",
+      "time": "",
+      "title": "ΠΠ ΜΑΘΗΤΩΝ",
+      "category": "external"
+    },
+    {
+      "id": "event-325",
+      "date": "2027-05-22",
+      "time": "",
+      "title": "ΦΕΣΤΙΒΑΛ ΑΟΤ (ΒΥΖΑΝΤΙΝΟ)",
+      "category": "external"
+    },
+    {
+      "id": "event-326",
+      "date": "2027-05-23",
+      "time": "19:30",
+      "title": "Ζεύγη Όπεν",
+      "category": "reg",
+      "number": 5,
+      "group": 2,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": false
+    },
+    {
+      "id": "event-327",
+      "date": "2027-05-23",
+      "time": "",
+      "title": "ΠΠ ΜΑΘΗΤΩΝ",
+      "category": "external"
+    },
+    {
+      "id": "event-328",
+      "date": "2027-05-23",
+      "time": "",
+      "title": "ΦΕΣΤΙΒΑΛ ΑΟΤ (ΒΥΖΑΝΤΙΝΟ)",
+      "category": "external"
+    },
+    {
+      "id": "event-329",
+      "date": "2027-05-24",
+      "time": "20:00",
+      "title": "Ζεύγη 1-9",
+      "category": "reg",
+      "number": 1,
+      "group": 4,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-330",
+      "date": "2027-05-26",
+      "time": "20:00",
+      "title": "Ζεύγη Όπεν",
+      "category": "reg",
+      "number": 2,
+      "group": 4,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-331",
+      "date": "2027-05-27",
+      "time": "19:30",
+      "title": "Ζεύγη 1-6",
+      "category": "reg",
+      "number": 5,
+      "group": 3,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": false
+    },
+    {
+      "id": "event-332",
+      "date": "2027-05-28",
+      "time": "",
+      "title": "ΠΕΡΙΦΕΡΕΙΑΚΟ ΚΕΝΤ. & ΔΥΤ. ΜΑΚ/ΝΙΑΣ (ΘΕΣ/ΝΙΚΗ)",
+      "category": "external"
+    },
+    {
+      "id": "event-333",
+      "date": "2027-05-29",
+      "time": "",
+      "title": "ΠΕΡΙΦΕΡΕΙΑΚΟ ΚΕΝΤ. & ΔΥΤ. ΜΑΚ/ΝΙΑΣ (ΘΕΣ/ΝΙΚΗ)",
+      "category": "external"
+    },
+    {
+      "id": "event-334",
+      "date": "2027-05-30",
+      "time": "19:30",
+      "title": "Ζεύγη Όπεν",
+      "category": "reg",
+      "number": 6,
+      "group": 2,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": false
+    },
+    {
+      "id": "event-335",
+      "date": "2027-05-30",
+      "time": "",
+      "title": "ΠΕΡΙΦΕΡΕΙΑΚΟ ΚΕΝΤ. & ΔΥΤ. ΜΑΚ/ΝΙΑΣ (ΘΕΣ/ΝΙΚΗ)",
+      "category": "external"
+    },
+    {
+      "id": "event-336",
+      "date": "2027-05-31",
+      "time": "20:00",
+      "title": "Ζεύγη 1-9",
+      "category": "reg",
+      "number": 2,
+      "group": 4,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-337",
+      "date": "2027-06-02",
+      "time": "20:00",
+      "title": "Ζεύγη Όπεν",
+      "category": "reg",
+      "number": 3,
+      "group": 4,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-338",
+      "date": "2027-06-03",
+      "time": "19:30",
+      "title": "Ζεύγη 1-6",
+      "category": "reg",
+      "number": 6,
+      "group": 3,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": false
+    },
+    {
+      "id": "event-339",
+      "date": "2027-06-04",
+      "time": "",
       "title": "ΦΕΣΤΙΒΑΛ ΟΑΜΚΗ (Ανθοκομική)",
-      "start": "2027-06-04",
-      "end": "2027-06-06",
-      "notes": "",
-      "id": "rmx9lwqgplwlhd3",
-      "pending": false
+      "category": "external"
     },
     {
-      "kind": "external",
+      "id": "event-340",
+      "date": "2027-06-05",
+      "time": "",
+      "title": "ΦΕΣΤΙΒΑΛ ΟΑΜΚΗ (Ανθοκομική)",
+      "category": "external"
+    },
+    {
+      "id": "event-341",
+      "date": "2027-06-06",
+      "time": "19:30",
+      "title": "Ζεύγη Όπεν",
+      "category": "reg",
+      "number": 1,
+      "group": 3,
+      "groupTotal": 5,
+      "independent": false,
+      "simultaneous": false
+    },
+    {
+      "id": "event-342",
+      "date": "2027-06-06",
+      "time": "",
+      "title": "ΦΕΣΤΙΒΑΛ ΟΑΜΚΗ (Ανθοκομική)",
+      "category": "external"
+    },
+    {
+      "id": "event-343",
+      "date": "2027-06-07",
+      "time": "20:00",
+      "title": "Ζεύγη 1-9",
+      "category": "reg",
+      "number": 3,
+      "group": 4,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-344",
+      "date": "2027-06-09",
+      "time": "20:00",
+      "title": "Ζεύγη Όπεν",
+      "category": "reg",
+      "number": 4,
+      "group": 4,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-345",
+      "date": "2027-06-10",
+      "time": "19:30",
+      "title": "Ζεύγη 1-6",
+      "category": "reg",
+      "number": 1,
+      "group": 4,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": false
+    },
+    {
+      "id": "event-346",
+      "date": "2027-06-13",
+      "time": "19:30",
+      "title": "Ζεύγη Όπεν",
+      "category": "reg",
+      "number": 2,
+      "group": 3,
+      "groupTotal": 5,
+      "independent": false,
+      "simultaneous": false
+    },
+    {
+      "id": "event-347",
+      "date": "2027-06-14",
+      "time": "20:00",
+      "title": "Ζεύγη 1-9",
+      "category": "reg",
+      "number": 4,
+      "group": 4,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-348",
+      "date": "2027-06-16",
+      "time": "20:00",
+      "title": "Ζεύγη Όπεν",
+      "category": "reg",
+      "number": 5,
+      "group": 4,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-349",
+      "date": "2027-06-17",
+      "time": "19:30",
+      "title": "Ζεύγη 1-6",
+      "category": "reg",
+      "number": 2,
+      "group": 4,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": false
+    },
+    {
+      "id": "event-350",
+      "date": "2027-06-20",
+      "time": "19:30",
+      "title": "Ζεύγη Όπεν",
+      "category": "reg",
+      "number": 3,
+      "group": 3,
+      "groupTotal": 5,
+      "independent": false,
+      "simultaneous": false
+    },
+    {
+      "id": "event-351",
+      "date": "2027-06-21",
+      "time": "",
+      "title": "Αγίου Πνεύματος",
+      "category": "holiday"
+    },
+    {
+      "id": "event-352",
+      "date": "2027-06-23",
+      "time": "20:00",
+      "title": "Ζεύγη Όπεν",
+      "category": "reg",
+      "number": 6,
+      "group": 4,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-353",
+      "date": "2027-06-24",
+      "time": "19:30",
+      "title": "Ζεύγη 1-6",
+      "category": "reg",
+      "number": 3,
+      "group": 4,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": false
+    },
+    {
+      "id": "event-354",
+      "date": "2027-06-25",
+      "time": "20:30",
+      "title": "ΓΚΡΑΝ ΠΡΙ ΖΕΥΓΩΝ",
+      "category": "special",
+      "number": 1,
+      "total": 3,
+      "grade": "4η"
+    },
+    {
+      "id": "event-355",
+      "date": "2027-06-26",
+      "time": "18:30",
+      "title": "ΓΚΡΑΝ ΠΡΙ ΖΕΥΓΩΝ",
+      "category": "special",
+      "number": 2,
+      "total": 3,
+      "grade": "4η"
+    },
+    {
+      "id": "event-356",
+      "date": "2027-06-27",
+      "time": "10:30",
+      "title": "ΓΚΡΑΝ ΠΡΙ ΖΕΥΓΩΝ",
+      "category": "special",
+      "number": 3,
+      "total": 3,
+      "grade": "4η"
+    },
+    {
+      "id": "event-357",
+      "date": "2027-06-28",
+      "time": "20:00",
+      "title": "Ζεύγη 1-9",
+      "category": "reg",
+      "number": 5,
+      "group": 4,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-358",
+      "date": "2027-06-30",
+      "time": "20:00",
+      "title": "Ζεύγη Όπεν",
+      "category": "reg",
+      "number": 1,
+      "group": 5,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-359",
+      "date": "2027-07-01",
+      "time": "19:30",
+      "title": "Ζεύγη 1-6",
+      "category": "reg",
+      "number": 4,
+      "group": 4,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": false
+    },
+    {
+      "id": "event-360",
+      "date": "2027-07-04",
+      "time": "19:30",
+      "title": "Ζεύγη Όπεν",
+      "category": "reg",
+      "number": 4,
+      "group": 3,
+      "groupTotal": 5,
+      "independent": false,
+      "simultaneous": false
+    },
+    {
+      "id": "event-361",
+      "date": "2027-07-05",
+      "time": "20:00",
+      "title": "Ζεύγη 1-9",
+      "category": "reg",
+      "number": 6,
+      "group": 4,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-362",
+      "date": "2027-07-07",
+      "time": "20:00",
+      "title": "Ζεύγη Όπεν",
+      "category": "reg",
+      "number": 2,
+      "group": 5,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-363",
+      "date": "2027-07-08",
+      "time": "19:30",
+      "title": "Ζεύγη 1-6",
+      "category": "reg",
+      "number": 5,
+      "group": 4,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": false
+    },
+    {
+      "id": "event-364",
+      "date": "2027-07-09",
+      "time": "",
+      "title": "ΠΕΡΙΦΕΡΕΙΑΚΟ ΑΤΤΙΚΗΣ",
+      "category": "external"
+    },
+    {
+      "id": "event-365",
+      "date": "2027-07-10",
+      "time": "",
+      "title": "ΠΕΡΙΦΕΡΕΙΑΚΟ ΑΤΤΙΚΗΣ",
+      "category": "external"
+    },
+    {
+      "id": "event-366",
+      "date": "2027-07-11",
+      "time": "19:30",
+      "title": "Ζεύγη Όπεν",
+      "category": "reg",
+      "number": 5,
+      "group": 3,
+      "groupTotal": 5,
+      "independent": false,
+      "simultaneous": false
+    },
+    {
+      "id": "event-367",
+      "date": "2027-07-11",
+      "time": "",
+      "title": "ΠΕΡΙΦΕΡΕΙΑΚΟ ΑΤΤΙΚΗΣ",
+      "category": "external"
+    },
+    {
+      "id": "event-368",
+      "date": "2027-07-12",
+      "time": "20:00",
+      "title": "Ζεύγη 1-9",
+      "category": "reg",
+      "number": 1,
+      "group": 5,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-369",
+      "date": "2027-07-14",
+      "time": "20:00",
+      "title": "Ζεύγη Όπεν",
+      "category": "reg",
+      "number": 3,
+      "group": 5,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-370",
+      "date": "2027-07-15",
+      "time": "19:30",
+      "title": "Ζεύγη 1-6",
+      "category": "reg",
+      "number": 6,
+      "group": 4,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": false
+    },
+    {
+      "id": "event-371",
+      "date": "2027-07-18",
+      "time": "19:30",
+      "title": "Ζεύγη Όπεν",
+      "category": "reg",
+      "number": 1,
+      "group": 4,
+      "groupTotal": 5,
+      "independent": false,
+      "simultaneous": false
+    },
+    {
+      "id": "event-372",
+      "date": "2027-07-19",
+      "time": "20:00",
+      "title": "Ζεύγη 1-9",
+      "category": "reg",
+      "number": 2,
+      "group": 5,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-373",
+      "date": "2027-07-21",
+      "time": "20:00",
+      "title": "Ζεύγη Όπεν",
+      "category": "reg",
+      "number": 4,
+      "group": 5,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-374",
+      "date": "2027-07-22",
+      "time": "19:30",
+      "title": "Ζεύγη 1-6",
+      "category": "reg",
+      "number": 1,
+      "group": 5,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": false
+    },
+    {
+      "id": "event-375",
+      "date": "2027-07-25",
+      "time": "19:30",
+      "title": "Ζεύγη Όπεν",
+      "category": "reg",
+      "number": 2,
+      "group": 4,
+      "groupTotal": 5,
+      "independent": false,
+      "simultaneous": false
+    },
+    {
+      "id": "event-376",
+      "date": "2027-07-26",
+      "time": "20:00",
+      "title": "Ζεύγη 1-9",
+      "category": "reg",
+      "number": 3,
+      "group": 5,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-377",
+      "date": "2027-07-28",
+      "time": "20:00",
+      "title": "Ζεύγη Όπεν",
+      "category": "reg",
+      "number": 5,
+      "group": 5,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-378",
+      "date": "2027-07-29",
+      "time": "19:30",
+      "title": "ΠΕΡΙΦΕΡΕΙΑΚΟ ΚΡΗΤΗΣ ΟΜΑΔΕΣ",
+      "category": "special",
+      "number": 1,
+      "total": 2
+    },
+    {
+      "id": "event-379",
+      "date": "2027-07-30",
+      "time": "20:30",
+      "title": "ΠΕΡΙΦΕΡΕΙΑΚΟ ΚΡΗΤΗΣ ΖΕΥΓΗ",
+      "category": "special",
+      "number": 1,
+      "total": 3
+    },
+    {
+      "id": "event-380",
+      "date": "2027-07-31",
+      "time": "10:30",
+      "title": "ΠΕΡΙΦΕΡΕΙΑΚΟ ΚΡΗΤΗΣ ΟΜΑΔΕΣ",
+      "category": "special",
+      "number": 2,
+      "total": 2
+    },
+    {
+      "id": "event-381",
+      "date": "2027-07-31",
+      "time": "18:30",
+      "title": "ΠΕΡΙΦΕΡΕΙΑΚΟ ΚΡΗΤΗΣ ΖΕΥΓΗ",
+      "category": "special",
+      "number": 2,
+      "total": 3
+    },
+    {
+      "id": "event-382",
+      "date": "2027-08-01",
+      "time": "10:30",
+      "title": "ΠΕΡΙΦΕΡΕΙΑΚΟ ΚΡΗΤΗΣ ΖΕΥΓΗ",
+      "category": "special",
+      "number": 3,
+      "total": 3
+    },
+    {
+      "id": "event-383",
+      "date": "2027-08-02",
+      "time": "20:00",
+      "title": "Ζεύγη 1-9",
+      "category": "reg",
+      "number": 4,
+      "group": 5,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-384",
+      "date": "2027-08-04",
+      "time": "20:00",
+      "title": "Ζεύγη Όπεν",
+      "category": "reg",
+      "number": 6,
+      "group": 5,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-385",
+      "date": "2027-08-05",
+      "time": "19:30",
+      "title": "Ζεύγη 1-6",
+      "category": "reg",
+      "number": 2,
+      "group": 5,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": false
+    },
+    {
+      "id": "event-386",
+      "date": "2027-08-08",
+      "time": "19:30",
+      "title": "Ζεύγη Όπεν",
+      "category": "reg",
+      "number": 3,
+      "group": 4,
+      "groupTotal": 5,
+      "independent": false,
+      "simultaneous": false
+    },
+    {
+      "id": "event-387",
+      "date": "2027-08-09",
+      "time": "20:00",
+      "title": "Ζεύγη 1-9",
+      "category": "reg",
+      "number": 5,
+      "group": 5,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-388",
+      "date": "2027-08-11",
+      "time": "20:00",
+      "title": "Ζεύγη Όπεν",
+      "category": "reg",
+      "number": 1,
+      "group": 6,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-389",
+      "date": "2027-08-12",
+      "time": "",
+      "title": "ΘΕΡΙΝΕΣ ΔΙΑΚΟΠΕΣ",
+      "category": "holiday"
+    },
+    {
+      "id": "event-390",
+      "date": "2027-08-13",
+      "time": "",
+      "title": "ΘΕΡΙΝΕΣ ΔΙΑΚΟΠΕΣ",
+      "category": "holiday"
+    },
+    {
+      "id": "event-391",
+      "date": "2027-08-14",
+      "time": "",
+      "title": "ΘΕΡΙΝΕΣ ΔΙΑΚΟΠΕΣ",
+      "category": "holiday"
+    },
+    {
+      "id": "event-392",
+      "date": "2027-08-15",
+      "time": "",
+      "title": "Κοίμηση της Θεοτόκου",
+      "category": "holiday"
+    },
+    {
+      "id": "event-393",
+      "date": "2027-08-16",
+      "time": "",
+      "title": "ΘΕΡΙΝΕΣ ΔΙΑΚΟΠΕΣ",
+      "category": "holiday"
+    },
+    {
+      "id": "event-394",
+      "date": "2027-08-17",
+      "time": "",
+      "title": "ΘΕΡΙΝΕΣ ΔΙΑΚΟΠΕΣ",
+      "category": "holiday"
+    },
+    {
+      "id": "event-395",
+      "date": "2027-08-18",
+      "time": "20:00",
+      "title": "Ζεύγη Όπεν",
+      "category": "reg",
+      "number": 2,
+      "group": 6,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-396",
+      "date": "2027-08-19",
+      "time": "19:30",
+      "title": "Ζεύγη 1-6",
+      "category": "reg",
+      "number": 3,
+      "group": 5,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": false
+    },
+    {
+      "id": "event-397",
+      "date": "2027-08-22",
+      "time": "19:30",
+      "title": "4ήμερο ΟΜΑΔΩΝ ΟΠΕΝ & 1-6",
+      "category": "special",
+      "number": 1,
+      "total": 4
+    },
+    {
+      "id": "event-398",
+      "date": "2027-08-23",
+      "time": "20:00",
+      "title": "Ζεύγη 1-9",
+      "category": "reg",
+      "number": 6,
+      "group": 5,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-399",
+      "date": "2027-08-25",
+      "time": "20:00",
+      "title": "Ζεύγη Όπεν",
+      "category": "reg",
+      "number": 3,
+      "group": 6,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-400",
+      "date": "2027-08-26",
+      "time": "19:30",
+      "title": "Ζεύγη 1-6",
+      "category": "reg",
+      "number": 4,
+      "group": 5,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": false
+    },
+    {
+      "id": "event-401",
+      "date": "2027-08-27",
+      "time": "20:30",
+      "title": "ΤΡΙΗΜΕΡΟ ΟΜΑΔΩΝ",
+      "category": "special",
+      "number": 1,
+      "total": 3,
+      "grade": "3η"
+    },
+    {
+      "id": "event-402",
+      "date": "2027-08-28",
+      "time": "18:30",
+      "title": "ΤΡΙΗΜΕΡΟ ΟΜΑΔΩΝ",
+      "category": "special",
+      "number": 2,
+      "total": 3,
+      "grade": "3η"
+    },
+    {
+      "id": "event-403",
+      "date": "2027-08-29",
+      "time": "10:30",
+      "title": "ΤΡΙΗΜΕΡΟ ΟΜΑΔΩΝ",
+      "category": "special",
+      "number": 3,
+      "total": 3,
+      "grade": "3η"
+    },
+    {
+      "id": "event-404",
+      "date": "2027-08-30",
+      "time": "20:00",
+      "title": "Ζεύγη 1-9",
+      "category": "reg",
+      "number": 1,
+      "group": 6,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-405",
+      "date": "2027-09-01",
+      "time": "20:00",
+      "title": "Ζεύγη Όπεν",
+      "category": "reg",
+      "number": 4,
+      "group": 6,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-406",
+      "date": "2027-09-02",
+      "time": "19:30",
+      "title": "Ζεύγη 1-6",
+      "category": "reg",
+      "number": 5,
+      "group": 5,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": false
+    },
+    {
+      "id": "event-407",
+      "date": "2027-09-03",
+      "time": "",
+      "title": "ΠΕΡΙΦΕΡΕΙΑΚΟ ΠΕΛ/ΣΟΥ (ΠΑΤΡΑ)",
+      "category": "external"
+    },
+    {
+      "id": "event-408",
+      "date": "2027-09-04",
+      "time": "",
+      "title": "ΠΕΡΙΦΕΡΕΙΑΚΟ ΠΕΛ/ΣΟΥ (ΠΑΤΡΑ)",
+      "category": "external"
+    },
+    {
+      "id": "event-409",
+      "date": "2027-09-05",
+      "time": "19:30",
+      "title": "4ήμερο ΟΜΑΔΩΝ ΟΠΕΝ & 1-6",
+      "category": "special",
+      "number": 2,
+      "total": 4
+    },
+    {
+      "id": "event-410",
+      "date": "2027-09-05",
+      "time": "",
+      "title": "ΠΕΡΙΦΕΡΕΙΑΚΟ ΠΕΛ/ΣΟΥ (ΠΑΤΡΑ)",
+      "category": "external"
+    },
+    {
+      "id": "event-411",
+      "date": "2027-09-06",
+      "time": "20:00",
+      "title": "Ζεύγη 1-9",
+      "category": "reg",
+      "number": 2,
+      "group": 6,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-412",
+      "date": "2027-09-08",
+      "time": "20:00",
+      "title": "Ζεύγη Όπεν",
+      "category": "reg",
+      "number": 5,
+      "group": 6,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-413",
+      "date": "2027-09-09",
+      "time": "19:30",
+      "title": "Ζεύγη 1-6",
+      "category": "reg",
+      "number": 6,
+      "group": 5,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": false
+    },
+    {
+      "id": "event-414",
+      "date": "2027-09-10",
+      "time": "",
+      "title": "ΦΕΣΤΙΒΑΛ ΟΑΜΠΕΙ",
+      "category": "external"
+    },
+    {
+      "id": "event-415",
+      "date": "2027-09-11",
+      "time": "",
+      "title": "ΦΕΣΤΙΒΑΛ ΟΑΜΠΕΙ",
+      "category": "external"
+    },
+    {
+      "id": "event-416",
+      "date": "2027-09-12",
+      "time": "19:30",
+      "title": "4ήμερο ΟΜΑΔΩΝ ΟΠΕΝ & 1-6",
+      "category": "special",
+      "number": 3,
+      "total": 4
+    },
+    {
+      "id": "event-417",
+      "date": "2027-09-12",
+      "time": "",
+      "title": "ΦΕΣΤΙΒΑΛ ΟΑΜΠΕΙ",
+      "category": "external"
+    },
+    {
+      "id": "event-418",
+      "date": "2027-09-13",
+      "time": "20:00",
+      "title": "Ζεύγη 1-9",
+      "category": "reg",
+      "number": 3,
+      "group": 6,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-419",
+      "date": "2027-09-15",
+      "time": "20:00",
+      "title": "Ζεύγη Όπεν",
+      "category": "reg",
+      "number": 6,
+      "group": 6,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-420",
+      "date": "2027-09-16",
+      "time": "19:30",
+      "title": "Ζεύγη 1-6",
+      "category": "reg",
+      "number": 1,
+      "group": 6,
+      "groupTotal": 5,
+      "independent": false,
+      "simultaneous": false
+    },
+    {
+      "id": "event-421",
+      "date": "2027-09-17",
+      "time": "",
+      "title": "ΠΠ ΓΥΝΑΙΚΩΝ/ΑΝΔΡΩΝ",
+      "category": "external"
+    },
+    {
+      "id": "event-422",
+      "date": "2027-09-18",
+      "time": "",
+      "title": "ΠΠ ΓΥΝΑΙΚΩΝ/ΑΝΔΡΩΝ",
+      "category": "external"
+    },
+    {
+      "id": "event-423",
+      "date": "2027-09-19",
+      "time": "19:30",
+      "title": "4ήμερο ΟΜΑΔΩΝ ΟΠΕΝ & 1-6",
+      "category": "special",
+      "number": 4,
+      "total": 4
+    },
+    {
+      "id": "event-424",
+      "date": "2027-09-19",
+      "time": "",
+      "title": "ΠΠ ΓΥΝΑΙΚΩΝ/ΑΝΔΡΩΝ",
+      "category": "external"
+    },
+    {
+      "id": "event-425",
+      "date": "2027-09-20",
+      "time": "20:00",
+      "title": "Ζεύγη 1-9",
+      "category": "reg",
+      "number": 4,
+      "group": 6,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-426",
+      "date": "2027-09-22",
+      "time": "20:00",
+      "title": "Ζεύγη Όπεν",
+      "category": "reg",
+      "number": 1,
+      "group": 7,
+      "groupTotal": 5,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-427",
+      "date": "2027-09-23",
+      "time": "19:30",
+      "title": "Ζεύγη 1-6",
+      "category": "reg",
+      "number": 2,
+      "group": 6,
+      "groupTotal": 5,
+      "independent": false,
+      "simultaneous": false
+    },
+    {
+      "id": "event-428",
+      "date": "2027-09-26",
+      "time": "10:30",
+      "title": "ΗΜΙΜΑΡΑΘΩΝΙΟΣ ΟΜΑΔΩΝ (ΧΑΝΙΑ)",
+      "category": "special",
+      "number": 1,
+      "total": 2,
+      "grade": "3η"
+    },
+    {
+      "id": "event-429",
+      "date": "2027-09-26",
+      "time": "17:00",
+      "title": "ΗΜΙΜΑΡΑΘΩΝΙΟΣ ΟΜΑΔΩΝ (ΧΑΝΙΑ)",
+      "category": "special",
+      "number": 2,
+      "total": 2,
+      "grade": "3η"
+    },
+    {
+      "id": "event-430",
+      "date": "2027-09-27",
+      "time": "20:00",
+      "title": "Ζεύγη 1-9",
+      "category": "reg",
+      "number": 5,
+      "group": 6,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-431",
+      "date": "2027-09-29",
+      "time": "20:00",
+      "title": "Ζεύγη Όπεν",
+      "category": "reg",
+      "number": 2,
+      "group": 7,
+      "groupTotal": 5,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-432",
+      "date": "2027-09-30",
+      "time": "19:30",
+      "title": "Ζεύγη 1-6",
+      "category": "reg",
+      "number": 3,
+      "group": 6,
+      "groupTotal": 5,
+      "independent": false,
+      "simultaneous": false
+    },
+    {
+      "id": "event-433",
+      "date": "2027-10-01",
+      "time": "",
+      "title": "ΠΠ ΜΙΚΤΩΝ ΖΕΥΓΩΝ",
+      "category": "external"
+    },
+    {
+      "id": "event-434",
+      "date": "2027-10-02",
+      "time": "",
+      "title": "ΠΠ ΜΙΚΤΩΝ ΖΕΥΓΩΝ",
+      "category": "external"
+    },
+    {
+      "id": "event-435",
+      "date": "2027-10-03",
+      "time": "19:30",
+      "title": "Ζεύγη Όπεν",
+      "category": "reg",
+      "independent": true,
+      "simultaneous": false
+    },
+    {
+      "id": "event-436",
+      "date": "2027-10-03",
+      "time": "",
+      "title": "ΠΠ ΜΙΚΤΩΝ ΖΕΥΓΩΝ",
+      "category": "external"
+    },
+    {
+      "id": "event-437",
+      "date": "2027-10-04",
+      "time": "20:00",
+      "title": "Ζεύγη 1-9",
+      "category": "reg",
+      "number": 6,
+      "group": 6,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-438",
+      "date": "2027-10-06",
+      "time": "20:00",
+      "title": "Ζεύγη Όπεν",
+      "category": "reg",
+      "number": 3,
+      "group": 7,
+      "groupTotal": 5,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-439",
+      "date": "2027-10-07",
+      "time": "19:30",
+      "title": "Ζεύγη 1-6",
+      "category": "reg",
+      "number": 4,
+      "group": 6,
+      "groupTotal": 5,
+      "independent": false,
+      "simultaneous": false
+    },
+    {
+      "id": "event-440",
+      "date": "2027-10-08",
+      "time": "20:30",
+      "title": "ΔΙΗΜΕΡΟ ΟΜΑΔΩΝ",
+      "category": "special",
+      "number": 1,
+      "total": 2,
+      "grade": "4η"
+    },
+    {
+      "id": "event-441",
+      "date": "2027-10-10",
+      "time": "19:30",
+      "title": "ΔΙΗΜΕΡΟ ΟΜΑΔΩΝ",
+      "category": "special",
+      "number": 2,
+      "total": 2,
+      "grade": "4η"
+    },
+    {
+      "id": "event-442",
+      "date": "2027-10-11",
+      "time": "20:00",
+      "title": "Ζεύγη 1-9",
+      "category": "reg",
+      "number": 1,
+      "group": 7,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-443",
+      "date": "2027-10-13",
+      "time": "20:00",
+      "title": "Ζεύγη Όπεν",
+      "category": "reg",
+      "number": 4,
+      "group": 7,
+      "groupTotal": 5,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-444",
+      "date": "2027-10-14",
+      "time": "19:30",
+      "title": "Ζεύγη 1-6",
+      "category": "reg",
+      "number": 5,
+      "group": 6,
+      "groupTotal": 5,
+      "independent": false,
+      "simultaneous": false
+    },
+    {
+      "id": "event-445",
+      "date": "2027-10-15",
+      "time": "",
+      "title": "ΔΙΑΣΥΛΛΟΓΙΚΟ ΠΡΩΤΑΘΛΗΜΑ",
+      "category": "external"
+    },
+    {
+      "id": "event-446",
+      "date": "2027-10-16",
+      "time": "",
+      "title": "ΔΙΑΣΥΛΛΟΓΙΚΟ ΠΡΩΤΑΘΛΗΜΑ",
+      "category": "external"
+    },
+    {
+      "id": "event-447",
+      "date": "2027-10-17",
+      "time": "",
+      "title": "ΔΙΑΣΥΛΛΟΓΙΚΟ ΠΡΩΤΑΘΛΗΜΑ",
+      "category": "external"
+    },
+    {
+      "id": "event-448",
+      "date": "2027-10-18",
+      "time": "20:00",
+      "title": "Ζεύγη 1-9",
+      "category": "reg",
+      "number": 2,
+      "group": 7,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-449",
+      "date": "2027-10-20",
+      "time": "20:00",
+      "title": "Ζεύγη Όπεν",
+      "category": "reg",
+      "number": 5,
+      "group": 7,
+      "groupTotal": 5,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-450",
+      "date": "2027-10-21",
+      "time": "19:30",
+      "title": "Ζεύγη 1-6",
+      "category": "reg",
+      "number": 1,
+      "group": 7,
+      "groupTotal": 5,
+      "independent": false,
+      "simultaneous": false
+    },
+    {
+      "id": "event-451",
+      "date": "2027-10-24",
+      "time": "19:30",
+      "title": "Ζεύγη Όπεν",
+      "category": "reg",
+      "number": 4,
+      "group": 4,
+      "groupTotal": 5,
+      "independent": false,
+      "simultaneous": false
+    },
+    {
+      "id": "event-452",
+      "date": "2027-10-25",
+      "time": "20:00",
+      "title": "Ζεύγη 1-9",
+      "category": "reg",
+      "number": 3,
+      "group": 7,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-453",
+      "date": "2027-10-27",
+      "time": "20:00",
+      "title": "Ζεύγη Όπεν",
+      "category": "reg",
+      "number": 1,
+      "group": 8,
+      "groupTotal": 5,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-454",
+      "date": "2027-10-28",
+      "time": "",
+      "title": "28η Οκτωβρίου",
+      "category": "holiday"
+    },
+    {
+      "id": "event-455",
+      "date": "2027-10-31",
+      "time": "19:30",
+      "title": "Ζεύγη Όπεν",
+      "category": "reg",
+      "number": 5,
+      "group": 4,
+      "groupTotal": 5,
+      "independent": false,
+      "simultaneous": false
+    },
+    {
+      "id": "event-456",
+      "date": "2027-11-01",
+      "time": "20:00",
+      "title": "Ζεύγη 1-9",
+      "category": "reg",
+      "number": 4,
+      "group": 7,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-457",
+      "date": "2027-11-03",
+      "time": "20:00",
+      "title": "Ζεύγη Όπεν",
+      "category": "reg",
+      "number": 2,
+      "group": 8,
+      "groupTotal": 5,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-458",
+      "date": "2027-11-04",
+      "time": "19:30",
+      "title": "Ζεύγη 1-6",
+      "category": "reg",
+      "number": 2,
+      "group": 7,
+      "groupTotal": 5,
+      "independent": false,
+      "simultaneous": false
+    },
+    {
+      "id": "event-459",
+      "date": "2027-11-05",
+      "time": "",
+      "title": "ΠΠΖ ΚΑΤΗΓΟΡΙΩΝ (Προκριματικά)",
+      "category": "external"
+    },
+    {
+      "id": "event-460",
+      "date": "2027-11-06",
+      "time": "",
+      "title": "ΠΠΖ ΚΑΤΗΓΟΡΙΩΝ (Προκριματικά)",
+      "category": "external"
+    },
+    {
+      "id": "event-461",
+      "date": "2027-11-07",
+      "time": "",
+      "title": "ΠΠΖ ΚΑΤΗΓΟΡΙΩΝ (Προκριματικά)",
+      "category": "external"
+    },
+    {
+      "id": "event-462",
+      "date": "2027-11-08",
+      "time": "20:00",
+      "title": "Ζεύγη 1-9",
+      "category": "reg",
+      "number": 5,
+      "group": 7,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-463",
+      "date": "2027-11-10",
+      "time": "20:00",
+      "title": "Ζεύγη Όπεν",
+      "category": "reg",
+      "number": 3,
+      "group": 8,
+      "groupTotal": 5,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-464",
+      "date": "2027-11-11",
+      "time": "19:30",
+      "title": "Ζεύγη 1-6",
+      "category": "reg",
+      "number": 3,
+      "group": 7,
+      "groupTotal": 5,
+      "independent": false,
+      "simultaneous": false
+    },
+    {
+      "id": "event-465",
+      "date": "2027-11-14",
+      "time": "19:30",
+      "title": "Ζεύγη Όπεν",
+      "category": "reg",
+      "number": 1,
+      "group": 5,
+      "groupTotal": 5,
+      "independent": false,
+      "simultaneous": false
+    },
+    {
+      "id": "event-466",
+      "date": "2027-11-15",
+      "time": "20:00",
+      "title": "Ζεύγη 1-9",
+      "category": "reg",
+      "number": 6,
+      "group": 7,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-467",
+      "date": "2027-11-17",
+      "time": "20:00",
+      "title": "Ζεύγη Όπεν",
+      "category": "reg",
+      "number": 4,
+      "group": 8,
+      "groupTotal": 5,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-468",
+      "date": "2027-11-18",
+      "time": "19:30",
+      "title": "Ζεύγη 1-6",
+      "category": "reg",
+      "number": 4,
+      "group": 7,
+      "groupTotal": 5,
+      "independent": false,
+      "simultaneous": false
+    },
+    {
+      "id": "event-469",
+      "date": "2027-11-19",
+      "time": "",
+      "title": "ΚΥΠΕΛΛΟ ΕΛΛΑΔΑΣ",
+      "category": "external"
+    },
+    {
+      "id": "event-470",
+      "date": "2027-11-20",
+      "time": "",
+      "title": "ΚΥΠΕΛΛΟ ΕΛΛΑΔΑΣ",
+      "category": "external"
+    },
+    {
+      "id": "event-471",
+      "date": "2027-11-21",
+      "time": "19:30",
+      "title": "Ζεύγη Όπεν",
+      "category": "reg",
+      "independent": true,
+      "simultaneous": false
+    },
+    {
+      "id": "event-472",
+      "date": "2027-11-21",
+      "time": "",
+      "title": "ΚΥΠΕΛΛΟ ΕΛΛΑΔΑΣ",
+      "category": "external"
+    },
+    {
+      "id": "event-473",
+      "date": "2027-11-22",
+      "time": "20:00",
+      "title": "Ζεύγη 1-9",
+      "category": "reg",
+      "number": 1,
+      "group": 8,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-474",
+      "date": "2027-11-24",
+      "time": "20:00",
+      "title": "Ζεύγη Όπεν",
+      "category": "reg",
+      "number": 5,
+      "group": 8,
+      "groupTotal": 5,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-475",
+      "date": "2027-11-25",
+      "time": "19:30",
+      "title": "Ζεύγη 1-6",
+      "category": "reg",
+      "number": 5,
+      "group": 7,
+      "groupTotal": 5,
+      "independent": false,
+      "simultaneous": false
+    },
+    {
+      "id": "event-476",
+      "date": "2027-11-28",
+      "time": "19:30",
+      "title": "Ζεύγη Όπεν",
+      "category": "reg",
+      "number": 2,
+      "group": 5,
+      "groupTotal": 5,
+      "independent": false,
+      "simultaneous": false
+    },
+    {
+      "id": "event-477",
+      "date": "2027-11-29",
+      "time": "20:00",
+      "title": "Ζεύγη 1-9",
+      "category": "reg",
+      "number": 2,
+      "group": 8,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-478",
+      "date": "2027-12-01",
+      "time": "20:00",
+      "title": "Ζεύγη Όπεν",
+      "category": "reg",
+      "number": 1,
+      "group": 9,
+      "groupTotal": 5,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-479",
+      "date": "2027-12-02",
+      "time": "19:30",
+      "title": "Ζεύγη 1-6",
+      "category": "reg",
+      "number": 1,
+      "group": 8,
+      "groupTotal": 5,
+      "independent": false,
+      "simultaneous": false
+    },
+    {
+      "id": "event-480",
+      "date": "2027-12-03",
+      "time": "",
+      "title": "ΠΠΖ ΚΑΤΗΓΟΡΙΩΝ ΤΕΛΙΚΟΣ",
+      "category": "external"
+    },
+    {
+      "id": "event-481",
+      "date": "2027-12-04",
+      "time": "",
+      "title": "ΠΠΖ ΚΑΤΗΓΟΡΙΩΝ ΤΕΛΙΚΟΣ",
+      "category": "external"
+    },
+    {
+      "id": "event-482",
+      "date": "2027-12-05",
+      "time": "19:30",
+      "title": "Ζεύγη Όπεν",
+      "category": "reg",
+      "number": 3,
+      "group": 5,
+      "groupTotal": 5,
+      "independent": false,
+      "simultaneous": false
+    },
+    {
+      "id": "event-483",
+      "date": "2027-12-05",
+      "time": "",
+      "title": "ΠΠΖ ΚΑΤΗΓΟΡΙΩΝ ΤΕΛΙΚΟΣ",
+      "category": "external"
+    },
+    {
+      "id": "event-484",
+      "date": "2027-12-06",
+      "time": "20:00",
+      "title": "Ζεύγη 1-9",
+      "category": "reg",
+      "number": 3,
+      "group": 8,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-485",
+      "date": "2027-12-08",
+      "time": "20:00",
+      "title": "Ζεύγη Όπεν",
+      "category": "reg",
+      "number": 2,
+      "group": 9,
+      "groupTotal": 5,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-486",
+      "date": "2027-12-09",
+      "time": "19:30",
+      "title": "Ζεύγη 1-6",
+      "category": "reg",
+      "number": 2,
+      "group": 8,
+      "groupTotal": 5,
+      "independent": false,
+      "simultaneous": false
+    },
+    {
+      "id": "event-487",
+      "date": "2027-12-12",
+      "time": "19:30",
+      "title": "Ζεύγη Όπεν",
+      "category": "reg",
+      "number": 4,
+      "group": 5,
+      "groupTotal": 5,
+      "independent": false,
+      "simultaneous": false
+    },
+    {
+      "id": "event-488",
+      "date": "2027-12-13",
+      "time": "20:00",
+      "title": "Ζεύγη 1-9",
+      "category": "reg",
+      "number": 4,
+      "group": 8,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-489",
+      "date": "2027-12-15",
+      "time": "20:00",
+      "title": "Ζεύγη Όπεν",
+      "category": "reg",
+      "number": 3,
+      "group": 9,
+      "groupTotal": 5,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-490",
+      "date": "2027-12-16",
+      "time": "19:30",
+      "title": "Ζεύγη 1-6",
+      "category": "reg",
+      "number": 3,
+      "group": 8,
+      "groupTotal": 5,
+      "independent": false,
+      "simultaneous": false
+    },
+    {
+      "id": "event-491",
+      "date": "2027-12-16",
+      "time": "",
       "title": "ΠΕΡΙΦΕΡΕΙΑΚΟ ΒΟΡ. ΕΛΛΑΔΑΣ (ΘΕΣ/ΝΙΚΗ)",
-      "start": "2027-12-16",
-      "end": "2027-12-19",
-      "notes": "",
-      "id": "rmx9m2rnlm5b0k2",
-      "pending": false
+      "category": "external"
+    },
+    {
+      "id": "event-492",
+      "date": "2027-12-17",
+      "time": "",
+      "title": "ΠΕΡΙΦΕΡΕΙΑΚΟ ΒΟΡ. ΕΛΛΑΔΑΣ (ΘΕΣ/ΝΙΚΗ)",
+      "category": "external"
+    },
+    {
+      "id": "event-493",
+      "date": "2027-12-18",
+      "time": "",
+      "title": "ΠΕΡΙΦΕΡΕΙΑΚΟ ΒΟΡ. ΕΛΛΑΔΑΣ (ΘΕΣ/ΝΙΚΗ)",
+      "category": "external"
+    },
+    {
+      "id": "event-494",
+      "date": "2027-12-19",
+      "time": "19:30",
+      "title": "Ζεύγη Όπεν",
+      "category": "reg",
+      "number": 5,
+      "group": 5,
+      "groupTotal": 5,
+      "independent": false,
+      "simultaneous": false
+    },
+    {
+      "id": "event-495",
+      "date": "2027-12-19",
+      "time": "",
+      "title": "ΠΕΡΙΦΕΡΕΙΑΚΟ ΒΟΡ. ΕΛΛΑΔΑΣ (ΘΕΣ/ΝΙΚΗ)",
+      "category": "external"
+    },
+    {
+      "id": "event-496",
+      "date": "2027-12-20",
+      "time": "20:00",
+      "title": "Ζεύγη 1-9",
+      "category": "reg",
+      "number": 5,
+      "group": 8,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-497",
+      "date": "2027-12-22",
+      "time": "20:00",
+      "title": "Ζεύγη Όπεν",
+      "category": "reg",
+      "number": 4,
+      "group": 9,
+      "groupTotal": 5,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-498",
+      "date": "2027-12-23",
+      "time": "19:30",
+      "title": "Ζεύγη 1-6",
+      "category": "reg",
+      "number": 4,
+      "group": 8,
+      "groupTotal": 5,
+      "independent": false,
+      "simultaneous": false
+    },
+    {
+      "id": "event-499",
+      "date": "2027-12-25",
+      "time": "",
+      "title": "Χριστούγεννα",
+      "category": "holiday"
+    },
+    {
+      "id": "event-500",
+      "date": "2027-12-26",
+      "time": "",
+      "title": "Σύναξη της Θεοτόκου",
+      "category": "holiday"
+    },
+    {
+      "id": "event-501",
+      "date": "2027-12-27",
+      "time": "20:00",
+      "title": "Ζεύγη 1-9",
+      "category": "reg",
+      "number": 6,
+      "group": 8,
+      "groupTotal": 6,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-502",
+      "date": "2027-12-29",
+      "time": "20:00",
+      "title": "Ζεύγη Όπεν",
+      "category": "reg",
+      "number": 5,
+      "group": 9,
+      "groupTotal": 5,
+      "independent": false,
+      "simultaneous": true
+    },
+    {
+      "id": "event-503",
+      "date": "2027-12-30",
+      "time": "19:30",
+      "title": "Ζεύγη 1-6",
+      "category": "reg",
+      "number": 5,
+      "group": 8,
+      "groupTotal": 5,
+      "independent": false,
+      "simultaneous": false
     }
-  ],
-  "cutoff": "2027-01-03",
-  "approvedState": {
-    "records": [
-      {
-        "id": "r1",
-        "kind": "regular",
-        "title": "Ζεύγη 1-9",
-        "start": "2026-11-16",
-        "end": "2027-12-27",
-        "time": "20:00",
-        "simultaneous": true,
-        "overrides": {},
-        "independent": [
-          "2026-12-28"
-        ],
-        "excluded": [],
-        "notes": ""
-      },
-      {
-        "id": "r2",
-        "kind": "regular",
-        "title": "Ζεύγη Όπεν",
-        "start": "2026-11-11",
-        "end": "2027-12-29",
-        "time": "20:00",
-        "simultaneous": true,
-        "overrides": {},
-        "independent": [
-          "2026-12-30",
-          "2026-12-13",
-          "2026-12-23"
-        ],
-        "excluded": [],
-        "notes": ""
-      },
-      {
-        "id": "r3",
-        "kind": "regular",
-        "title": "Ζεύγη 1-6",
-        "start": "2026-11-12",
-        "end": "2027-12-30",
-        "time": "19:30",
-        "simultaneous": false,
-        "overrides": {},
-        "independent": [],
-        "excluded": [
-          "2027-01-21",
-          "2027-02-18",
-          "2027-07-29"
-        ],
-        "notes": ""
-      },
-      {
-        "id": "r4",
-        "kind": "regular",
-        "title": "Ζεύγη Όπεν",
-        "start": "2026-10-25",
-        "end": "2027-12-26",
-        "time": "19:30",
-        "simultaneous": false,
-        "overrides": {},
-        "independent": [
-          "2026-11-29"
-        ],
-        "excluded": [
-          "2026-11-01",
-          "2027-02-07",
-          "2027-02-28",
-          "2026-12-20",
-          "2027-05-09",
-          "2027-10-17",
-          "2027-01-03",
-          "2026-12-27",
-          "2026-11-15",
-          "2027-01-31",
-          "2027-08-01",
-          "2027-04-18",
-          "2027-08-29",
-          "2027-06-27",
-          "2027-09-19",
-          "2027-10-03"
-        ],
-        "notes": ""
-      },
-      {
-        "id": "l1",
-        "kind": "lesson",
-        "title": "Αρχάριοι 1",
-        "start": "2026-10-13",
-        "count": 27,
-        "cycles": 3,
-        "perCycle": 9,
-        "startingNumber": 1,
-        "time": "19:45",
-        "excluded": [
-          "2027-01-05",
-          "2026-12-29"
-        ],
-        "overrides": {},
-        "notes": "",
-        "pending": false
-      },
-      {
-        "id": "l2",
-        "kind": "lesson",
-        "title": "Προχωρημένοι",
-        "start": "2026-11-09",
-        "count": 12,
-        "cycles": 1,
-        "perCycle": 12,
-        "startingNumber": 1,
-        "time": "19:00",
-        "excluded": [
-          "2027-02-01",
-          "2027-01-04",
-          "2026-12-28"
-        ],
-        "overrides": {},
-        "notes": ""
-      },
-      {
-        "id": "rmwtsxoihycf37c",
-        "kind": "holiday",
-        "title": "Πρωτοχρονιά",
-        "start": "2027-01-01",
-        "blocks": [
-          "regular",
-          "lesson"
-        ]
-      },
-      {
-        "id": "rmwtsxqxtrjd956",
-        "kind": "holiday",
-        "title": "Θεοφάνεια",
-        "start": "2027-01-06",
-        "blocks": [
-          "regular",
-          "lesson"
-        ]
-      },
-      {
-        "id": "rmwtsxt0id6pwku",
-        "kind": "holiday",
-        "title": "Καθαρά Δευτέρα",
-        "start": "2027-03-15",
-        "blocks": [
-          "regular",
-          "lesson"
-        ]
-      },
-      {
-        "id": "rmwtsxviprgo9i9",
-        "kind": "holiday",
-        "title": "25η Μαρτίου",
-        "start": "2027-03-25",
-        "blocks": [
-          "regular",
-          "lesson"
-        ]
-      },
-      {
-        "id": "rmwtsxxkhkaksf8",
-        "kind": "holiday",
-        "title": "Μεγάλη Παρασκευή",
-        "start": "2027-04-30",
-        "blocks": [
-          "regular",
-          "lesson"
-        ]
-      },
-      {
-        "id": "rmwtsxzd5i6bcwe",
-        "kind": "holiday",
-        "title": "Πρωτομαγιά",
-        "start": "2027-05-01",
-        "blocks": [
-          "regular",
-          "lesson"
-        ]
-      },
-      {
-        "id": "rmwtsy11lcpz2va",
-        "kind": "holiday",
-        "title": "Κυριακή του Πάσχα",
-        "start": "2027-05-02",
-        "blocks": [
-          "regular",
-          "lesson"
-        ]
-      },
-      {
-        "id": "rmwtsy3ex2feq3n",
-        "kind": "holiday",
-        "title": "Δευτέρα του Πάσχα",
-        "start": "2027-05-03",
-        "blocks": [
-          "regular",
-          "lesson"
-        ]
-      },
-      {
-        "id": "rmwtsy7g9waqdvo",
-        "kind": "holiday",
-        "title": "Αγίου Πνεύματος",
-        "start": "2027-06-21",
-        "blocks": [
-          "regular",
-          "lesson"
-        ]
-      },
-      {
-        "id": "rmwtsyaaieqgwax",
-        "kind": "holiday",
-        "title": "Κοίμηση της Θεοτόκου",
-        "start": "2027-08-15",
-        "blocks": [
-          "regular",
-          "lesson"
-        ]
-      },
-      {
-        "id": "rmwtsyepewvadbu",
-        "kind": "holiday",
-        "title": "28η Οκτωβρίου",
-        "start": "2027-10-28",
-        "blocks": [
-          "regular",
-          "lesson"
-        ]
-      },
-      {
-        "id": "rmwtsyjzmz98hpg",
-        "kind": "holiday",
-        "title": "Χριστούγεννα",
-        "start": "2027-12-25",
-        "blocks": [
-          "regular",
-          "lesson"
-        ]
-      },
-      {
-        "id": "rmwtsyn1eoqwtg9",
-        "kind": "holiday",
-        "title": "Σύναξη της Θεοτόκου",
-        "start": "2027-12-26",
-        "blocks": [
-          "regular",
-          "lesson"
-        ]
-      },
-      {
-        "kind": "special",
-        "title": "Μαραθώνιος",
-        "template": "Προσαρμοσμένο",
-        "grade": "4η",
-        "dates": [
-          "2027-01-03",
-          "2027-01-03",
-          "2027-01-03"
-        ],
-        "times": [
-          "10:30",
-          "15:30",
-          "18:00"
-        ],
-        "notes": "",
-        "replaces": [
-          {
-            "id": "r4",
-            "date": "2027-01-03"
-          }
-        ],
-        "id": "rmwum6up3ml91nz"
-      },
-      {
-        "kind": "external",
-        "title": "ΠΠ ΜΙΚΤΩΝ ΟΜΑΔΩΝ",
-        "start": "2027-01-15",
-        "end": "2027-01-17",
-        "notes": "",
-        "id": "rmwum9jebyvi1ny",
-        "pending": false
-      },
-      {
-        "kind": "external",
-        "title": "ΠΠ ΖΕΥΓΩΝ Προκριματικά",
-        "start": "2027-01-29",
-        "end": "2027-01-31",
-        "notes": "",
-        "id": "rmwumbknqwch9dk",
-        "pending": false
-      },
-      {
-        "kind": "external",
-        "title": "ΠΠ ΖΕΥΓΩΝ ΤΕΛΙΚΟΣ",
-        "start": "2027-02-12",
-        "end": "2027-02-14",
-        "notes": "",
-        "id": "rmwumcq2e43br0r"
-      },
-      {
-        "kind": "external",
-        "title": "ΠΠ ΖΕΥΓΩΝ ΚΑΤΗΓΟΡΙΩΝ Τελικός",
-        "start": "2026-12-11",
-        "end": "2026-12-13",
-        "notes": "",
-        "id": "rmwumg9mj7n36uq",
-        "pending": false
-      },
-      {
-        "kind": "external",
-        "title": "ΠΠ ΟΜΑΔΩΝ Προκριματικά",
-        "start": "2027-02-26",
-        "end": "2027-02-28",
-        "notes": "",
-        "id": "rmwuuq2r563mx83"
-      },
-      {
-        "kind": "external",
-        "title": "ΠΠ ΟΜΑΔΩΝ ΤΕΛΙΚΟΣ",
-        "start": "2027-03-19",
-        "end": "2027-03-21",
-        "notes": "",
-        "id": "rmwuuslyzf2fhxi"
-      },
-      {
-        "kind": "external",
-        "title": "ΦΕΣΤΙΒΑΛ ΚΑΛΑΜΑΤΑΣ",
-        "start": "2027-03-25",
-        "end": "2027-03-28",
-        "notes": "",
-        "id": "rmwuuu3l9dma6x8"
-      },
-      {
-        "kind": "external",
-        "title": "ΠΠ ΖΕΥΓΩΝ Swiss",
-        "start": "2027-04-09",
-        "end": "2027-04-11",
-        "notes": "",
-        "id": "rmwuuws6obwqjeg"
-      },
-      {
-        "kind": "special",
-        "title": "ΕΟΡΤΑΣΤΙΚΗ",
-        "template": "Μεμονωμένη ημερίδα",
-        "grade": "4η",
-        "dates": [
-          "2026-12-27"
-        ],
-        "times": [
-          "19:00"
-        ],
-        "notes": "ΟΠΕΝ stratified",
-        "replaces": [
-          {
-            "id": "r4",
-            "date": "2026-12-27"
-          }
-        ],
-        "id": "rmwv1ab7v3egfqc",
-        "pending": false
-      },
-      {
-        "kind": "special",
-        "title": "ΠΠΖΚ προκριματικά",
-        "template": "Προκριματικά",
-        "grade": "Χωρίς βαθμίδα",
-        "dates": [
-          "2026-11-13",
-          "2026-11-14",
-          "2026-11-15"
-        ],
-        "times": [
-          "20:30",
-          "18:30",
-          "10:30"
-        ],
-        "notes": "ΟΠΕΝ & 1-11",
-        "replaces": [
-          {
-            "id": "r4",
-            "date": "2026-11-15"
-          }
-        ],
-        "id": "rmwv1j4fplj6lwd"
-      },
-      {
-        "id": "rmwv1li1k34lbch",
-        "kind": "holiday",
-        "title": "ΑΡΓΙΑ",
-        "start": "2026-12-24",
-        "blocks": [
-          "regular",
-          "lesson"
-        ]
-      },
-      {
-        "id": "rmwv1m2tlpdiiq7",
-        "kind": "holiday",
-        "title": "ΑΡΓΙΑ",
-        "start": "2026-12-31",
-        "blocks": [
-          "regular",
-          "lesson"
-        ]
-      },
-      {
-        "kind": "lesson",
-        "title": "Αρχάριοι 2",
-        "start": "2026-10-14",
-        "count": 27,
-        "cycles": 3,
-        "perCycle": 9,
-        "startingNumber": 1,
-        "time": "17:30",
-        "notes": "",
-        "id": "rmwv34m30gyyodp",
-        "excluded": [
-          "2026-12-30",
-          "2026-12-23"
-        ],
-        "overrides": {}
-      },
-      {
-        "kind": "lesson",
-        "title": "Β ΕΤΟΣ 1",
-        "start": "2026-09-15",
-        "count": 30,
-        "cycles": 3,
-        "perCycle": 10,
-        "startingNumber": 1,
-        "time": "17:20",
-        "notes": "",
-        "id": "rmwv3dienv4bass",
-        "excluded": [
-          "2026-09-22",
-          "2026-12-29",
-          "2027-01-05"
-        ],
-        "overrides": {}
-      },
-      {
-        "kind": "lesson",
-        "title": "Β ΕΤΟΣ 2",
-        "start": "2026-10-01",
-        "count": 29,
-        "cycles": 3,
-        "perCycle": 9,
-        "startingNumber": 1,
-        "time": "17:20",
-        "notes": "",
-        "id": "rmwv3q0avvz49x6",
-        "excluded": [
-          "2026-12-17"
-        ],
-        "overrides": {},
-        "cycleSizes": [
-          9,
-          10,
-          10
-        ],
-        "pending": false
-      },
-      {
-        "kind": "special",
-        "title": "ΠΠΖ Προκριμ. ΟΜΗ 1-6 & 1-9 (2ήμερο ή 3ήμερο))",
-        "template": "Προκριματικά",
-        "grade": "Χωρίς βαθμίδα",
-        "dates": [
-          "2027-01-21",
-          "2027-01-22",
-          "2027-01-24"
-        ],
-        "times": [
-          "19:30",
-          "20:30",
-          "10:30"
-        ],
-        "notes": "Αν ο αγώνας δεν είναι ενιαίος, τότε θα διεξαχθούν δύο ημερίδες, Παρασκευή και Κυριακή",
-        "replaces": [
-          {
-            "id": "r3",
-            "date": "2027-01-21"
-          }
-        ],
-        "id": "rmwv3xoxtn3etqr",
-        "pending": false
-      },
-      {
-        "kind": "special",
-        "title": "ΠΠΖ Προκριμ. ΟΜΗ 1-11 & 1-16",
-        "template": "Προκριματικά",
-        "grade": "Χωρίς βαθμίδα",
-        "dates": [
-          "2027-01-29",
-          "2027-01-30",
-          "2027-01-31"
-        ],
-        "times": [
-          "20:30",
-          "18:30",
-          "10:30"
-        ],
-        "notes": "",
-        "replaces": [
-          {
-            "id": "r4",
-            "date": "2027-01-31"
-          }
-        ],
-        "id": "rmwv3zvdnffat1c",
-        "pending": false
-      },
-      {
-        "kind": "special",
-        "title": "2η Μαθητική Ταυτόχρονο",
-        "template": "Μεμονωμένη ημερίδα",
-        "grade": "Χωρίς βαθμίδα",
-        "dates": [
-          "2027-01-23"
-        ],
-        "times": [
-          "18:30"
-        ],
-        "notes": "",
-        "replaces": [],
-        "id": "rmwv4b3g9ihtuv9"
-      },
-      {
-        "kind": "special",
-        "title": "3η Μαθητική Ταυτόχρονο",
-        "template": "Μεμονωμένη ημερίδα",
-        "grade": "Χωρίς βαθμίδα",
-        "dates": [
-          "2027-02-20"
-        ],
-        "times": [
-          "18:30"
-        ],
-        "notes": "",
-        "replaces": [],
-        "id": "rmwv4e8fhf5h3cc"
-      },
-      {
-        "kind": "special",
-        "title": "ΠΠΟ Προκριμ. ΟΜΗ 1-6 & 1-9 (2ήμερο ή 3ήμερο)",
-        "template": "Προκριματικά",
-        "grade": "Χωρίς βαθμίδα",
-        "dates": [
-          "2027-02-18",
-          "2027-02-19",
-          "2027-02-21"
-        ],
-        "times": [
-          "19:30",
-          "20:30",
-          "10:30"
-        ],
-        "notes": "",
-        "replaces": [
-          {
-            "id": "r3",
-            "date": "2027-02-18"
-          }
-        ],
-        "id": "rmwv4gkhr25ou46",
-        "pending": false
-      },
-      {
-        "kind": "special",
-        "title": "ΠΠΟ Προκριμ. ΟΜΗ 1-11 & 1-16",
-        "template": "Προκριματικά",
-        "grade": "Χωρίς βαθμίδα",
-        "dates": [
-          "2027-02-26",
-          "2027-02-27",
-          "2027-02-28"
-        ],
-        "times": [
-          "20:30",
-          "18:30",
-          "10:30"
-        ],
-        "notes": "",
-        "replaces": [],
-        "id": "rmwv4ifhlgznhxg",
-        "pending": false
-      },
-      {
-        "kind": "special",
-        "title": "4η Μαθητική Ταυτόχρονο",
-        "template": "Μεμονωμένη ημερίδα",
-        "grade": "Χωρίς βαθμίδα",
-        "dates": [
-          "2027-03-27"
-        ],
-        "times": [
-          "18:30"
-        ],
-        "notes": "",
-        "replaces": [],
-        "id": "rmwv4nkx05b7ec6"
-      },
-      {
-        "kind": "special",
-        "title": "5η Μαθητική Ταυτόχρονο",
-        "template": "Μεμονωμένη ημερίδα",
-        "grade": "Χωρίς βαθμίδα",
-        "dates": [
-          "2027-04-17"
-        ],
-        "times": [
-          "18:30"
-        ],
-        "notes": "",
-        "replaces": [],
-        "id": "rmwv4o8xlxr00j6"
-      },
-      {
-        "kind": "external",
-        "title": "ΠΠ Νέων/Παίδων/Βετεράνων",
-        "start": "2027-04-23",
-        "end": "2027-04-25",
-        "notes": "",
-        "id": "rmwv4rpkkjtqucf"
-      },
-      {
-        "id": "rmwv4yq9ik31z09",
-        "kind": "holiday",
-        "title": "ΔΙΑΚΟΠΕΣ ΠΑΣΧΑ",
-        "start": "2027-04-29",
-        "blocks": [
-          "regular",
-          "lesson"
-        ]
-      },
-      {
-        "id": "rmwv4yq9i6pek8d",
-        "kind": "holiday",
-        "title": "ΔΙΑΚΟΠΕΣ ΠΑΣΧΑ",
-        "start": "2027-05-04",
-        "blocks": [
-          "regular",
-          "lesson"
-        ]
-      },
-      {
-        "id": "rmwv50nhk50brch",
-        "kind": "holiday",
-        "title": "ΘΕΡΙΝΕΣ ΔΙΑΚΟΠΕΣ",
-        "start": "2027-08-12",
-        "blocks": [
-          "regular",
-          "lesson"
-        ]
-      },
-      {
-        "id": "rmwv50nhknpbbuj",
-        "kind": "holiday",
-        "title": "ΘΕΡΙΝΕΣ ΔΙΑΚΟΠΕΣ",
-        "start": "2027-08-13",
-        "blocks": [
-          "regular",
-          "lesson"
-        ]
-      },
-      {
-        "id": "rmwv50nhka2mxu1",
-        "kind": "holiday",
-        "title": "ΘΕΡΙΝΕΣ ΔΙΑΚΟΠΕΣ",
-        "start": "2027-08-14",
-        "blocks": [
-          "regular",
-          "lesson"
-        ]
-      },
-      {
-        "id": "rmwv50nhk0g6khy",
-        "kind": "holiday",
-        "title": "ΘΕΡΙΝΕΣ ΔΙΑΚΟΠΕΣ",
-        "start": "2027-08-16",
-        "blocks": [
-          "regular",
-          "lesson"
-        ]
-      },
-      {
-        "id": "rmwv50nhk0n5er0",
-        "kind": "holiday",
-        "title": "ΘΕΡΙΝΕΣ ΔΙΑΚΟΠΕΣ",
-        "start": "2027-08-17",
-        "blocks": [
-          "regular",
-          "lesson"
-        ]
-      },
-      {
-        "id": "rmwv523w2ueks5m",
-        "kind": "holiday",
-        "title": "ΑΠΟΚΡΙΕΣ ΔΙΑΚΟΠΕΣ",
-        "start": "2027-03-13",
-        "blocks": [
-          "regular",
-          "lesson"
-        ]
-      },
-      {
-        "id": "rmwv523w258ujkb",
-        "kind": "holiday",
-        "title": "ΑΠΟΚΡΙΕΣ ΔΙΑΚΟΠΕΣ",
-        "start": "2027-03-14",
-        "blocks": [
-          "regular",
-          "lesson"
-        ]
-      },
-      {
-        "kind": "external",
-        "title": "ΠΠ ΓΥΝΑΙΚΩΝ/ΑΝΔΡΩΝ",
-        "start": "2027-09-10",
-        "end": "2027-09-12",
-        "notes": "",
-        "id": "rmwv55f1qece3ag",
-        "pending": false
-      },
-      {
-        "kind": "external",
-        "title": "ΠΠ ΜΙΚΤΩΝ ΖΕΥΓΩΝ",
-        "start": "2027-09-24",
-        "end": "2027-09-26",
-        "notes": "",
-        "id": "rmwv5672nektxi3",
-        "pending": false
-      },
-      {
-        "kind": "external",
-        "title": "ΔΙΑΣΥΛΛΟΓΙΚΟ ΠΡΩΤΑΘΛΗΜΑ",
-        "start": "2027-10-15",
-        "end": "2027-10-17",
-        "notes": "",
-        "id": "rmwv57876ct97qi"
-      },
-      {
-        "kind": "special",
-        "title": "ΠΕΡΙΦΕΡΕΙΑΚΟ ΚΡΗΤΗΣ ΖΕΥΓΗ",
-        "template": "Προσαρμοσμένο",
-        "grade": "Χωρίς βαθμίδα",
-        "dates": [
-          "2027-07-30",
-          "2027-07-31",
-          "2027-08-01"
-        ],
-        "times": [
-          "20:30",
-          "18:30",
-          "10:30"
-        ],
-        "notes": "",
-        "replaces": [
-          {
-            "id": "r4",
-            "date": "2027-08-01"
-          }
-        ],
-        "id": "rmwv59juq8npoub"
-      },
-      {
-        "kind": "special",
-        "title": "ΠΕΡΙΦΕΡΕΙΑΚΟ ΚΡΗΤΗΣ ΟΜΑΔΕΣ",
-        "template": "Προσαρμοσμένο",
-        "grade": "Χωρίς βαθμίδα",
-        "dates": [
-          "2027-07-29",
-          "2027-07-31"
-        ],
-        "times": [
-          "19:30",
-          "10:30"
-        ],
-        "notes": "",
-        "replaces": [
-          {
-            "id": "r3",
-            "date": "2027-07-29"
-          }
-        ],
-        "id": "rmwv5dlrhce3msa",
-        "pending": false
-      },
-      {
-        "kind": "external",
-        "title": "ΚΥΠΕΛΛΟ ΕΛΛΑΔΑΣ",
-        "start": "2027-11-19",
-        "end": "2027-11-21",
-        "notes": "",
-        "id": "rmwv5fdp53f2buz"
-      },
-      {
-        "kind": "external",
-        "title": "ΠΕΡΙΦΕΡΕΙΑΚΟ ΒΟΡ. ΕΛΛΑΔΑΣ ΘΕΣ/ΝΙΚΗ",
-        "start": "2026-12-17",
-        "end": "2026-12-20",
-        "notes": "",
-        "id": "rmwws1fxwlzh60a",
-        "pending": false
-      },
-      {
-        "kind": "external",
-        "title": "ΚΥΠΕΛΛΟ ΕΛΛΑΔΑΣ",
-        "start": "2026-11-27",
-        "end": "2026-11-29",
-        "notes": "",
-        "id": "rmx0h62cj6a911d",
-        "pending": false
-      },
-      {
-        "kind": "special",
-        "title": "1η Μαθητική Ταυτόχρονο",
-        "template": "Μεμονωμένη ημερίδα",
-        "grade": "Χωρίς βαθμίδα",
-        "dates": [
-          "2026-12-20"
-        ],
-        "times": [
-          "18:00"
-        ],
-        "notes": "",
-        "replaces": [],
-        "id": "rmx0ja6yo8wm6e3",
-        "pending": false
-      },
-      {
-        "kind": "external",
-        "title": "ΠΕΡΙΦΕΡΕΙΑΚΟ ΠΕΛ/ΣΟΥ (ΠΑΤΡΑ)",
-        "start": "2027-09-03",
-        "end": "2027-09-05",
-        "notes": "",
-        "id": "rmx1zlicqtgefuk",
-        "pending": false
-      },
-      {
-        "kind": "external",
-        "title": "ΠΕΡΙΦΕΡΕΙΑΚΟ ΑΝ.ΜΑΚ. & ΘΡΑΚΗΣ (ΔΡΑΜΑ)",
-        "start": "2027-04-02",
-        "end": "2027-04-04",
-        "notes": "",
-        "id": "rmx1zmr5fazy6ie",
-        "pending": false
-      },
-      {
-        "kind": "external",
-        "title": "ΠΕΡΙΦΕΡΕΙΑΚΟ ΚΕΝΤ. ΕΛΛΑΔΑΣ (ΚΑΤΕΡΙΝΗ)",
-        "start": "2027-05-14",
-        "end": "2027-05-16",
-        "notes": "",
-        "id": "rmx1zpkd37gnhsx",
-        "pending": false
-      },
-      {
-        "kind": "external",
-        "title": "ΠΕΡΙΦΕΡΕΙΑΚΟ ΚΕΝΤ. & ΔΥΤ. ΜΑΚ/ΝΙΑΣ (ΘΕΣ/ΝΙΚΗ)",
-        "start": "2027-05-28",
-        "end": "2027-05-30",
-        "notes": "",
-        "id": "rmx1zqq1bls3fr1",
-        "pending": false
-      },
-      {
-        "kind": "external",
-        "title": "ΠΕΡΙΦΕΡΕΙΑΚΟ ΑΤΤΙΚΗΣ",
-        "start": "2027-07-09",
-        "end": "2027-07-11",
-        "notes": "",
-        "id": "rmx1zrcqxv8kl0g",
-        "pending": false
-      },
-      {
-        "kind": "external",
-        "title": "ΒΥΖΑΝΤΙΝΟ ΦΕΣΤΙΒΑΛ",
-        "start": "2027-05-21",
-        "end": "2027-05-23",
-        "notes": "",
-        "id": "rmx1zvx3qeyaiyb",
-        "pending": false
-      },
-      {
-        "kind": "special",
-        "title": "ΚΟΠΗ ΠΙΤΑΣ ΟΑΜΧν/ΟΜΗ/ΡΟΜ",
-        "template": "Μεμονωμένη ημερίδα",
-        "grade": "4η",
-        "dates": [
-          "2027-02-07"
-        ],
-        "times": [
-          "10:30"
-        ],
-        "notes": "",
-        "replaces": [],
-        "id": "rmx207265kjvedj",
-        "pending": false
-      },
-      {
-        "kind": "special",
-        "title": "CRAZY BRIDGE",
-        "template": "Μεμονωμένη ημερίδα",
-        "grade": "Χωρίς βαθμίδα",
-        "dates": [
-          "2027-03-12"
-        ],
-        "times": [
-          "20:30"
-        ],
-        "notes": "",
-        "replaces": [],
-        "id": "rmx208x0f8exkjm",
-        "pending": false
-      },
-      {
-        "kind": "special",
-        "title": "ΔΙΑΣΥΛΛΟΓΙΚΟ ΚΡΗΤΗΣ ΟΜΑΔΩΝ",
-        "template": "Προσαρμοσμένο",
-        "grade": "Χωρίς βαθμίδα",
-        "dates": [
-          "2027-04-17",
-          "2027-04-17",
-          "2027-04-18"
-        ],
-        "times": [
-          "10:30",
-          "18:00",
-          "10:30"
-        ],
-        "notes": "",
-        "replaces": [
-          {
-            "id": "r4",
-            "date": "2027-04-18"
-          }
-        ],
-        "id": "rmx20gstkpj5iid",
-        "pending": false
-      },
-      {
-        "kind": "special",
-        "title": "ΓΚΡΑΝ ΠΡΙ ΖΕΥΓΩΝ",
-        "template": "Τριήμερο Ζευγών",
-        "grade": "4η",
-        "dates": [
-          "2027-05-07",
-          "2027-05-08",
-          "2027-05-09"
-        ],
-        "times": [
-          "20:30",
-          "18:30",
-          "10:30"
-        ],
-        "notes": "",
-        "replaces": [],
-        "id": "rmx20io37sj7zhe",
-        "pending": false
-      },
-      {
-        "kind": "special",
-        "title": "ΤΡΙΗΜΕΡΟ ΟΜΑΔΩΝ",
-        "template": "Τριήμερο Ζευγών",
-        "grade": "3η",
-        "dates": [
-          "2027-08-27",
-          "2027-08-28",
-          "2027-08-29"
-        ],
-        "times": [
-          "20:30",
-          "18:30",
-          "10:30"
-        ],
-        "notes": "",
-        "replaces": [
-          {
-            "id": "r4",
-            "date": "2027-08-29"
-          }
-        ],
-        "id": "rmx20lybje4zmig",
-        "pending": false
-      },
-      {
-        "kind": "special",
-        "title": "ΓΚΡΑΝ ΠΡΙ ΖΕΥΓΩΝ",
-        "template": "Τριήμερο Ζευγών",
-        "grade": "4η",
-        "dates": [
-          "2027-06-25",
-          "2027-06-26",
-          "2027-06-27"
-        ],
-        "times": [
-          "20:30",
-          "18:30",
-          "10:30"
-        ],
-        "notes": "",
-        "replaces": [
-          {
-            "id": "r4",
-            "date": "2027-06-27"
-          }
-        ],
-        "id": "rmx20qdf0fo57zp",
-        "pending": false
-      },
-      {
-        "kind": "external",
-        "title": "ΠΠΖ ΚΑΤΗΓΟΡΙΩΝ (Προκριματικά)",
-        "start": "2027-11-05",
-        "end": "2027-11-07",
-        "notes": "",
-        "id": "rmx20svg72wk9g0",
-        "pending": false
-      },
-      {
-        "kind": "special",
-        "title": "ΗΜΙΜΑΡΑΘΩΝΙΟΣ ΟΜΑΔΩΝ (ΧΑΝΙΑ)",
-        "template": "Διήμερο Ομάδων",
-        "grade": "3η",
-        "dates": [
-          "2027-09-19",
-          "2027-09-19"
-        ],
-        "times": [
-          "10:30",
-          "17:00"
-        ],
-        "notes": "",
-        "replaces": [
-          {
-            "id": "r4",
-            "date": "2027-09-19"
-          }
-        ],
-        "id": "rmx24r475hsxijf",
-        "pending": false
-      },
-      {
-        "kind": "special",
-        "title": "ΔΙΗΜΕΡΟ ΟΜΑΔΩΝ",
-        "template": "Διήμερο Ομάδων",
-        "grade": "4η",
-        "dates": [
-          "2027-10-01",
-          "2027-10-03"
-        ],
-        "times": [
-          "20:30",
-          "19:30"
-        ],
-        "notes": "",
-        "replaces": [
-          {
-            "id": "r4",
-            "date": "2027-10-03"
-          }
-        ],
-        "id": "rmx24tu6be1aufr",
-        "pending": false
-      },
-      {
-        "kind": "external",
-        "title": "ΠΠΖ ΚΑΤΗΓΟΡΙΩΝ ΤΕΛΙΚΟΣ",
-        "start": "2027-12-03",
-        "end": "2027-12-05",
-        "notes": "",
-        "id": "rmx2988jckb1itq",
-        "pending": false
-      },
-      {
-        "kind": "special",
-        "title": "ΕΚΔΡΟΜΗ ΕΜΠΟΛΙ",
-        "template": "Προσαρμοσμένο",
-        "grade": "Χωρίς βαθμίδα",
-        "dates": [
-          "2027-05-27",
-          "2027-05-28",
-          "2027-05-29",
-          "2027-05-30"
-        ],
-        "times": [
-          "10:30",
-          "10:30",
-          "10:30",
-          "10:30"
-        ],
-        "notes": "",
-        "replaces": [],
-        "id": "rmx543pwo10sz4d",
-        "pending": false
-      }
-    ],
-    "cutoff": "2027-01-03",
-    "confirmedAt": "2026-12-03T23:54:39.969Z",
-    "verified": true,
-    "snapshot": {
-      "format": "omh-calendar-public",
-      "version": 1,
-      "cutoff": "2027-01-03",
-      "events": [
-        {
-          "id": "event-1",
-          "date": "2026-01-01",
-          "time": "",
-          "title": "Πρωτοχρονιά",
-          "category": "holiday"
-        },
-        {
-          "id": "event-2",
-          "date": "2026-01-06",
-          "time": "",
-          "title": "Θεοφάνεια",
-          "category": "holiday"
-        },
-        {
-          "id": "event-3",
-          "date": "2026-02-23",
-          "time": "",
-          "title": "Καθαρά Δευτέρα",
-          "category": "holiday"
-        },
-        {
-          "id": "event-4",
-          "date": "2026-03-25",
-          "time": "",
-          "title": "25η Μαρτίου",
-          "category": "holiday"
-        },
-        {
-          "id": "event-5",
-          "date": "2026-04-10",
-          "time": "",
-          "title": "Μεγάλη Παρασκευή",
-          "category": "holiday"
-        },
-        {
-          "id": "event-6",
-          "date": "2026-04-12",
-          "time": "",
-          "title": "Κυριακή του Πάσχα",
-          "category": "holiday"
-        },
-        {
-          "id": "event-7",
-          "date": "2026-04-13",
-          "time": "",
-          "title": "Δευτέρα του Πάσχα",
-          "category": "holiday"
-        },
-        {
-          "id": "event-8",
-          "date": "2026-05-01",
-          "time": "",
-          "title": "Πρωτομαγιά",
-          "category": "holiday"
-        },
-        {
-          "id": "event-9",
-          "date": "2026-06-01",
-          "time": "",
-          "title": "Αγίου Πνεύματος",
-          "category": "holiday"
-        },
-        {
-          "id": "event-10",
-          "date": "2026-08-15",
-          "time": "",
-          "title": "Κοίμηση της Θεοτόκου",
-          "category": "holiday"
-        },
-        {
-          "id": "event-11",
-          "date": "2026-09-15",
-          "time": "17:20",
-          "title": "Β ΕΤΟΣ 1",
-          "category": "lesson",
-          "number": 1,
-          "cycle": 1,
-          "cycleNumber": 1
-        },
-        {
-          "id": "event-12",
-          "date": "2026-09-29",
-          "time": "17:20",
-          "title": "Β ΕΤΟΣ 1",
-          "category": "lesson",
-          "number": 2,
-          "cycle": 1,
-          "cycleNumber": 2
-        },
-        {
-          "id": "event-13",
-          "date": "2026-10-01",
-          "time": "17:20",
-          "title": "Β ΕΤΟΣ 2",
-          "category": "lesson",
-          "number": 1,
-          "cycle": 1,
-          "cycleNumber": 1
-        },
-        {
-          "id": "event-14",
-          "date": "2026-10-06",
-          "time": "17:20",
-          "title": "Β ΕΤΟΣ 1",
-          "category": "lesson",
-          "number": 3,
-          "cycle": 1,
-          "cycleNumber": 3
-        },
-        {
-          "id": "event-15",
-          "date": "2026-10-08",
-          "time": "17:20",
-          "title": "Β ΕΤΟΣ 2",
-          "category": "lesson",
-          "number": 2,
-          "cycle": 1,
-          "cycleNumber": 2
-        },
-        {
-          "id": "event-16",
-          "date": "2026-10-13",
-          "time": "17:20",
-          "title": "Β ΕΤΟΣ 1",
-          "category": "lesson",
-          "number": 4,
-          "cycle": 1,
-          "cycleNumber": 4
-        },
-        {
-          "id": "event-17",
-          "date": "2026-10-13",
-          "time": "19:45",
-          "title": "Αρχάριοι 1",
-          "category": "lesson",
-          "number": 1,
-          "cycle": 1,
-          "cycleNumber": 1
-        },
-        {
-          "id": "event-18",
-          "date": "2026-10-14",
-          "time": "17:30",
-          "title": "Αρχάριοι 2",
-          "category": "lesson",
-          "number": 1,
-          "cycle": 1,
-          "cycleNumber": 1
-        },
-        {
-          "id": "event-19",
-          "date": "2026-10-15",
-          "time": "17:20",
-          "title": "Β ΕΤΟΣ 2",
-          "category": "lesson",
-          "number": 3,
-          "cycle": 1,
-          "cycleNumber": 3
-        },
-        {
-          "id": "event-20",
-          "date": "2026-10-20",
-          "time": "17:20",
-          "title": "Β ΕΤΟΣ 1",
-          "category": "lesson",
-          "number": 5,
-          "cycle": 1,
-          "cycleNumber": 5
-        },
-        {
-          "id": "event-21",
-          "date": "2026-10-20",
-          "time": "19:45",
-          "title": "Αρχάριοι 1",
-          "category": "lesson",
-          "number": 2,
-          "cycle": 1,
-          "cycleNumber": 2
-        },
-        {
-          "id": "event-22",
-          "date": "2026-10-21",
-          "time": "17:30",
-          "title": "Αρχάριοι 2",
-          "category": "lesson",
-          "number": 2,
-          "cycle": 1,
-          "cycleNumber": 2
-        },
-        {
-          "id": "event-23",
-          "date": "2026-10-22",
-          "time": "17:20",
-          "title": "Β ΕΤΟΣ 2",
-          "category": "lesson",
-          "number": 4,
-          "cycle": 1,
-          "cycleNumber": 4
-        },
-        {
-          "id": "event-24",
-          "date": "2026-10-25",
-          "time": "19:30",
-          "title": "Ζεύγη Όπεν",
-          "category": "reg",
-          "number": 1,
-          "group": 1,
-          "groupTotal": 5,
-          "independent": false,
-          "simultaneous": false
-        },
-        {
-          "id": "event-25",
-          "date": "2026-10-27",
-          "time": "17:20",
-          "title": "Β ΕΤΟΣ 1",
-          "category": "lesson",
-          "number": 6,
-          "cycle": 1,
-          "cycleNumber": 6
-        },
-        {
-          "id": "event-26",
-          "date": "2026-10-27",
-          "time": "19:45",
-          "title": "Αρχάριοι 1",
-          "category": "lesson",
-          "number": 3,
-          "cycle": 1,
-          "cycleNumber": 3
-        },
-        {
-          "id": "event-27",
-          "date": "2026-10-28",
-          "time": "17:30",
-          "title": "Αρχάριοι 2",
-          "category": "lesson",
-          "number": 3,
-          "cycle": 1,
-          "cycleNumber": 3
-        },
-        {
-          "id": "event-28",
-          "date": "2026-10-28",
-          "time": "",
-          "title": "28η Οκτωβρίου",
-          "category": "holiday"
-        },
-        {
-          "id": "event-29",
-          "date": "2026-10-29",
-          "time": "17:20",
-          "title": "Β ΕΤΟΣ 2",
-          "category": "lesson",
-          "number": 5,
-          "cycle": 1,
-          "cycleNumber": 5
-        },
-        {
-          "id": "event-30",
-          "date": "2026-11-03",
-          "time": "17:20",
-          "title": "Β ΕΤΟΣ 1",
-          "category": "lesson",
-          "number": 7,
-          "cycle": 1,
-          "cycleNumber": 7
-        },
-        {
-          "id": "event-31",
-          "date": "2026-11-03",
-          "time": "19:45",
-          "title": "Αρχάριοι 1",
-          "category": "lesson",
-          "number": 4,
-          "cycle": 1,
-          "cycleNumber": 4
-        },
-        {
-          "id": "event-32",
-          "date": "2026-11-04",
-          "time": "17:30",
-          "title": "Αρχάριοι 2",
-          "category": "lesson",
-          "number": 4,
-          "cycle": 1,
-          "cycleNumber": 4
-        },
-        {
-          "id": "event-33",
-          "date": "2026-11-05",
-          "time": "17:20",
-          "title": "Β ΕΤΟΣ 2",
-          "category": "lesson",
-          "number": 6,
-          "cycle": 1,
-          "cycleNumber": 6
-        },
-        {
-          "id": "event-34",
-          "date": "2026-11-08",
-          "time": "19:30",
-          "title": "Ζεύγη Όπεν",
-          "category": "reg",
-          "number": 2,
-          "group": 1,
-          "groupTotal": 5,
-          "independent": false,
-          "simultaneous": false
-        },
-        {
-          "id": "event-35",
-          "date": "2026-11-09",
-          "time": "19:00",
-          "title": "Προχωρημένοι",
-          "category": "lesson",
-          "number": 1,
-          "cycle": 1,
-          "cycleNumber": 1
-        },
-        {
-          "id": "event-36",
-          "date": "2026-11-10",
-          "time": "17:20",
-          "title": "Β ΕΤΟΣ 1",
-          "category": "lesson",
-          "number": 8,
-          "cycle": 1,
-          "cycleNumber": 8
-        },
-        {
-          "id": "event-37",
-          "date": "2026-11-10",
-          "time": "19:45",
-          "title": "Αρχάριοι 1",
-          "category": "lesson",
-          "number": 5,
-          "cycle": 1,
-          "cycleNumber": 5
-        },
-        {
-          "id": "event-38",
-          "date": "2026-11-11",
-          "time": "17:30",
-          "title": "Αρχάριοι 2",
-          "category": "lesson",
-          "number": 5,
-          "cycle": 1,
-          "cycleNumber": 5
-        },
-        {
-          "id": "event-39",
-          "date": "2026-11-11",
-          "time": "20:00",
-          "title": "Ζεύγη Όπεν",
-          "category": "reg",
-          "number": 1,
-          "group": 1,
-          "groupTotal": 6,
-          "independent": false,
-          "simultaneous": true
-        },
-        {
-          "id": "event-40",
-          "date": "2026-11-12",
-          "time": "17:20",
-          "title": "Β ΕΤΟΣ 2",
-          "category": "lesson",
-          "number": 7,
-          "cycle": 1,
-          "cycleNumber": 7
-        },
-        {
-          "id": "event-41",
-          "date": "2026-11-12",
-          "time": "19:30",
-          "title": "Ζεύγη 1-6",
-          "category": "reg",
-          "number": 1,
-          "group": 1,
-          "groupTotal": 6,
-          "independent": false,
-          "simultaneous": false
-        },
-        {
-          "id": "event-42",
-          "date": "2026-11-13",
-          "time": "20:30",
-          "title": "ΠΠΖΚ προκριματικά",
-          "category": "special",
-          "number": 1,
-          "total": 3
-        },
-        {
-          "id": "event-43",
-          "date": "2026-11-14",
-          "time": "18:30",
-          "title": "ΠΠΖΚ προκριματικά",
-          "category": "special",
-          "number": 2,
-          "total": 3
-        },
-        {
-          "id": "event-44",
-          "date": "2026-11-15",
-          "time": "10:30",
-          "title": "ΠΠΖΚ προκριματικά",
-          "category": "special",
-          "number": 3,
-          "total": 3
-        },
-        {
-          "id": "event-45",
-          "date": "2026-11-16",
-          "time": "19:00",
-          "title": "Προχωρημένοι",
-          "category": "lesson",
-          "number": 2,
-          "cycle": 1,
-          "cycleNumber": 2
-        },
-        {
-          "id": "event-46",
-          "date": "2026-11-16",
-          "time": "20:00",
-          "title": "Ζεύγη 1-9",
-          "category": "reg",
-          "number": 1,
-          "group": 1,
-          "groupTotal": 6,
-          "independent": false,
-          "simultaneous": true
-        },
-        {
-          "id": "event-47",
-          "date": "2026-11-17",
-          "time": "17:20",
-          "title": "Β ΕΤΟΣ 1",
-          "category": "lesson",
-          "number": 9,
-          "cycle": 1,
-          "cycleNumber": 9
-        },
-        {
-          "id": "event-48",
-          "date": "2026-11-17",
-          "time": "19:45",
-          "title": "Αρχάριοι 1",
-          "category": "lesson",
-          "number": 6,
-          "cycle": 1,
-          "cycleNumber": 6
-        },
-        {
-          "id": "event-49",
-          "date": "2026-11-18",
-          "time": "17:30",
-          "title": "Αρχάριοι 2",
-          "category": "lesson",
-          "number": 6,
-          "cycle": 1,
-          "cycleNumber": 6
-        },
-        {
-          "id": "event-50",
-          "date": "2026-11-18",
-          "time": "20:00",
-          "title": "Ζεύγη Όπεν",
-          "category": "reg",
-          "number": 2,
-          "group": 1,
-          "groupTotal": 6,
-          "independent": false,
-          "simultaneous": true
-        },
-        {
-          "id": "event-51",
-          "date": "2026-11-19",
-          "time": "17:20",
-          "title": "Β ΕΤΟΣ 2",
-          "category": "lesson",
-          "number": 8,
-          "cycle": 1,
-          "cycleNumber": 8
-        },
-        {
-          "id": "event-52",
-          "date": "2026-11-19",
-          "time": "19:30",
-          "title": "Ζεύγη 1-6",
-          "category": "reg",
-          "number": 2,
-          "group": 1,
-          "groupTotal": 6,
-          "independent": false,
-          "simultaneous": false
-        },
-        {
-          "id": "event-53",
-          "date": "2026-11-22",
-          "time": "19:30",
-          "title": "Ζεύγη Όπεν",
-          "category": "reg",
-          "number": 3,
-          "group": 1,
-          "groupTotal": 5,
-          "independent": false,
-          "simultaneous": false
-        },
-        {
-          "id": "event-54",
-          "date": "2026-11-23",
-          "time": "19:00",
-          "title": "Προχωρημένοι",
-          "category": "lesson",
-          "number": 3,
-          "cycle": 1,
-          "cycleNumber": 3
-        },
-        {
-          "id": "event-55",
-          "date": "2026-11-23",
-          "time": "20:00",
-          "title": "Ζεύγη 1-9",
-          "category": "reg",
-          "number": 2,
-          "group": 1,
-          "groupTotal": 6,
-          "independent": false,
-          "simultaneous": true
-        },
-        {
-          "id": "event-56",
-          "date": "2026-11-24",
-          "time": "17:20",
-          "title": "Β ΕΤΟΣ 1",
-          "category": "lesson",
-          "number": 10,
-          "cycle": 1,
-          "cycleNumber": 10
-        },
-        {
-          "id": "event-57",
-          "date": "2026-11-24",
-          "time": "19:45",
-          "title": "Αρχάριοι 1",
-          "category": "lesson",
-          "number": 7,
-          "cycle": 1,
-          "cycleNumber": 7
-        },
-        {
-          "id": "event-58",
-          "date": "2026-11-25",
-          "time": "17:30",
-          "title": "Αρχάριοι 2",
-          "category": "lesson",
-          "number": 7,
-          "cycle": 1,
-          "cycleNumber": 7
-        },
-        {
-          "id": "event-59",
-          "date": "2026-11-25",
-          "time": "20:00",
-          "title": "Ζεύγη Όπεν",
-          "category": "reg",
-          "number": 3,
-          "group": 1,
-          "groupTotal": 6,
-          "independent": false,
-          "simultaneous": true
-        },
-        {
-          "id": "event-60",
-          "date": "2026-11-26",
-          "time": "17:20",
-          "title": "Β ΕΤΟΣ 2",
-          "category": "lesson",
-          "number": 9,
-          "cycle": 1,
-          "cycleNumber": 9
-        },
-        {
-          "id": "event-61",
-          "date": "2026-11-26",
-          "time": "19:30",
-          "title": "Ζεύγη 1-6",
-          "category": "reg",
-          "number": 3,
-          "group": 1,
-          "groupTotal": 6,
-          "independent": false,
-          "simultaneous": false
-        },
-        {
-          "id": "event-62",
-          "date": "2026-11-27",
-          "time": "",
-          "title": "ΚΥΠΕΛΛΟ ΕΛΛΑΔΑΣ",
-          "category": "external"
-        },
-        {
-          "id": "event-63",
-          "date": "2026-11-28",
-          "time": "",
-          "title": "ΚΥΠΕΛΛΟ ΕΛΛΑΔΑΣ",
-          "category": "external"
-        },
-        {
-          "id": "event-64",
-          "date": "2026-11-29",
-          "time": "19:30",
-          "title": "Ζεύγη Όπεν",
-          "category": "reg",
-          "independent": true,
-          "simultaneous": false
-        },
-        {
-          "id": "event-65",
-          "date": "2026-11-29",
-          "time": "",
-          "title": "ΚΥΠΕΛΛΟ ΕΛΛΑΔΑΣ",
-          "category": "external"
-        },
-        {
-          "id": "event-66",
-          "date": "2026-11-30",
-          "time": "19:00",
-          "title": "Προχωρημένοι",
-          "category": "lesson",
-          "number": 4,
-          "cycle": 1,
-          "cycleNumber": 4
-        },
-        {
-          "id": "event-67",
-          "date": "2026-11-30",
-          "time": "20:00",
-          "title": "Ζεύγη 1-9",
-          "category": "reg",
-          "number": 3,
-          "group": 1,
-          "groupTotal": 6,
-          "independent": false,
-          "simultaneous": true
-        },
-        {
-          "id": "event-68",
-          "date": "2026-12-01",
-          "time": "17:20",
-          "title": "Β ΕΤΟΣ 1",
-          "category": "lesson",
-          "number": 11,
-          "cycle": 2,
-          "cycleNumber": 1
-        },
-        {
-          "id": "event-69",
-          "date": "2026-12-01",
-          "time": "19:45",
-          "title": "Αρχάριοι 1",
-          "category": "lesson",
-          "number": 8,
-          "cycle": 1,
-          "cycleNumber": 8
-        },
-        {
-          "id": "event-70",
-          "date": "2026-12-02",
-          "time": "17:30",
-          "title": "Αρχάριοι 2",
-          "category": "lesson",
-          "number": 8,
-          "cycle": 1,
-          "cycleNumber": 8
-        },
-        {
-          "id": "event-71",
-          "date": "2026-12-02",
-          "time": "20:00",
-          "title": "Ζεύγη Όπεν",
-          "category": "reg",
-          "number": 4,
-          "group": 1,
-          "groupTotal": 6,
-          "independent": false,
-          "simultaneous": true
-        },
-        {
-          "id": "event-72",
-          "date": "2026-12-03",
-          "time": "17:20",
-          "title": "Β ΕΤΟΣ 2",
-          "category": "lesson",
-          "number": 10,
-          "cycle": 2,
-          "cycleNumber": 1
-        },
-        {
-          "id": "event-73",
-          "date": "2026-12-03",
-          "time": "19:30",
-          "title": "Ζεύγη 1-6",
-          "category": "reg",
-          "number": 4,
-          "group": 1,
-          "groupTotal": 6,
-          "independent": false,
-          "simultaneous": false
-        },
-        {
-          "id": "event-74",
-          "date": "2026-12-06",
-          "time": "19:30",
-          "title": "Ζεύγη Όπεν",
-          "category": "reg",
-          "number": 4,
-          "group": 1,
-          "groupTotal": 5,
-          "independent": false,
-          "simultaneous": false
-        },
-        {
-          "id": "event-75",
-          "date": "2026-12-07",
-          "time": "19:00",
-          "title": "Προχωρημένοι",
-          "category": "lesson",
-          "number": 5,
-          "cycle": 1,
-          "cycleNumber": 5
-        },
-        {
-          "id": "event-76",
-          "date": "2026-12-07",
-          "time": "20:00",
-          "title": "Ζεύγη 1-9",
-          "category": "reg",
-          "number": 4,
-          "group": 1,
-          "groupTotal": 6,
-          "independent": false,
-          "simultaneous": true
-        },
-        {
-          "id": "event-77",
-          "date": "2026-12-08",
-          "time": "17:20",
-          "title": "Β ΕΤΟΣ 1",
-          "category": "lesson",
-          "number": 12,
-          "cycle": 2,
-          "cycleNumber": 2
-        },
-        {
-          "id": "event-78",
-          "date": "2026-12-08",
-          "time": "19:45",
-          "title": "Αρχάριοι 1",
-          "category": "lesson",
-          "number": 9,
-          "cycle": 1,
-          "cycleNumber": 9
-        },
-        {
-          "id": "event-79",
-          "date": "2026-12-09",
-          "time": "17:30",
-          "title": "Αρχάριοι 2",
-          "category": "lesson",
-          "number": 9,
-          "cycle": 1,
-          "cycleNumber": 9
-        },
-        {
-          "id": "event-80",
-          "date": "2026-12-09",
-          "time": "20:00",
-          "title": "Ζεύγη Όπεν",
-          "category": "reg",
-          "number": 5,
-          "group": 1,
-          "groupTotal": 6,
-          "independent": false,
-          "simultaneous": true
-        },
-        {
-          "id": "event-81",
-          "date": "2026-12-10",
-          "time": "17:20",
-          "title": "Β ΕΤΟΣ 2",
-          "category": "lesson",
-          "number": 11,
-          "cycle": 2,
-          "cycleNumber": 2
-        },
-        {
-          "id": "event-82",
-          "date": "2026-12-10",
-          "time": "19:30",
-          "title": "Ζεύγη 1-6",
-          "category": "reg",
-          "number": 5,
-          "group": 1,
-          "groupTotal": 6,
-          "independent": false,
-          "simultaneous": false
-        },
-        {
-          "id": "event-83",
-          "date": "2026-12-11",
-          "time": "",
-          "title": "ΠΠ ΖΕΥΓΩΝ ΚΑΤΗΓΟΡΙΩΝ Τελικός",
-          "category": "external"
-        },
-        {
-          "id": "event-84",
-          "date": "2026-12-12",
-          "time": "",
-          "title": "ΠΠ ΖΕΥΓΩΝ ΚΑΤΗΓΟΡΙΩΝ Τελικός",
-          "category": "external"
-        },
-        {
-          "id": "event-85",
-          "date": "2026-12-13",
-          "time": "19:30",
-          "title": "Ζεύγη Όπεν",
-          "category": "reg",
-          "number": 5,
-          "group": 1,
-          "groupTotal": 5,
-          "independent": false,
-          "simultaneous": false
-        },
-        {
-          "id": "event-86",
-          "date": "2026-12-13",
-          "time": "",
-          "title": "ΠΠ ΖΕΥΓΩΝ ΚΑΤΗΓΟΡΙΩΝ Τελικός",
-          "category": "external"
-        },
-        {
-          "id": "event-87",
-          "date": "2026-12-14",
-          "time": "19:00",
-          "title": "Προχωρημένοι",
-          "category": "lesson",
-          "number": 6,
-          "cycle": 1,
-          "cycleNumber": 6
-        },
-        {
-          "id": "event-88",
-          "date": "2026-12-14",
-          "time": "20:00",
-          "title": "Ζεύγη 1-9",
-          "category": "reg",
-          "number": 5,
-          "group": 1,
-          "groupTotal": 6,
-          "independent": false,
-          "simultaneous": true
-        },
-        {
-          "id": "event-89",
-          "date": "2026-12-15",
-          "time": "17:20",
-          "title": "Β ΕΤΟΣ 1",
-          "category": "lesson",
-          "number": 13,
-          "cycle": 2,
-          "cycleNumber": 3
-        },
-        {
-          "id": "event-90",
-          "date": "2026-12-15",
-          "time": "19:45",
-          "title": "Αρχάριοι 1",
-          "category": "lesson",
-          "number": 10,
-          "cycle": 2,
-          "cycleNumber": 1
-        },
-        {
-          "id": "event-91",
-          "date": "2026-12-16",
-          "time": "17:30",
-          "title": "Αρχάριοι 2",
-          "category": "lesson",
-          "number": 10,
-          "cycle": 2,
-          "cycleNumber": 1
-        },
-        {
-          "id": "event-92",
-          "date": "2026-12-16",
-          "time": "20:00",
-          "title": "Ζεύγη Όπεν",
-          "category": "reg",
-          "number": 6,
-          "group": 1,
-          "groupTotal": 6,
-          "independent": false,
-          "simultaneous": true
-        },
-        {
-          "id": "event-93",
-          "date": "2026-12-17",
-          "time": "19:30",
-          "title": "Ζεύγη 1-6",
-          "category": "reg",
-          "number": 6,
-          "group": 1,
-          "groupTotal": 6,
-          "independent": false,
-          "simultaneous": false
-        },
-        {
-          "id": "event-94",
-          "date": "2026-12-17",
-          "time": "",
-          "title": "ΠΕΡΙΦΕΡΕΙΑΚΟ ΒΟΡ. ΕΛΛΑΔΑΣ ΘΕΣ/ΝΙΚΗ",
-          "category": "external"
-        },
-        {
-          "id": "event-95",
-          "date": "2026-12-18",
-          "time": "",
-          "title": "ΠΕΡΙΦΕΡΕΙΑΚΟ ΒΟΡ. ΕΛΛΑΔΑΣ ΘΕΣ/ΝΙΚΗ",
-          "category": "external"
-        },
-        {
-          "id": "event-96",
-          "date": "2026-12-19",
-          "time": "",
-          "title": "ΠΕΡΙΦΕΡΕΙΑΚΟ ΒΟΡ. ΕΛΛΑΔΑΣ ΘΕΣ/ΝΙΚΗ",
-          "category": "external"
-        },
-        {
-          "id": "event-97",
-          "date": "2026-12-20",
-          "time": "18:00",
-          "title": "1η Μαθητική Ταυτόχρονο",
-          "category": "special",
-          "number": 1,
-          "total": 1
-        },
-        {
-          "id": "event-98",
-          "date": "2026-12-20",
-          "time": "",
-          "title": "ΠΕΡΙΦΕΡΕΙΑΚΟ ΒΟΡ. ΕΛΛΑΔΑΣ ΘΕΣ/ΝΙΚΗ",
-          "category": "external"
-        },
-        {
-          "id": "event-99",
-          "date": "2026-12-21",
-          "time": "19:00",
-          "title": "Προχωρημένοι",
-          "category": "lesson",
-          "number": 7,
-          "cycle": 1,
-          "cycleNumber": 7
-        },
-        {
-          "id": "event-100",
-          "date": "2026-12-21",
-          "time": "20:00",
-          "title": "Ζεύγη 1-9",
-          "category": "reg",
-          "number": 6,
-          "group": 1,
-          "groupTotal": 6,
-          "independent": false,
-          "simultaneous": true
-        },
-        {
-          "id": "event-101",
-          "date": "2026-12-22",
-          "time": "17:20",
-          "title": "Β ΕΤΟΣ 1",
-          "category": "lesson",
-          "number": 14,
-          "cycle": 2,
-          "cycleNumber": 4
-        },
-        {
-          "id": "event-102",
-          "date": "2026-12-22",
-          "time": "19:45",
-          "title": "Αρχάριοι 1",
-          "category": "lesson",
-          "number": 11,
-          "cycle": 2,
-          "cycleNumber": 2
-        },
-        {
-          "id": "event-103",
-          "date": "2026-12-23",
-          "time": "20:00",
-          "title": "Ζεύγη Όπεν",
-          "category": "reg",
-          "independent": true,
-          "simultaneous": true
-        },
-        {
-          "id": "event-104",
-          "date": "2026-12-24",
-          "time": "",
-          "title": "ΑΡΓΙΑ",
-          "category": "holiday"
-        },
-        {
-          "id": "event-105",
-          "date": "2026-12-25",
-          "time": "",
-          "title": "Χριστούγεννα",
-          "category": "holiday"
-        },
-        {
-          "id": "event-106",
-          "date": "2026-12-26",
-          "time": "",
-          "title": "Σύναξη της Θεοτόκου",
-          "category": "holiday"
-        },
-        {
-          "id": "event-107",
-          "date": "2026-12-27",
-          "time": "19:00",
-          "title": "ΕΟΡΤΑΣΤΙΚΗ",
-          "category": "special",
-          "number": 1,
-          "total": 1,
-          "grade": "4η"
-        },
-        {
-          "id": "event-108",
-          "date": "2026-12-28",
-          "time": "20:00",
-          "title": "Ζεύγη 1-9",
-          "category": "reg",
-          "independent": true,
-          "simultaneous": true
-        },
-        {
-          "id": "event-109",
-          "date": "2026-12-30",
-          "time": "20:00",
-          "title": "Ζεύγη Όπεν",
-          "category": "reg",
-          "independent": true,
-          "simultaneous": true
-        },
-        {
-          "id": "event-110",
-          "date": "2026-12-31",
-          "time": "",
-          "title": "ΑΡΓΙΑ",
-          "category": "holiday"
-        },
-        {
-          "id": "event-111",
-          "date": "2027-01-01",
-          "time": "",
-          "title": "Πρωτοχρονιά",
-          "category": "holiday"
-        },
-        {
-          "id": "event-112",
-          "date": "2027-01-03",
-          "time": "10:30",
-          "title": "Μαραθώνιος",
-          "category": "special",
-          "number": 1,
-          "total": 3,
-          "grade": "4η"
-        },
-        {
-          "id": "event-113",
-          "date": "2027-01-03",
-          "time": "15:30",
-          "title": "Μαραθώνιος",
-          "category": "special",
-          "number": 2,
-          "total": 3,
-          "grade": "4η"
-        },
-        {
-          "id": "event-114",
-          "date": "2027-01-03",
-          "time": "18:00",
-          "title": "Μαραθώνιος",
-          "category": "special",
-          "number": 3,
-          "total": 3,
-          "grade": "4η"
-        }
-      ]
-    }
-  }
+  ]
 }
